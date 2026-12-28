@@ -1,0 +1,2 @@
+applications 48958 | applicant organization on a canonical institution 0.959 | with co-PIs 11703 | co-PI appearances 14403 | with a known institution 11882 (0.825) | applications with a co-PI institution other than the applicant's 4545
+with any institution 12579 (0.873) | co-PI institutions: set A, outputs suffix '_A', lookups 14403, from labels 14047 | label rows whose baseline differs from the rule here 0

@@ -1,0 +1,6 @@
+awards 75078
+standing section in rosters: 54091 (72.0%)
+special emphasis panel (Z code): 20059 (26.7%)
+other: 927 (1.2%)
+missing: 1 (0.0%)
+largest other codes: BMIT 269, HSQR 146, AA 117, HEOR 92, HSVR 88, SOH 75, HITR 62, HTDS 19, HSR 16, NIA 15, MSFE 11, HQER 7, NSD 7, TWD 2, NIDA 1

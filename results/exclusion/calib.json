@@ -1,0 +1,47 @@
+{
+ "norway_nrc": {
+  "applications": 1947,
+  "expert_minus_panel_score_sd": [
+   0.1502364534774249,
+   0.09972089569866885,
+   0.19793911861591312
+  ],
+  "log_variance_ratio_expert_to_panel": [
+   0.26242231883306394,
+   0.09012847404160891,
+   0.43588821732110716
+  ]
+ },
+ "gallo": {
+  "applications": 725,
+  "bias_score_sd_per_expertise_sd": [
+   -0.14168254055756158,
+   -0.20599581582746332,
+   -0.0787721966698561
+  ],
+  "log_disagreement_variance_per_expertise_sd": [
+   0.2070971173180366,
+   -0.0008065577021036611,
+   0.39970115560166153
+  ],
+  "single_reviewer_reliability": [
+   0.22911861767105746,
+   0.14922149737476845,
+   0.30166427501458737
+  ]
+ },
+ "nih": {
+  "applications": 4554,
+  "reviews": 13221,
+  "single_reviewer_reliability": [
+   0.3474310773748427,
+   0.32691960768129485,
+   0.3667399728965001
+  ]
+ },
+ "funding_rates_fy2025_r01": {
+  "lowest_institute": 0.05,
+  "all_nih": 0.11,
+  "highest_institute": 0.17
+ }
+}

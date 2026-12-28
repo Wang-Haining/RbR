@@ -1,0 +1,15 @@
+level,outcome,resampled,rows,grants,units,units_that_switch,clusters,rows_listed,ties_listed,rate_listed_per_1000,rows_off,ties_off,rate_off_per_1000,estimate_per_1000,se_per_1000,lo_per_1000,hi_per_1000,mde80_per_1000,listed_per_grant,estimate_per_1000_grants,lo_per_1000_grants,hi_per_1000_grants,estimate_pct_listed,lo_pct_listed,hi_pct_listed
+"institute, same unit key",co-applicant,units,318672,7324,166,82,165,168345,36,0.214,150327,21,0.14,0.099,0.096,-0.092,0.288,0.268,22.985,2.275,-2.105,6.628,46.285,-55.066,128.461
+"institute, same unit key",co-applicant or project partner,units,318672,7324,166,82,165,168345,167,0.992,150327,157,1.044,-0.083,0.266,-0.618,0.435,0.745,22.985,-1.919,-14.215,9.992,-8.414,-65.457,45.877
+"institute, same unit key","co-applicant, dated institutes only",units,318672,7324,166,82,165,168345,30,0.178,150327,17,0.113,0.051,0.086,-0.12,0.216,0.24,22.985,1.17,-2.756,4.974,28.554,-83.55,117.208
+"institute, same unit key","co-applicant or project partner, dated institutes only",units,318672,7324,166,82,165,168345,141,0.838,150327,127,0.845,-0.145,0.261,-0.671,0.352,0.73,22.985,-3.339,-15.42,8.1,-17.345,-81.778,44.418
+"institute, same unit key","co-applicant, unit at another research institution",units,283031,7324,166,82,165,149989,20,0.133,133042,11,0.083,0.056,0.095,-0.13,0.244,0.266,20.479,1.137,-2.662,4.996,41.647,-136.597,180.334
+"institute, same unit key","co-applicant, another unit of the applicant's research institution",units,35641,6281,163,80,162,18356,16,0.872,17285,10,0.579,0.719,0.506,-0.198,1.774,1.416,2.922,2.101,-0.58,5.184,82.494,-33.709,204.325
+"institute, same unit key",co-applicant,division-rounds,318672,7324,166,82,61,168345,36,0.214,150327,21,0.14,0.099,0.091,-0.094,0.27,0.255,22.985,2.275,-2.152,6.199,46.285,-47.456,126.299
+"institute, nested unit",co-applicant,units,318175,7324,166,82,165,168066,62,0.369,150109,40,0.266,0.11,0.134,-0.149,0.378,0.374,22.947,2.531,-3.431,8.683,29.898,-47.339,99.126
+"institute, nested unit",co-applicant or project partner,units,318175,7324,166,82,165,168066,298,1.773,150109,264,1.759,-0.276,0.329,-0.936,0.381,0.922,22.947,-6.344,-21.481,8.739,-15.593,-51.322,22.573
+"institute, every spelling the member used",co-applicant,units,318488,7324,166,82,165,168212,46,0.273,150276,30,0.2,-0.008,0.114,-0.228,0.215,0.319,22.967,-0.185,-5.237,4.944,-2.941,-97.1,74.332
+"institute, every spelling the member used",co-applicant or project partner,units,318488,7324,166,82,165,168212,216,1.284,150276,177,1.178,-0.053,0.287,-0.627,0.51,0.803,22.967,-1.225,-14.41,11.722,-4.152,-49.088,42.047
+university,co-applicant,units,82812,7324,42,17,24,65342,335,5.127,17470,47,2.69,-1.1,0.891,-3.008,0.506,2.494,8.922,-9.814,-26.84,4.517,-21.456,-62.845,10.462
+university,co-applicant or project partner,units,82812,7324,42,17,24,65342,1491,22.818,17470,208,11.906,3.666,2.637,-1.171,9.412,7.384,8.922,32.71,-10.449,83.969,16.068,-5.428,42.547
+university,co-applicant,division-rounds,82812,7324,42,17,61,65342,335,5.127,17470,47,2.69,-1.1,0.828,-2.703,0.523,2.317,8.922,-9.814,-24.118,4.668,-21.456,-52.697,10.279

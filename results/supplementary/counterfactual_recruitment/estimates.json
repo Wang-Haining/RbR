@@ -1,0 +1,1509 @@
+{
+ "counts": {
+  "applications": 3274,
+  "study_sections": 285,
+  "evaluations": 130960,
+  "resamples": 2000,
+  "seed": 42,
+  "evaluations_N": 41688,
+  "evaluations_Z": 57439,
+  "evaluations_P": 31833,
+  "P_evaluations_with_tied_members": 6173,
+  "of_them_same_three_left": 6173,
+  "of_them_different_three_left": 0,
+  "applications_without_substitute": 156,
+  "sum_fit_advantage": 48.3873808324337,
+  "program_check_T2_minus_T1_outside_Z_is_zero": true,
+  "program_check_reach_any_equals_P": true,
+  "designated_target": {
+   "all targets": {
+    "applications": 3274,
+    "study_sections": 285,
+    "evaluations": 130960,
+    "applications_with_the_band_in_all_40_evaluations": 3274,
+    "targets_per_evaluation_mean": 17.261331704337202,
+    "check_fit_advantage_weighted_share_of_targets_with_a_recruit_pct": 7.257938062395543,
+    "check_difference_per_fit_advantage_of_those_targets_pct": 2.941037152728622,
+    "check_difference_pp": 0.21345865493708482,
+    "check_product_equals_difference": true,
+    "check_loss_parts_add_up": true
+   },
+   "targets ranked 1 to 3": {
+    "applications": 3274,
+    "study_sections": 285,
+    "evaluations": 130960,
+    "applications_with_the_band_in_all_40_evaluations": 3274,
+    "targets_per_evaluation_mean": 3.0,
+    "check_fit_advantage_weighted_share_of_targets_with_a_recruit_pct": 9.49396478736693,
+    "check_difference_per_fit_advantage_of_those_targets_pct": 11.926110695166109,
+    "check_difference_pp": 1.1322607499014719,
+    "check_product_equals_difference": true,
+    "check_loss_parts_add_up": true
+   },
+   "targets ranked 4 to 10": {
+    "applications": 3274,
+    "study_sections": 285,
+    "evaluations": 130960,
+    "applications_with_the_band_in_all_40_evaluations": 3274,
+    "targets_per_evaluation_mean": 6.9410354306658535,
+    "check_fit_advantage_weighted_share_of_targets_with_a_recruit_pct": 7.2814785923225696,
+    "check_difference_per_fit_advantage_of_those_targets_pct": 0.5399965365526926,
+    "check_difference_pp": 0.039319732208367625,
+    "check_product_equals_difference": true,
+    "check_loss_parts_add_up": true
+   },
+   "targets ranked 11 or lower": {
+    "applications": 3146,
+    "study_sections": 276,
+    "evaluations": 123186,
+    "applications_with_the_band_in_all_40_evaluations": 2965,
+    "targets_per_evaluation_mean": 7.642709468823223,
+    "check_fit_advantage_weighted_share_of_targets_with_a_recruit_pct": 6.3548306323868236,
+    "check_difference_per_fit_advantage_of_those_targets_pct": -0.4986577906171309,
+    "check_difference_pp": -0.03168885802892078,
+    "check_product_equals_difference": true,
+    "check_loss_parts_add_up": true
+   }
+  },
+  "program_check_designated_roster_blind_is_that_of_the_primary_comparison": true,
+  "program_check_reach_at_ranks_1_to_3_is_the_mean_of_D1": true
+ },
+ "estimates": [
+  {
+   "block": "primary",
+   "quantity": "roster-blind",
+   "estimate": 0.6641678813925879,
+   "lo": 0.5833077742829463,
+   "hi": 0.7526319611941441,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "primary",
+   "quantity": "designated target",
+   "estimate": 0.8776265363296729,
+   "lo": 0.7717597535646904,
+   "hi": 0.9934900824462602,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "primary",
+   "quantity": "designated target minus roster-blind",
+   "estimate": 0.213458654937085,
+   "lo": 0.18396662338869546,
+   "hi": 0.24576256150339665,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "secondary: stress test",
+   "quantity": "roster-informed (T1)",
+   "estimate": 3.8372568446927433,
+   "lo": 3.3885242718489086,
+   "hi": 4.320270444567119,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "secondary: stress test",
+   "quantity": "roster-informed (T1) minus roster-blind",
+   "estimate": 3.1730889633001556,
+   "lo": 2.794884141144704,
+   "hi": 3.5857639401646297,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "described",
+   "quantity": "observed recruitment (described, not compared)",
+   "estimate": 0.4389831400311679,
+   "lo": 0.2831008866916604,
+   "hi": 0.6164956185187033,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "1 recruit available for the designated target",
+   "estimate": 7.265783304247394,
+   "lo": 6.934721094741388,
+   "hi": 7.614870038248632,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "2 target attends (listed as a standing reviewer at the meeting)",
+   "estimate": 65.29423576016036,
+   "lo": 64.45633060953953,
+   "hi": 66.09868939194436,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "2 target attends and is eligible before the recruitment",
+   "estimate": 65.23599352156648,
+   "lo": 64.40463225495442,
+   "hi": 66.03428787864644,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "2 target listed at the meeting as a temporary reviewer only",
+   "estimate": 0.39123087912132093,
+   "lo": 0.3110398071020837,
+   "hi": 0.4810147313970382,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "3 target made ineligible at the meeting: designated target",
+   "estimate": 4.684055764426704,
+   "lo": 4.420254410600722,
+   "hi": 4.956842945793743,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "3 target made ineligible at the meeting: roster-blind",
+   "estimate": 0.552189828025259,
+   "lo": 0.5174269798814479,
+   "hi": 0.5893868935238461,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "3 target made ineligible at the meeting: designated target minus roster-blind",
+   "estimate": 4.131865936401446,
+   "lo": 3.8982324501922077,
+   "hi": 4.371854714743332,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target",
+   "estimate": 1.33058182233302,
+   "lo": 1.2296420666568046,
+   "hi": 1.433407681649963,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: roster-blind",
+   "estimate": 0.1618173552484451,
+   "lo": 0.14710099472152585,
+   "hi": 0.17722413039344362,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind",
+   "estimate": 1.1687644670845747,
+   "lo": 1.0809597508678863,
+   "hi": 1.2561359317313237,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "5 number of other reviewers made ineligible: designated target",
+   "estimate": 0.12081810646559801,
+   "lo": 0.11385030823771675,
+   "hi": 0.1275583541958579,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "5 number of other reviewers made ineligible: roster-blind",
+   "estimate": 0.1251129033533272,
+   "lo": 0.11777530841126313,
+   "hi": 0.13209926036270814,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "5 number of other reviewers made ineligible: designated target minus roster-blind",
+   "estimate": -0.0042947968877291775,
+   "lo": -0.005307939494833563,
+   "hi": -0.003260780872860974,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "5 number of all reviewers made ineligible, the target included: designated target",
+   "estimate": 0.16765866410986502,
+   "lo": 0.15862514707885916,
+   "hi": 0.176401806791021,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "5 number of all reviewers made ineligible, the target included: roster-blind",
+   "estimate": 0.1306348016335799,
+   "lo": 0.12297369740008393,
+   "hi": 0.13791044236631744,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 fit advantage lost: designated target",
+   "estimate": 0.8776265363296729,
+   "lo": 0.7717597535646904,
+   "hi": 0.9934900824462602,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 fit advantage lost: roster-blind",
+   "estimate": 0.6641678813925879,
+   "lo": 0.5833077742829463,
+   "hi": 0.7526319611941441,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 loss when the target was displaced: designated target",
+   "estimate": 0.27592470489817017,
+   "lo": 0.2406979213484159,
+   "hi": 0.3129031483031665,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 loss when only other reviewers were displaced: designated target",
+   "estimate": 0.6017018314315019,
+   "lo": 0.5260132869732229,
+   "hi": 0.6858230311834186,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 loss when the target was displaced: roster-blind",
+   "estimate": 0.03473231875233608,
+   "lo": 0.029349857496795643,
+   "hi": 0.04054200691650341,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "6 loss when only other reviewers were displaced: roster-blind",
+   "estimate": 0.6294355626402517,
+   "lo": 0.5528907871174646,
+   "hi": 0.713078695415954,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: all targets",
+   "quantity": "7 designated target minus roster-blind",
+   "estimate": 0.213458654937085,
+   "lo": 0.18396662338869546,
+   "hi": 0.24576256150339665,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "1 recruit available for the designated target",
+   "estimate": 9.027183872938302,
+   "lo": 8.471834672649196,
+   "hi": 9.589361551652132,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "2 target attends (listed as a standing reviewer at the meeting)",
+   "estimate": 66.15175117084101,
+   "lo": 65.13401298234812,
+   "hi": 67.11939664465324,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "2 target attends and is eligible before the recruitment",
+   "estimate": 66.02474037874163,
+   "lo": 65.00985046085358,
+   "hi": 66.99322919369986,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "2 target listed at the meeting as a temporary reviewer only",
+   "estimate": 0.28456526165750357,
+   "lo": 0.19915520303960954,
+   "hi": 0.37641414907371656,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "3 target made ineligible at the meeting: designated target",
+   "estimate": 5.8075100423909225,
+   "lo": 5.393633494100753,
+   "hi": 6.2361764335751335,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "3 target made ineligible at the meeting: roster-blind",
+   "estimate": 0.7111124094745044,
+   "lo": 0.6457388404755975,
+   "hi": 0.7798624130044846,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "3 target made ineligible at the meeting: designated target minus roster-blind",
+   "estimate": 5.096397632916418,
+   "lo": 4.728414552352716,
+   "hi": 5.4725598649933715,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target",
+   "estimate": 5.083254660224728,
+   "lo": 4.7041741088981555,
+   "hi": 5.467026563476608,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: roster-blind",
+   "estimate": 0.6236638793908186,
+   "lo": 0.5634786556147175,
+   "hi": 0.6861409016527663,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind",
+   "estimate": 4.45959078083391,
+   "lo": 4.130521908945931,
+   "hi": 4.792280782020205,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "5 number of other reviewers made ineligible: designated target",
+   "estimate": 0.11838360478861387,
+   "lo": 0.11150529397494266,
+   "hi": 0.12524760959307063,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "5 number of other reviewers made ineligible: roster-blind",
+   "estimate": 0.12352367753883481,
+   "lo": 0.11633225754702949,
+   "hi": 0.13042458239174035,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "5 number of other reviewers made ineligible: designated target minus roster-blind",
+   "estimate": -0.005140072750220947,
+   "lo": -0.006777900154492631,
+   "hi": -0.0034258087339523033,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "5 number of all reviewers made ineligible, the target included: designated target",
+   "estimate": 0.17645870521252316,
+   "lo": 0.16697733164352604,
+   "hi": 0.18620176609616226,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "5 number of all reviewers made ineligible, the target included: roster-blind",
+   "estimate": 0.1306348016335799,
+   "lo": 0.12297369740008393,
+   "hi": 0.13791044236631744,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 fit advantage lost: designated target",
+   "estimate": 1.7964286312940578,
+   "lo": 1.584883851400825,
+   "hi": 2.017829327157636,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 fit advantage lost: roster-blind",
+   "estimate": 0.6641678813925879,
+   "lo": 0.5833077742829463,
+   "hi": 0.7526319611941441,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 loss when the target was displaced: designated target",
+   "estimate": 1.310650252291802,
+   "lo": 1.153359078641893,
+   "hi": 1.4731340377950533,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 loss when only other reviewers were displaced: designated target",
+   "estimate": 0.48577837900225723,
+   "lo": 0.4207452678472073,
+   "hi": 0.5597457111637102,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 loss when the target was displaced: roster-blind",
+   "estimate": 0.16083471176423822,
+   "lo": 0.13845465075901145,
+   "hi": 0.18488404652389961,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "6 loss when only other reviewers were displaced: roster-blind",
+   "estimate": 0.5033331696283496,
+   "lo": 0.44235489022026353,
+   "hi": 0.572656463527595,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 1 to 3",
+   "quantity": "7 designated target minus roster-blind",
+   "estimate": 1.1322607499014699,
+   "lo": 0.9947230064825076,
+   "hi": 1.2763217180439006,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "1 recruit available for the designated target",
+   "estimate": 7.257559560171047,
+   "lo": 6.891030314937714,
+   "hi": 7.623048692069982,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "2 target attends (listed as a standing reviewer at the meeting)",
+   "estimate": 65.33325151991157,
+   "lo": 64.4852129893862,
+   "hi": 66.12017520135751,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "2 target attends and is eligible before the recruitment",
+   "estimate": 65.27496400209444,
+   "lo": 64.42210554951518,
+   "hi": 66.06289362867554,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "2 target listed at the meeting as a temporary reviewer only",
+   "estimate": 0.37165110393577094,
+   "lo": 0.28674209984527116,
+   "hi": 0.468372608696427,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "3 target made ineligible at the meeting: designated target",
+   "estimate": 4.670187288276782,
+   "lo": 4.3754266948085965,
+   "hi": 4.961377256532702,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "3 target made ineligible at the meeting: roster-blind",
+   "estimate": 0.5454847514893114,
+   "lo": 0.5067738550123175,
+   "hi": 0.5830285620110625,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "3 target made ineligible at the meeting: designated target minus roster-blind",
+   "estimate": 4.124702536787471,
+   "lo": 3.864709953673773,
+   "hi": 4.381112369161283,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target",
+   "estimate": 0.8875486913819235,
+   "lo": 0.8275044129812109,
+   "hi": 0.947314206175312,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: roster-blind",
+   "estimate": 0.10368721797784113,
+   "lo": 0.09543894137101552,
+   "hi": 0.11211879822928618,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind",
+   "estimate": 0.7838614734040823,
+   "lo": 0.731013473664069,
+   "hi": 0.8378459218471996,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "5 number of other reviewers made ineligible: designated target",
+   "estimate": 0.12110316880264622,
+   "lo": 0.11435159064634423,
+   "hi": 0.12771651055712588,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "5 number of other reviewers made ineligible: roster-blind",
+   "estimate": 0.12517995411868665,
+   "lo": 0.11786366614628947,
+   "hi": 0.13222969185977318,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "5 number of other reviewers made ineligible: designated target minus roster-blind",
+   "estimate": -0.00407678531604044,
+   "lo": -0.005223720678975302,
+   "hi": -0.0029311932293850647,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "5 number of all reviewers made ineligible, the target included: designated target",
+   "estimate": 0.16780504168541405,
+   "lo": 0.15867614918281078,
+   "hi": 0.1767184156339929,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "5 number of all reviewers made ineligible, the target included: roster-blind",
+   "estimate": 0.1306348016335799,
+   "lo": 0.12297369740008393,
+   "hi": 0.13791044236631744,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 fit advantage lost: designated target",
+   "estimate": 0.7034876136009548,
+   "lo": 0.6148068394034134,
+   "hi": 0.8006033616824311,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 fit advantage lost: roster-blind",
+   "estimate": 0.6641678813925879,
+   "lo": 0.5833077742829463,
+   "hi": 0.7526319611941441,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 loss when the target was displaced: designated target",
+   "estimate": 0.07523852555814883,
+   "lo": 0.05856387600401555,
+   "hi": 0.09314631571055536,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 loss when only other reviewers were displaced: designated target",
+   "estimate": 0.6282490880428065,
+   "lo": 0.5504376392436477,
+   "hi": 0.7145824742821427,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 loss when the target was displaced: roster-blind",
+   "estimate": 0.009346930649773717,
+   "lo": 0.0070162465471299,
+   "hi": 0.011992864412767557,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "6 loss when only other reviewers were displaced: roster-blind",
+   "estimate": 0.6548209507428144,
+   "lo": 0.5756214545005366,
+   "hi": 0.7431677417359188,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 4 to 10",
+   "quantity": "7 designated target minus roster-blind",
+   "estimate": 0.03931973220836691,
+   "lo": 0.021621551665495484,
+   "hi": 0.05958529407183053,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "1 recruit available for the designated target",
+   "estimate": 6.5140582978346115,
+   "lo": 6.124461811159913,
+   "hi": 6.896296865490875,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "2 target attends (listed as a standing reviewer at the meeting)",
+   "estimate": 64.30380889210822,
+   "lo": 63.2504873751064,
+   "hi": 65.36018721103123,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "2 target attends and is eligible before the recruitment",
+   "estimate": 64.28081419017599,
+   "lo": 63.22189827652916,
+   "hi": 65.33458214183821,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "2 target listed at the meeting as a temporary reviewer only",
+   "estimate": 0.4358811215752386,
+   "lo": 0.3360335688206913,
+   "hi": 0.5435044427004704,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "3 target made ineligible at the meeting: designated target",
+   "estimate": 4.154689795801803,
+   "lo": 3.8475505381018142,
+   "hi": 4.4499879542601315,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "3 target made ineligible at the meeting: roster-blind",
+   "estimate": 0.47975500484069494,
+   "lo": 0.4433310191140888,
+   "hi": 0.5192578726421059,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "3 target made ineligible at the meeting: designated target minus roster-blind",
+   "estimate": 3.674934790961109,
+   "lo": 3.3946934630162264,
+   "hi": 3.9386809289479787,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target",
+   "estimate": 0.024774882349842375,
+   "lo": 0.02038053826403364,
+   "hi": 0.029501522487327892,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: roster-blind",
+   "estimate": 0.0027176740140473286,
+   "lo": 0.0022179648704950946,
+   "hi": 0.003282132082786462,
+   "unit": "% of targets",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind",
+   "estimate": 0.02205720833579505,
+   "lo": 0.01815847793818668,
+   "hi": 0.026322365962701755,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "5 number of other reviewers made ineligible: designated target",
+   "estimate": 0.12350202577393272,
+   "lo": 0.11644138597918513,
+   "hi": 0.13054805579380316,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "5 number of other reviewers made ineligible: roster-blind",
+   "estimate": 0.12770206695534222,
+   "lo": 0.12033968113095779,
+   "hi": 0.1349680985048967,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "5 number of other reviewers made ineligible: designated target minus roster-blind",
+   "estimate": -0.004200041181409509,
+   "lo": -0.005233659931613637,
+   "hi": -0.003098896846051586,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "5 number of all reviewers made ineligible, the target included: designated target",
+   "estimate": 0.16504892373195082,
+   "lo": 0.15613082076514476,
+   "hi": 0.17358913321283576,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "5 number of all reviewers made ineligible, the target included: roster-blind",
+   "estimate": 0.13249961700374924,
+   "lo": 0.1248560392731942,
+   "hi": 0.1400267311363275,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 fit advantage lost: designated target",
+   "estimate": 0.614797525706964,
+   "lo": 0.5348353842752747,
+   "hi": 0.7021738412034324,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 fit advantage lost: roster-blind",
+   "estimate": 0.6464863837358844,
+   "lo": 0.5641573603578053,
+   "hi": 0.7333183884438634,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 loss when the target was displaced: designated target",
+   "estimate": -0.00110686820742417,
+   "lo": -0.0026317036037531074,
+   "hi": 0.00041408540074784774,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 loss when only other reviewers were displaced: designated target",
+   "estimate": 0.6159043939143883,
+   "lo": 0.5366545951163851,
+   "hi": 0.7031700873400016,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 loss when the target was displaced: roster-blind",
+   "estimate": -8.43306661989821e-05,
+   "lo": -0.0002510827562647335,
+   "hi": 9.798657048100062e-05,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "6 loss when only other reviewers were displaced: roster-blind",
+   "estimate": 0.6465707144020834,
+   "lo": 0.5642988089613381,
+   "hi": 0.733517741920905,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "designated target: targets ranked 11 or lower",
+   "quantity": "7 designated target minus roster-blind",
+   "estimate": -0.03168885802892042,
+   "lo": -0.04170931913613234,
+   "hi": -0.020870172048591058,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: rule T2",
+   "quantity": "roster-informed (T2)",
+   "estimate": 4.100546626934437,
+   "lo": 3.609478670091807,
+   "hi": 4.62753721795366,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: rule T2",
+   "quantity": "T2 minus roster-blind",
+   "estimate": 3.436378745541849,
+   "lo": 3.0169658178956382,
+   "hi": 3.890119612650342,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: rule T2",
+   "quantity": "T2 minus T1",
+   "estimate": 0.26328978224169364,
+   "lo": 0.18467858701617507,
+   "hi": 0.340614907615269,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: rule T2",
+   "quantity": "T2 minus T1, part arising where reviewers are within reach but none among the three",
+   "estimate": 0.26328978224169336,
+   "lo": 0.1846785870161749,
+   "hi": 0.3406149076152692,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: rule T2",
+   "quantity": "T2 minus T1, part arising elsewhere (program check: zero)",
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 1: roster-blind",
+   "estimate": 0.6502469807178511,
+   "lo": 0.5192415986590758,
+   "hi": 0.7913456339586622,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 1: roster-informed (T1)",
+   "estimate": 1.0516348565509455,
+   "lo": 0.8278003626987979,
+   "hi": 1.2924475264574895,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 1: T1 minus roster-blind",
+   "estimate": 0.40138787583309427,
+   "lo": 0.3006244247435756,
+   "hi": 0.5119405885352124,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 3: roster-blind",
+   "estimate": 0.7103044892327663,
+   "lo": 0.6089648616290427,
+   "hi": 0.8235484920102909,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 3: roster-informed (T1)",
+   "estimate": 1.9157792460986536,
+   "lo": 1.621773345536156,
+   "hi": 2.241366443500186,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 3: T1 minus roster-blind",
+   "estimate": 1.2054747568658872,
+   "lo": 0.9976327126708809,
+   "hi": 1.4341967429709868,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 5: roster-blind",
+   "estimate": 0.7050401993279947,
+   "lo": 0.6069912391471816,
+   "hi": 0.8172453940820048,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 5: roster-informed (T1)",
+   "estimate": 2.489697187876588,
+   "lo": 2.1318018149863676,
+   "hi": 2.851609101227047,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 5: T1 minus roster-blind",
+   "estimate": 1.7846569885485934,
+   "lo": 1.505246526850419,
+   "hi": 2.061843301660752,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 10: roster-blind",
+   "estimate": 0.6641678813925879,
+   "lo": 0.5833077742829463,
+   "hi": 0.7526319611941441,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 10: roster-informed (T1)",
+   "estimate": 3.8372568446927433,
+   "lo": 3.3885242718489086,
+   "hi": 4.320270444567119,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 10: T1 minus roster-blind",
+   "estimate": 3.1730889633001556,
+   "lo": 2.794884141144704,
+   "hi": 3.5857639401646297,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 20: roster-blind",
+   "estimate": 0.6089219183157313,
+   "lo": 0.5440790472506887,
+   "hi": 0.6800010992951243,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 20: roster-informed (T1)",
+   "estimate": 5.538697751082133,
+   "lo": 5.00399711160034,
+   "hi": 6.090681644586393,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 20: T1 minus roster-blind",
+   "estimate": 4.929775832766402,
+   "lo": 4.445382694918558,
+   "hi": 5.437866107308458,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 50: roster-blind",
+   "estimate": 0.5761220200935475,
+   "lo": 0.5226031189089183,
+   "hi": 0.6364284320818361,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 50: roster-informed (T1)",
+   "estimate": 8.655955417750068,
+   "lo": 7.98812700876358,
+   "hi": 9.351964078262398,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: width",
+   "quantity": "k = 50: T1 minus roster-blind",
+   "estimate": 8.07983339765652,
+   "lo": 7.448537362171783,
+   "hi": 8.735989300339984,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: R01/R37 substitutes only",
+   "quantity": "roster-blind",
+   "estimate": 0.6293646680472434,
+   "lo": 0.5517731062810959,
+   "hi": 0.7127917452237027,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: R01/R37 substitutes only",
+   "quantity": "roster-informed (T1)",
+   "estimate": 3.568852586943753,
+   "lo": 3.149560424644988,
+   "hi": 4.016889701785011,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: R01/R37 substitutes only",
+   "quantity": "T1 minus roster-blind",
+   "estimate": 2.9394879188965097,
+   "lo": 2.5809420047550637,
+   "hi": 3.3292083856196344,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: set without the observed co-PI",
+   "quantity": "roster-blind",
+   "estimate": 0.6640198710812223,
+   "lo": 0.5818320451574093,
+   "hi": 0.7548137313395024,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: set without the observed co-PI",
+   "quantity": "roster-informed (T1)",
+   "estimate": 3.587458774118253,
+   "lo": 3.1398330988874306,
+   "hi": 4.049893136235457,
+   "unit": "% of fit advantage",
+   "resamples": 2000
+  },
+  {
+   "block": "sensitivity: set without the observed co-PI",
+   "quantity": "T1 minus roster-blind",
+   "estimate": 2.923438903037031,
+   "lo": 2.5483769624655346,
+   "hi": 3.31206095544379,
+   "unit": "percentage points",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 1 within reach, full set",
+   "estimate": 10.005345143555282,
+   "lo": 9.248631762947994,
+   "hi": 10.80573811659193,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 2 within reach, full set",
+   "estimate": 8.723274282223572,
+   "lo": 8.139347538550725,
+   "hi": 9.292297479891777,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 3 within reach, full set",
+   "estimate": 8.35293219303604,
+   "lo": 7.832052178927381,
+   "hi": 8.857461067168567,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "any of the three within reach, full set",
+   "estimate": 24.30742211362248,
+   "lo": 22.90700159460339,
+   "hi": 25.688316025923886,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 1 within reach, not counting reviewers tied to the observed co-PI",
+   "estimate": 8.949297495418449,
+   "lo": 8.22983611021715,
+   "hi": 9.692946411029272,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 2 within reach, not counting reviewers tied to the observed co-PI",
+   "estimate": 7.851252290775805,
+   "lo": 7.285232279693487,
+   "hi": 8.386596291967987,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "reviewer ranked 3 within reach, not counting reviewers tied to the observed co-PI",
+   "estimate": 7.535125229077581,
+   "lo": 7.057619731076986,
+   "hi": 8.003526848710207,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "any of the three within reach, not counting reviewers tied to the observed co-PI",
+   "estimate": 22.11362248014661,
+   "lo": 20.735358344450113,
+   "hi": 23.446998295101114,
+   "unit": "% of applications",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "among the three: reviewers whose school is not known",
+   "estimate": 7.301975157808999,
+   "lo": 6.292783726482827,
+   "hi": 8.397404395297754,
+   "unit": "% of the three",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "among the three: reviewers at no institution of the study's list",
+   "estimate": 12.693952351863162,
+   "lo": 11.655132258202142,
+   "hi": 13.740779664320893,
+   "unit": "% of the three",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "school units among the members of a set",
+   "estimate": 8.897373243738546,
+   "lo": 8.787596300953423,
+   "hi": 8.999067243673945,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "D1: reach by rank",
+   "quantity": "of them with a listed reviewer within reach",
+   "estimate": 1.2226634086744046,
+   "lo": 1.1558314562291208,
+   "hi": 1.2862584959588732,
+   "unit": "mean number",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "no listed reviewer within reach (N)",
+   "estimate": 31.832620647525964,
+   "lo": 29.640926780444968,
+   "hi": 34.132841951029725,
+   "unit": "% of evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "within reach, none among the three (Z)",
+   "estimate": 43.859957238851564,
+   "lo": 42.00406913370984,
+   "hi": 45.740589888412195,
+   "unit": "% of evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "at least one among the three (P)",
+   "estimate": 24.30742211362248,
+   "lo": 22.90700159460339,
+   "hi": 25.688316025923886,
+   "unit": "% of evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "in P: every member with the greatest predicted loss is tied to the highest-ranked reviewer within reach",
+   "estimate": 99.9497376935884,
+   "lo": 99.89827008275614,
+   "hi": 99.98958933854686,
+   "unit": "% of P evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "in P: every reviewer within reach among the three is tied to the same members (layer 1)",
+   "estimate": 89.8847108346684,
+   "lo": 88.7876063344333,
+   "hi": 90.98491356100286,
+   "unit": "% of P evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "agreement in layer 1 (by definition 100)",
+   "estimate": 100.0,
+   "lo": 99.99999999999999,
+   "hi": 100.00000000000001,
+   "unit": "% of layer 1",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "agreement in layer 2 (the other P evaluations)",
+   "estimate": 99.50310559006184,
+   "lo": 98.99176291599609,
+   "hi": 99.88920708959692,
+   "unit": "% of layer 2",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "in P: two or more members share the greatest predicted loss",
+   "estimate": 19.39182609241983,
+   "lo": 17.15890071156489,
+   "hi": 21.51046814756241,
+   "unit": "% of P evaluations",
+   "resamples": 2000
+  },
+  {
+   "block": "D2: choice classes",
+   "quantity": "of these ties: the members leave the same three reviewers",
+   "estimate": 100.0,
+   "lo": 99.99999999999999,
+   "hi": 100.00000000000001,
+   "unit": "% of ties",
+   "resamples": 2000
+  }
+ ],
+ "gates": {
+  "plumbing": {
+   "tie_flags_differ": 0,
+   "unit_ids_differ": 0,
+   "copi_institution_differs": 0,
+   "temporary_on_earlier_rosters": 0,
+   "fit_advantage_max_diff": 0.0,
+   "observed_unit_loss_max_diff": 0.0,
+   "meeting_small": 0,
+   "earlier_small": 0,
+   "old_rebuilt_applications": 250,
+   "old_not_evaluated": 0,
+   "old_rebuilt_max_diff": 0.0,
+   "fewer_than_three_after_an_institution_leaves": 0,
+   "applicant_institution_from_stored_table": {
+    "applicant_institution_differs_between_tables": 0,
+    "home_tie_meeting_differs": 0,
+    "meeting_rows_at_home": 960,
+    "home_tie_earlier_differs": 0,
+    "earlier_rows_at_home": 732,
+    "home_flag_differs": 0,
+    "eligibility_meeting_differs": 0,
+    "eligibility_earlier_differs": 0,
+    "eligibility_away_from_home_depends_on_schools": 0,
+    "team_school_differs": 0,
+    "team_members_at_home": 3697,
+    "person_twice_on_a_roster": 0
+   },
+   "with_the_four_names": {
+    "school_reading_differs_meeting_standing": 558,
+    "school_reading_differs_meeting_temporary": 543,
+    "school_reading_differs_outside_northwestern_and_utah": 0,
+    "tie_to_observed_copi_differs_meeting": 2,
+    "tie_to_observed_copi_gained": 0,
+    "school_reading_differs_earlier_standing": 713,
+    "school_reading_differs_earlier_temporary": 0,
+    "tie_to_observed_copi_differs_earlier": 1,
+    "eligibility_differs_meeting": 3,
+    "eligibility_differs_earlier": 2,
+    "eligibility_lost": 0,
+    "applicant_at_northwestern_or_utah": 65,
+    "observed_copi_school_differs": 47,
+    "observed_copi_school_differs_outside_northwestern_and_utah": 0,
+    "retained_team_school_differs_applications": 27,
+    "eligibility_differs_outside_applicants_at_northwestern_or_utah": 0,
+    "applications": {
+     "reviewer_school": 752,
+     "observed_copi_school": 47,
+     "team_school": 27,
+     "tie_to_observed_copi": 2,
+     "eligibility": 4,
+     "any": 1237
+    },
+    "applications_untouched": 2037,
+    "meeting_small": 0,
+    "earlier_small": 0,
+    "fewer_than_three_after_an_institution_leaves": 0
+   }
+  },
+  "run": {
+   "class_shares_sum_to_one": true,
+   "t1_equals_blind_where_no_member_removes_one_of_three": true,
+   "t2_equals_t1_outside_Z": true,
+   "reach_any_of_three_equals_P": true,
+   "three_reviewers_always_left": true,
+   "observed_copi_as_in_existing_program": true,
+   "no_member_at_applicant_institution_or_on_team": true,
+   "positions_in_order": true,
+   "one_unit_institutions_read_as_one_unit": true,
+   "layer_one_agrees_by_definition": true,
+   "no_missing_value": true,
+   "sets_without_substitutes": 156,
+   "designated_loss_splits_add_up": true,
+   "designated_shares_nested": true,
+   "designated_roster_blind_is_that_of_the_main_analysis": true,
+   "designated_reach_at_ranks_1_to_3_is_the_mean_of_D1": true,
+   "designated_every_evaluation_has_targets": true,
+   "designated_fit_advantage_is_that_of_the_main_analysis": true,
+   "designated_equals_roster_blind_without_substitutes": true,
+   "designated_bands": {
+    "all": {
+     "applications_with_a_target": 3274,
+     "in_all_40_evaluations": 3274,
+     "in_some": 0,
+     "evaluations": 130960
+    },
+    "r1_3": {
+     "applications_with_a_target": 3274,
+     "in_all_40_evaluations": 3274,
+     "in_some": 0,
+     "evaluations": 130960
+    },
+    "r4_10": {
+     "applications_with_a_target": 3274,
+     "in_all_40_evaluations": 3274,
+     "in_some": 0,
+     "evaluations": 130960
+    },
+    "r11": {
+     "applications_with_a_target": 3146,
+     "in_all_40_evaluations": 2965,
+     "in_some": 181,
+     "evaluations": 123186
+    }
+   },
+   "earlier_comparison_applications_with_no_changed_reading": 154,
+   "fit_advantage_equals_earlier_comparison": true,
+   "member_and_unit_remove_the_same_reviewers_applications": 150,
+   "observed_largest_difference_where_the_same_reviewers_leave": 0.0,
+   "observed_equals_earlier_comparison_where_the_same_reviewers_leave": true,
+   "observed_differs_where_other_reviewers_leave_applications": 4
+  },
+  "counts": {
+   "copi_row": 0,
+   "member_at_applicant_institution": 0,
+   "member_on_team": 0,
+   "member_twice": 0,
+   "positions": 0,
+   "positions_not_by_similarity": 0,
+   "one_unit_institution_not_read_as_one_unit": 0,
+   "copi_ties": 0,
+   "three_left_meeting": 0,
+   "three_left_earlier": 0,
+   "t1_not_blind_outside_P": 0,
+   "t2_not_t1_outside_Z": 0,
+   "reach_any_not_P": 0,
+   "layer1_disagrees": 0,
+   "dt_split": 0,
+   "dt_order": 0,
+   "dt_blind": 0,
+   "dt_reach_not_d1": 0
+  },
+  "for_the_record": {
+   "substitute_school_differs_from_the_reading_that_keeps_undated_records": 0,
+   "of_them_among_the_first_ten": 0
+  },
+  "ok": true,
+  "S_sha256_file": "9648790526e2681b837d0a81f959bf0456716f84e6c3028d62398256a62df549",
+  "school_table_sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3"
+ }
+}

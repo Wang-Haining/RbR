@@ -1,0 +1,15 @@
+primary measure by within-group section recovery (MRR): medcpt 0.823, specter2 0.823, tfidf 0.819 -> specter2
+school rule: same-institution seats 16679, of them not tied by school 2682 (standing 1553)
+institution flag layers | ROR both sides (v5): standing seats 6626, applications 13.2% | L1 applicant organization, people-linked: standing seats 8213, applications 16.3% | L2 + ROR same state: standing seats 8582, applications 17.0% | L3 + co-PI institutions (NIH): standing seats 9342, applications 18.3%
+applications 48852 (dropped, PI is a standing member: 94; meeting on or after budget start: 12) | meetings 6072 | sections 305 | standing seats 759877 | temporary seats 717804
+standing seats matched to OpenAlex 0.918 | scored: tfidf 0.896, specter2 0.896, medcpt 0.896
+layer ROR both sides (v5): institution only top1 1.057 (0.979-1.135), applications 5039; all same-institution top1 1.256 (1.182-1.335)
+layer L1 applicant organization, people-linked: institution only top1 1.027 (0.949-1.100), applications 6169; all same-institution top1 1.234 (1.165-1.305)
+layer L2 + ROR same state: institution only top1 1.033 (0.964-1.102), applications 6442; all same-institution top1 1.238 (1.172-1.305)
+layer L3 + co-PI institutions (NIH): institution only top1 1.036 (0.968-1.102), applications 6938; all same-institution top1 1.233 (1.169-1.293)
+coauthor pairs whose smallest shared paper has one author: 0
+author-count bands (smallest shared paper): 0-5 seats 1111 position 22.6 vs 41.4 top1 2.16; 5-10 seats 2768 position 24.7 vs 42.4 top1 2.28; 10-20 seats 2668 position 23.5 vs 40.4 top1 2.04; 20-50 seats 1447 position 22.3 vs 39.8 top1 2.12; 50-100 seats 595 position 25.9 vs 42.1 top1 2.24; 100-inf seats 2059 position 32.6 vs 43.0 top1 1.49
+scale (% of applications, standing): strict 23.3, strict_any 23.7, inst 15.3, inst_any 15.7, collab 11.6, co20 11.4, c_co 15.5, c_grant 0.7
+closest flagged 4.8% (expected 2.7%) | replacement: closest_flagged 2348.0, temporary_as_close 580.0, temporary_as_close_% 24.7, no_scored_free_temporary 7.0, free_temporary_less_close 1761.0, closest_coauthor 1828.0, closest_not_flagged 46448.0, temporary_as_close_unflagged_% 36.7
+H2: seats 6502.00, reviewers 3403.00, own 23.90, other 39.32, difference 15.42, lo 14.70, hi 16.18
+sections with >=20 coauthor seats 121; top-3 ratio above 1 in 119, lower bound above 1 in 103

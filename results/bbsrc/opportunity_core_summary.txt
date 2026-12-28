@@ -1,0 +1,8 @@
+ranked applications 907 | days from the last snapshot to the due date: median 194, p75 398
+[before] applications with a core target 907 | scored core members per application: median 7 | main target is a core member 31.2% | core target's rank among members with no tie: median 2
+   all rounds: n 907 | core target has a candidate 64.2% | random core member with no tie 57.4% | fit loss median 0.09 roster SD, 7% of the fit advantage
+   from 2020RM1: n 469 | core target has a candidate 87.2% | random core member with no tie 79.7% | fit loss median 0.10 roster SD, 8% of the fit advantage
+[both] applications with a core target 862 | scored core members per application: median 5 | main target is a core member 28.4% | core target's rank among members with no tie: median 3
+   all rounds: n 862 | core target has a candidate 62.1% | random core member with no tie 55.1% | fit loss median 0.07 roster SD, 6% of the fit advantage
+   from 2020RM1: n 424 | core target has a candidate 86.6% | random core member with no tie 78.2% | fit loss median 0.09 roster SD, 6% of the fit advantage
+members on the core or pool list: last capture before the due date 85.1%, or the first after 92.9% | core alone 32.3% | main target listed: before 88.1%, either 93.8% | days from the last pool capture to the due date: median 348

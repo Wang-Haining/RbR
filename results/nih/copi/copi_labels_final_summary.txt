@@ -1,0 +1,6 @@
+co-PI appearances 14,403 | label rows 13,963 (with a baseline institution 6,890, without 7,073) | appearances with a baseline institution but no label row 0
+institution known: baseline rule 6,946 (48.2%) | set B 13,726 (95.3%) | set A 12,579 (87.3%)
+institution on a canonical id: baseline rule 6,946 | set B 12,711 | set A 11,882
+appearances with a baseline institution whose institution changed: set B 294 (to another canonical id 278, to none 16) | set A 143
+label rows by source, set B: rule 6,541, label 5,773, label (reviewed) 1,224, unknown 253, unknown (reviewed) 66, rule (reviewed) 55, reviewer institution 51
+verdicts: blank 12,567, ok 1,224, x 66, rule 55, institution id 51

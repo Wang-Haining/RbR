@@ -1,0 +1,17 @@
+project-funding grants in divisions I-III 39304 | applications with a call deadline 2015-01 to 2024-10: 7324 in 61 division-rounds | members in office per round: median 23 (min 16, max 30) | members without an institute 7 of 183
+groups of disciplines among the applications 27 | main disciplines 152
+a member's own application, all divisions: n 134 | the member has the highest fit 95.5% | by chance 4.1% | median rank 1 of 27
+a member's own application, division I: n 13 | the member has the highest fit 84.6% | by chance 5.1% | median rank 1 of 20
+a member's own application, division II: n 41 | the member has the highest fit 100.0% | by chance 4.9% | median rank 1 of 21
+a member's own application, division III: n 80 | the member has the highest fit 95.0% | by chance 3.6% | median rank 1 of 29
+members with a fit score on some application 171 of 183
+applications with a member in office among the applicants (left out) 146 | kept 7178
+all divisions: n 7178 | a member in office with no institute tie, drawn at random: same division 62.2%, same group 15.9%, same discipline 6.4%
+division I: n 2055 | a member in office with no institute tie, drawn at random: same division 58.7%, same group 10.3%, same discipline 3.4%
+division II: n 2502 | a member in office with no institute tie, drawn at random: same division 62.7%, same group 12.7%, same discipline 6.3%
+division III: n 2621 | a member in office with no institute tie, drawn at random: same division 64.4%, same group 23.4%, same discipline 8.7%
+ranked applications (five scored members in office, one with no fixed tie) 7173 of 7178
+all divisions: n 7173 | scored members median 22 | most qualified member without an institute 1.5% | most qualified member against a random member with no fixed tie: same division 66.5% against 64.7%, same group 35.9% against 16.6%, same discipline 22.7% against 6.6%
+division I: n 2052 | scored members median 20 | most qualified member without an institute 4.8% | most qualified member against a random member with no fixed tie: same division 64.0% against 60.2%, same group 24.4% against 10.6%, same discipline 13.7% against 3.6%
+division II: n 2501 | scored members median 21 | most qualified member without an institute 0.3% | most qualified member against a random member with no fixed tie: same division 73.9% against 66.8%, same group 42.7% against 13.7%, same discipline 29.7% against 6.7%
+division III: n 2620 | scored members median 29 | most qualified member without an institute 0.0% | most qualified member against a random member with no fixed tie: same division 61.2% against 66.2%, same group 38.4% against 24.0%, same discipline 22.9% against 8.9%

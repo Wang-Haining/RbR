@@ -1,0 +1,7 @@
+why,standing,temporary,all
+also at the applicant institution (identifier match),2,4,6
+also collaborated with the contact PI or a co-PI inside,23,15,38
+"also collaborated, with outside co-PIs only",69,50,119
+is a PI of the application,0,22,22
+no other tie: new exclusion by institution alone,506,409,915
+all,600,500,1100

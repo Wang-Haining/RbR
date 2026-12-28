@@ -1,0 +1,26 @@
+{
+ "applications_in_file": 4651,
+ "discussed_applications_with_complete_finals": 2375,
+ "reliability_of_mean_of_three_preliminary_scores": 0.6149722732339047,
+ "within_application_slope": [
+  0.5217849809754256,
+  0.5046076088891034,
+  0.5370788972443036
+ ],
+ "slope_mean_final_on_mean_preliminary": [
+  1.1708264802137625,
+  1.1400362598166094,
+  1.2001676236593606
+ ],
+ "r2_mean_final_on_mean_preliminary": [
+  0.699823415878542,
+  0.6751915122929402,
+  0.7239389483313023
+ ],
+ "transfer_if_co_reviewers_do_not_move": [
+  0.33083317129487977,
+  0.31419363877160905,
+  0.3472879691901615
+ ],
+ "note": "IMPACT_FINAL is each assigned reviewer's own final score; the whole panel's vote is not in the file, so dilution by other voting members is not estimated. transfer_if_co_reviewers_do_not_move is a conditional lower bound of the weight of one reviewer's deviation, with the sampling interval of that bound; it is not an estimate of the weight."
+}

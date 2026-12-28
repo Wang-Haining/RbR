@@ -1,0 +1,3 @@
+committee members 477 | matched 411
+applicants 1529 | matched 1395 | by ORCID 577
+matched with full first name 1727 | ids kept 1981 | median works 134.0

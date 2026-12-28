@@ -1,0 +1,4 @@
+applications,n,outside co-PIs,applications with a new exclusion,"new exclusions, all co-PIs removed together","sum over co-PIs, each added first","sum over co-PIs, each added last",co-PIs who exclude somebody when added first,co-PIs who exclude somebody when added last
+one outside co-PI,3815,3815,669,699,699,699,669,669
+two or more outside co-PIs,641,1371,193,216,242,190,234,182
+all,4456,5186,862,915,941,889,903,851

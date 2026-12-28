@@ -1,0 +1,33 @@
+sample,step,n
+all funded applications,applications of the study,48852
+all funded applications,   meeting before January 2017: fewer than three years of rosters before it,11822
+all funded applications,   meeting January 2017 to April 2026,37030
+all funded applications,   applicant institution not linked to the rosters,1479
+all funded applications,"meetings of January 2017 to April 2026, applicant institution linked to the rosters",35551
+all funded applications,no standing reviewer on the rosters of the year before the due date,1391
+all funded applications,"   of them, the first roster of the study section is dated on or after the due date",1391
+all funded applications,fewer than five of those reviewers have a fit score,0
+all funded applications,ranked on the earlier rosters,34160
+all funded applications,"   of them, no institution in either group",0
+all funded applications,with a listed or an off-roster institution,34160
+all funded applications,   listed institutions only,4590
+all funded applications,   off-roster institutions only,0
+all funded applications,compared: both,29570
+all funded applications,   study sections,267
+all funded applications,   application-institution pairs,640345
+all funded applications,"   listed institutions, unscored ones included",530722
+all funded applications,"   off-roster institutions, unscored ones included",109623
+with an outside co-PI,"meetings of January 2017 to April 2026, applicant institution linked to the rosters",3752
+with an outside co-PI,no standing reviewer on the rosters of the year before the due date,172
+with an outside co-PI,"   of them, the first roster of the study section is dated on or after the due date",172
+with an outside co-PI,fewer than five of those reviewers have a fit score,0
+with an outside co-PI,ranked on the earlier rosters,3580
+with an outside co-PI,"   of them, no institution in either group",0
+with an outside co-PI,with a listed or an off-roster institution,3580
+with an outside co-PI,   listed institutions only,573
+with an outside co-PI,   off-roster institutions only,0
+with an outside co-PI,compared: both,3007
+with an outside co-PI,   study sections,253
+with an outside co-PI,   application-institution pairs,64808
+with an outside co-PI,"   listed institutions, unscored ones included",53892
+with an outside co-PI,"   off-roster institutions, unscored ones included",10916

@@ -1,0 +1,15 @@
+step,applications
+applications with a panel of three (main max row),48726
+collaborator route recuses someone,5479
+institution route recuses someone,5543
+"aimed, meeting roster, measured",45385
+"aimed, rosters before the due date, measured",43666
+ed3: collaborator and aimed (meeting),5127
+ed3 without aimed (before the due date),216
+common,4911
+"common, collaborator row on fewer than 40 evaluations",436
+"common, an aimed, random or roster-mean row on fewer than 40",47
+all40,4449
+with_institution: common and institution,481
+collaborator and institution both recuse someone (any aim),528
+with_institution and all 40 evaluations on every row incl. institution,400

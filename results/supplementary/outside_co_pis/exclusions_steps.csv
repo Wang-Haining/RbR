@@ -1,0 +1,16 @@
+pool,step,applications
+standing,a new exclusion by institution alone,492
+standing,minus: none of the excluded reviewers has a fit score,51
+standing,"minus: a fit score, but fewer than the ten papers that two halves need",18
+standing,"minus: scored in both halves, but no panel of the meeting can be formed",0
+standing,an excluded reviewer who can sit on the panels,423
+standing or temporary,a new exclusion by institution alone,862
+standing or temporary,minus: none of the excluded reviewers has a fit score,98
+standing or temporary,"minus: a fit score, but fewer than the ten papers that two halves need",44
+standing or temporary,"minus: scored in both halves, but no panel of the meeting can be formed",1
+standing or temporary,an excluded reviewer who can sit on the panels,719
+standing or temporary,minus: no panel of standing reviewers alone,1
+standing or temporary,compared with and without temporary reviewers,718
+mail,"applications with a mail reviewer at the co-PI's institution, outside every count above",36
+mail,   without any other new exclusion,28
+mail,   mail reviewers who also sat at the meeting,0

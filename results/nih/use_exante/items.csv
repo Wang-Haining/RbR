@@ -1,0 +1,34 @@
+item,quantity,by earlier rosters,"by earlier rosters, lower","by earlier rosters, upper","by earlier rosters, sample",by attendance,"by attendance, lower","by attendance, upper","by attendance, sample"
+stricter agreement of the review cycle,"adjusted excess per 1,000 institutions, applications with an outside co-PI",-0.0285071773275925,-8.454749243713822,7.482851283825476,"1,435 applications, 228 study sections",3.476077596836169,-2.2542949927100056,8.789274673827608,"1,453 applications, 232 study sections"
+stricter agreement of the review cycle,"adjusted excess per 1,000 institutions, all funded applications",-0.0021868672885009223,-0.8071349920040981,0.6943367099781859,"15,839 applications, 256 study sections",0.33881302330861096,-0.1474334352425601,0.8731746375355469,"16,109 applications, 257 study sections"
+all applications with an outside co-PI,"listed institutions, ranks 1-3: hosting a co-PI",115.0,,,"of 8,467; 3,580 applications with institutions in the test",86.0,,,"of 7,276; 3,633 applications with institutions in the test"
+all applications with an outside co-PI,"   per 1,000, ranks 1-3",13.582142435337191,,,,11.81968114348543,,,
+all applications with an outside co-PI,"listed institutions, ranks 4-10: hosting a co-PI",203.0,,,"of 20,522; 3,580 applications with institutions in the test",166.0,,,"of 17,456; 3,633 applications with institutions in the test"
+all applications with an outside co-PI,"   per 1,000, ranks 4-10",9.891823409024461,,,,9.509624197983502,,,
+all applications with an outside co-PI,"listed institutions, ranks 11+: hosting a co-PI",225.0,,,"of 27,630; 3,580 applications with institutions in the test",91.0,,,"of 11,993; 3,633 applications with institutions in the test"
+all applications with an outside co-PI,"   per 1,000, ranks 11+",8.143322475570033,,,,7.5877595263903945,,,
+all applications with an outside co-PI,distinct applications behind the top-band hits,115.0,,,,86.0,,,
+all applications with an outside co-PI,applications with listed but no off-roster institutions,573.0,,,,473.0,,,
+all applications with an outside co-PI,   their top-band listed institutions hosting a co-PI,23.0,,,"of 1,322",21.0,,,of 946
+all applications with an outside co-PI,"   per 1,000",17.39788199697428,,,,22.198731501057082,,,
+all applications with an outside co-PI,applications whose co-PI's listed institution has no scored reviewer,69.0,,,"3,580 applications with institutions in the test",38.0,,,"3,633 applications with institutions in the test"
+all applications with an outside co-PI,applications whose co-PI's top-band institution is left out for another reviewer's tie,2.0,,,"3,580 applications with institutions in the test",2.0,,,"3,633 applications with institutions in the test"
+wider top bands,"adjusted excess per 1,000 institutions, ranks 1 to 3",4.543745476925542,-0.5253996848888545,9.287918492021415,"3,007 applications, 253 study sections",0.6103385649271419,-4.639963372507612,5.554203548012979,"3,010 applications, 258 study sections"
+wider top bands,   listed institutions in ranks 1 to 3,92.0,,,"of 7,145; off-roster 9 of 1,310",65.0,,,"of 6,330; off-roster 21 of 2,289"
+wider top bands,"adjusted excess per 1,000 institutions, ranks 1 to 5",2.63936030183606,-1.6564117626454362,6.884759009974434,"3,007 applications, 253 study sections",-0.7081339585897636,-4.980323252192644,2.9812872806915482,"3,010 applications, 258 study sections"
+wider top bands,   listed institutions in ranks 1 to 5,148.0,,,"of 12,032; off-roster 18 of 2,209",110.0,,,"of 10,709; off-roster 39 of 3,784"
+wider top bands,"adjusted excess per 1,000 institutions, ranks 1 to 10",1.351721310118727,-1.5364764765023597,4.1777661258580805,"3,007 applications, 253 study sections",-0.20824439069860468,-3.163045427499835,2.446689190941938,"3,010 applications, 258 study sections"
+wider top bands,   listed institutions in ranks 1 to 10,257.0,,,"of 24,428; off-roster 35 of 4,468",208.0,,,"of 21,514; off-roster 72 of 7,728"
+net of ranks 11 and below,"ranks 1 to 3 minus ranks 11 and below, per 1,000 institutions",1.7058671441002524,-4.048610733971214,6.83342914377187,"3,007 applications, 253 study sections",-1.2413687324120988,-6.927241827424761,4.2592906427992405,"3,010 applications, 258 study sections"
+earlier ties of the contact PI,"off-roster institutions of the top band with a tie, per 1,000 (coauthors who never held a standing seat on the study section)",118.3206106870229,,,"3,007 applications, 253 study sections",128.00349497597205,,,"3,010 applications, 258 study sections"
+earlier ties of the contact PI,"   listed institutions of the top band with a tie, per 1,000",150.3149055283415,,,,151.3428120063191,,,
+earlier ties of the contact PI,"   adjusted excess of ties at listed institutions, per 1,000",20.999105169618243,-0.12608375222020057,41.09385925473291,,18.969081034319537,3.62947291594709,34.882195317973846,
+earlier ties of the contact PI,"   adjusted excess of co-PIs with the tie added, per 1,000 institutions",3.763149296384995,-1.1327393028952235,8.25288273200301,,-0.10226404685217613,-5.305218160963527,4.77208361301144,
+earlier ties of the contact PI,"   difference by the tie itself, per 1,000 institutions",37.172830662799754,32.33436477893159,42.038921960415934,,37.56653316468169,32.538036334174954,42.69840546299671,
+earlier ties of the contact PI,"off-roster institutions of the top band with a tie, per 1,000 (coauthors without a standing seat before the due date)",119.8473282442748,,,"3,007 applications, 253 study sections",129.75098296199215,,,"3,010 applications, 258 study sections"
+earlier ties of the contact PI,"   listed institutions of the top band with a tie, per 1,000",150.4548635409377,,,,151.8167456556082,,,
+earlier ties of the contact PI,"   adjusted excess of ties at listed institutions, per 1,000",19.585480620715337,-1.0261151925959573,38.47176923813968,,17.624212877489253,2.234227359045443,33.6793611404892,
+earlier ties of the contact PI,"   adjusted excess of co-PIs with the tie added, per 1,000 institutions",3.8070033098737213,-1.0918062929565866,8.3332697057596,,-0.05439988663961427,-5.275213980398748,4.817547356405772,
+earlier ties of the contact PI,"   difference by the tie itself, per 1,000 institutions",37.6167519868046,32.70292514843115,42.70345378577082,,37.71734126156744,32.585406075276694,43.01075972118254,
+earlier outside co-PI of the contact PI,"difference in hosting a co-PI, per 1,000 institutions",302.71151189632667,215.82145643418468,401.9937585993511,"100 institutions on 94 applications, 31 hosting",317.41597832729576,210.0054967758743,432.5691536188634,"80 institutions on 76 applications, 26 hosting"
+earlier outside co-PI of the contact PI,"adjusted excess with this indicator added, per 1,000 institutions",4.863062204732627,-0.06372043993703096,9.35834843001095,"3,007 applications, 253 study sections",0.7312327092265613,-4.458498678084876,5.72187737306398,"3,010 applications, 258 study sections"

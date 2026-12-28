@@ -1,0 +1,113 @@
+applications 48852 | meetings 6072 | standing seats on a canonical institution 0.876 | applications at a canonical institution 0.959 | standing seats at the applicant institution: ROR 0.0102, canonical 0.0108
+PI records 171149 | on a canonical institution 0.940 | PIs 72883
+multi-PI applications 11673 | co-PI appearances 14368 | with an institution 11850 (0.825) | applications with a co-PI at another institution 4199
+co-PI appearances with any institution 12547 | co-PI institutions: set A, outputs suffix '_A', lookups 14368, from labels 14012
+A ranked_applications 48796 | with_untied_target 48796 | target_linked_% 87.64 | target_rank_median 1.00 | target_rank1_% 95.23 | reachable_% 48.56 | reachable_random_untied_% 44.58 | replacement_rank_median 2.00 | replacement_dpct_median 7.69 | replacement_dpct_mean 8.55 | target_above_median_sd_median 1.59 | replacement_dsd_median 0.37 | replacement_dsd_p75 0.70 | replacement_share_of_gap_median 0.25 | replacement_share_of_gap_p75 0.41 | collateral_any_% 3.74 | collateral_mean_if_any 1.05 | temp_as_close_% 37.42 | temp_as_close_if_reachable_% 36.06 | apps_with_external_coPI 4196 | actual_coPI_at_target_n 44 | actual_coPI_at_target_%_of_ext 1.05 | external_coPIs_calibrated 4833 | coPI_self_same_section_award_% 11.63 | coPI_institution_reachable_% 55.22
+shared-award pairs 524 | traced to a PI 524 | applications with a shared award 517 | of them kept because every award is with a PI at the reviewer's institution 16
+B applications 3451 (meetings 2017-01-31 to 2026-04-23)
+works 5300957 loaded
+B meetings 500, units 11181
+B meetings 1000, units 23324
+B meetings 1500, units 35868
+B meetings 2000, units 48332
+B units
+                  size  sum  per_1000
+unit   band                          
+off    1-3        2143   19      8.87
+       11+        4466   25      5.60
+       4-10       5159   53     10.27
+       unscored   1297   21     16.19
+on     1-3        6880   84     12.21
+       11+       11345   83      7.32
+       4-10      16503  154      9.33
+       unscored   3711   36      9.70
+unseen 1-3         514    5      9.73
+       11+         726    8     11.02
+       4-10       1187   15     12.64
+       unscored    273    1      3.66
+B units by what is known of the school
+                          units  hit_inst  hit  hit_lo  pct_of_band
+unit   band     sch                                                
+off    1-3      one unit    356         3    3       3         16.6
+                school     1647        21   15      13         76.9
+                unknown     140         1    1       0          6.5
+       11+      one unit    761         6    6       6         17.0
+                school     3261        26   17      15         73.0
+                unknown     444         2    2       0          9.9
+       4-10     one unit    924         7    7       7         17.9
+                school     3875        46   38      31         75.1
+                unknown     360         8    8       0          7.0
+       unscored one unit    198         3    3       3         15.3
+                school      421        11   10       9         32.5
+                unknown     678         8    8       0         52.3
+on     1-3      one unit   1245        13   13      13         18.1
+                school     5210        79   62      53         75.7
+                unknown     425         9    9       0          6.2
+       11+      one unit   1872        25   25      25         16.5
+                school     8564        75   51      37         75.5
+                unknown     909         7    7       0          8.0
+       4-10     one unit   2838        27   27      27         17.2
+                school    12645       158  113      94         76.6
+                unknown    1020        14   14       0          6.2
+       unscored one unit    571         7    7       7         15.4
+                school     1573        18   12      11         42.4
+                unknown    1567        17   17       0         42.2
+unseen 1-3      one unit    105         1    1       1         20.4
+                school      375         6    4       3         73.0
+                unknown      34         0    0       0          6.6
+       11+      one unit    138         1    1       1         19.0
+                school      535        10    7       7         73.7
+                unknown      53         0    0       0          7.3
+       4-10     one unit    245         5    5       5         20.6
+                school      867        13   10       7         73.0
+                unknown      75         0    0       0          6.3
+       unscored one unit     30         0    0       0         11.0
+                school      123         1    1       1         45.1
+                unknown     120         0    0       0         44.0
+B institutions of an application with more than one unit 0.54% of 53915 | hits: institution 628, hit 504, hit_lo 379
+B LPM (units, applications, sections, mean top-3 on-roster institutions per application): (47793, 2835, 257, np.float64(2.106172839506173))
+                                        term  beta_per_1000      lo      hi  upper95_one_sided
+0                                     on:1-3          1.125  -3.920   5.809              5.163
+1                                 unseen:1-3          4.664 -12.988  27.183             22.658
+2                                    on:4-10         -1.713  -5.367   1.710              1.238
+3                                unseen:4-10         -1.132 -11.907  11.627              9.205
+4                                     on:11+          1.183  -1.848   4.055              3.691
+5                                 unseen:11+          4.159  -7.244  20.075             16.152
+6                                on:unscored         -5.861 -13.860   1.656              0.479
+7                            unseen:unscored        -14.185 -22.183  -7.195             -8.357
+8                                  band:4-10          1.663  -3.257   6.620              6.006
+9                                   band:11+         -2.910  -7.446   1.435              0.761
+10                             band:unscored          4.694  -3.511  13.370             11.883
+11                                   size5:1          2.991   0.780   5.428              4.966
+12                                     pf5:1          0.441  -2.710   3.642              3.096
+13                                   size5:2          5.194   2.975   7.330              7.035
+14                                     pf5:2         -0.121  -3.528   3.426              2.895
+15                                   size5:3          9.488   6.905  12.275             11.802
+16                                     pf5:3         -3.103  -6.543   0.092             -0.452
+17                                   size5:4         16.365  12.646  20.042             19.492
+18                                     pf5:4         -2.463  -6.323   1.284              0.690
+19                       on:1-3 minus on:11+         -0.059  -5.755   5.865              4.821
+20  excess top-3 hits per 1,000 applications          2.369  -8.257  12.235             10.875
+B LPM, units of known school, hit_lo: (42198, 2800, 256, np.float64(1.975))
+                                        term  beta_per_1000      lo      hi  upper95_one_sided
+0                                     on:1-3          0.114  -4.957   4.906              4.249
+1                                 unseen:1-3          0.995 -14.965  23.565             18.127
+2                                    on:4-10         -0.910  -4.182   2.060              1.519
+3                                unseen:4-10          0.712  -9.270  13.736             10.808
+4                                     on:11+          0.041  -2.762   3.007              2.507
+5                                 unseen:11+          5.019  -7.297  20.519             18.101
+6                                on:unscored        -10.682 -22.689   0.247             -1.319
+7                            unseen:unscored        -17.761 -30.128  -6.689             -8.606
+8                                  band:4-10         -0.030  -4.623   4.595              3.972
+9                                   band:11+         -2.708  -7.533   1.722              0.997
+10                             band:unscored          8.134  -3.116  20.534             18.531
+11                                   size5:1          3.426   1.503   5.723              5.367
+12                                     pf5:1         -1.169  -4.257   1.936              1.428
+13                                   size5:2          5.155   2.906   7.636              7.204
+14                                     pf5:2         -0.617  -4.083   2.742              2.120
+15                                   size5:3          7.871   5.431  10.465             10.050
+16                                     pf5:3         -3.369  -6.872   0.055             -0.500
+17                                   size5:4         14.962  11.347  18.797             18.189
+18                                     pf5:4         -3.136  -6.782   0.373             -0.117
+19                       on:1-3 minus on:11+          0.073  -5.512   5.451              4.596
+20  excess top-3 hits per 1,000 applications          0.225  -9.790   9.688              8.391

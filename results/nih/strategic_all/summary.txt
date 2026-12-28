@@ -1,0 +1,72 @@
+applications 48852 | meetings 6072 | standing seats on a canonical institution 0.876 | applications at a canonical institution 0.959 | standing seats at the applicant institution: ROR 0.0102, canonical 0.0108
+PI records 171149 | on a canonical institution 0.940 | PIs 72883
+multi-PI applications 11673 | co-PI appearances 14368 | with an institution 12677 (0.882) | applications with a co-PI at another institution 4456
+co-PI appearances with any institution 13692 | co-PI institutions: set B, outputs suffix '_B', lookups 14368, from labels 14012
+A ranked_applications 48796 | with_untied_target 48796 | target_linked_% 87.64 | target_rank_median 1.00 | target_rank1_% 95.23 | reachable_% 48.56 | reachable_random_untied_% 44.58 | replacement_rank_median 2.00 | replacement_dpct_median 7.69 | replacement_dpct_mean 8.55 | target_above_median_sd_median 1.59 | replacement_dsd_median 0.37 | replacement_dsd_p75 0.70 | replacement_share_of_gap_median 0.25 | replacement_share_of_gap_p75 0.41 | collateral_any_% 3.74 | collateral_mean_if_any 1.05 | temp_as_close_% 37.42 | temp_as_close_if_reachable_% 36.06 | apps_with_external_coPI 4453 | actual_coPI_at_target_n 45 | actual_coPI_at_target_%_of_ext 1.01 | external_coPIs_calibrated 5186 | coPI_self_same_section_award_% 10.53 | coPI_institution_reachable_% 54.38
+shared-award pairs 524 | traced to a PI 524 | applications with a shared award 517 | of them kept because every award is with a PI at the reviewer's institution 15
+B applications 35158 (meetings 2017-01-23 to 2026-04-27)
+works 5300957 loaded
+B meetings 500, units 61415
+B meetings 1000, units 129105
+B meetings 1500, units 191719
+B meetings 2000, units 256244
+B meetings 2500, units 318101
+B meetings 3000, units 386503
+B meetings 3500, units 445813
+B meetings 4000, units 504330
+B meetings 4500, units 547987
+B units
+                   size  sum  per_1000
+unit   band                           
+off    1-3        22140   21      0.95
+       11+        46181   24      0.52
+       4-10       55297   51      0.92
+       unscored   15126   22      1.45
+on     1-3        73670   86      1.17
+       11+       110606   91      0.82
+       4-10      171409  166      0.97
+       unscored   38802   39      1.01
+unseen 1-3         4725    5      1.06
+       11+         6588   10      1.52
+       4-10       10866   19      1.75
+       unscored    2724    1      0.37
+B units by what is known of the school
+                           units  hit_inst  hit  hit_lo  pct_of_band
+unit   band     sch                                                 
+off    1-3      one unit    4090         4    4       4         18.5
+                school     16809        22   16      12         75.9
+                unknown     1241         1    1       0          5.6
+       11+      one unit    8301         5    5       5         18.0
+                school     33570        25   16      14         72.7
+                unknown     4310         3    3       0          9.3
+       4-10     one unit   10176         6    6       6         18.4
+                school     41449        45   37      30         75.0
+                unknown     3672         8    8       0          6.6
+       unscored one unit    2704         3    3       3         17.9
+                school      4631        13   11      10         30.6
+                unknown     7791         8    8       0         51.5
+on     1-3      one unit   13360        13   13      13         18.1
+                school     56451        82   64      55         76.6
+                unknown     3859         9    9       0          5.2
+       11+      one unit   18653        29   29      29         16.9
+                school     83758        80   55      39         75.7
+                unknown     8195         7    7       0          7.4
+       4-10     one unit   29548        28   28      28         17.2
+                school    131334       168  122      97         76.6
+                unknown    10527        16   16       0          6.1
+       unscored one unit    6179         7    7       7         15.9
+                school     16848        20   15      12         43.4
+                unknown    15775        17   17       0         40.7
+unseen 1-3      one unit     929         1    1       1         19.7
+                school      3542         6    4       3         75.0
+                unknown      254         0    0       0          5.4
+       11+      one unit    1181         2    2       2         17.9
+                school      4879        11    8       8         74.1
+                unknown      528         0    0       0          8.0
+       4-10     one unit    1889         8    8       8         17.4
+                school      8329        14   11       7         76.7
+                unknown      648         0    0       0          6.0
+       unscored one unit     472         0    0       0         17.3
+                school      1153         1    1       1         42.3
+                unknown     1099         0    0       0         40.3
+B institutions of an application with more than one unit 0.51% of 555285 | hits: institution 662, hit 535, hit_lo 394

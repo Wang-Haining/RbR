@@ -1,0 +1,31 @@
+what,value,of
+applications ranked at both levels,7173.0,
+"members in office with a fit score, mean",22.951066499372647,
+"   without a collaborative tie: the panel before any institutional exclusion is drawn from them, mean",22.855987731771922,
+"   left after the ordinary exclusions, institute, mean",22.7889307123937,
+"   left after the ordinary exclusions, university, mean",20.421720340164505,
+"members tied through the applicant's institute, mean",0.06705701937822389,
+"members tied through the applicant's university, mean",2.434267391607417,
+members tied through the institute but not through the university (an institution that names a class),8.0,481.0
+   applications,8.0,7173.0
+applications with a member tied through the applicant's institute,468.0,7173.0
+   and scored on both halves of papers in some evaluation,462.0,7173.0
+applications with a member tied through the applicant's university,5468.0,7173.0
+   and scored on both halves of papers in some evaluation,5365.0,7173.0
+"units among the untied members, institute, mean",21.993308239230448,
+"units among the untied members, university, mean",9.254565732608393,
+"   of them with a candidate, institute, mean",14.527952042381152,
+"   of them with a candidate, university, mean",8.07179701658999,
+"members whose unit has a candidate, institute, mean",14.72814721873693,
+"members whose unit has a candidate, university, mean",18.854593614944932,
+"members whose institute has a candidate although their university, other than the applicant's, has none",1938.0,105645.0
+applicant's institute known,7166.0,7173.0
+applicant's university known,7091.0,7173.0
+"members leaving with the targeted unit, institute, mean over evaluations with one",1.0211870904781821,
+"members leaving with the targeted unit, university, mean over evaluations with one",3.0677087689948417,
+"   of them on the panel of three, institute, mean over evaluations with one",0.9675205632231981,
+"   of them on the panel of three, university, mean over evaluations with one",1.1612540080858775,
+"members leaving in an ordinary exclusion, institute, mean over all applications",0.06705701937822389,
+"members leaving in an ordinary exclusion, university, mean over all applications",2.434267391607417,
+"   mean over the applications in which somebody leaves, institute",1.0277777777777777,
+"   mean over the applications in which somebody leaves, university",3.193306510607169,

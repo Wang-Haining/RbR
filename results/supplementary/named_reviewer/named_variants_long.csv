@@ -1,0 +1,181 @@
+naming,rank,layer,pool,measure,estimate,lower,upper,unit,n,n_sections,draws,seed
+same half,1,any,standing,candidate and removed from the panel,30.877692460893588,29.65940988879062,32.07686647966739,% of named reviewers,45223,299,5000,42
+same half,1,any,standing,"removed from the panel, given a candidate",60.674036353838666,59.583471588735556,61.72446418250629,% of named reviewers with a candidate,45223,299,5000,42
+same half,1,any,standing and temporary,candidate and removed from the panel,28.45606091801953,27.318399647368647,29.58688874248214,% of named reviewers,45223,299,5000,42
+same half,1,any,standing and temporary,"removed from the panel, given a candidate",55.91557972842765,54.94273155772264,56.85805944566567,% of named reviewers with a candidate,45223,299,5000,42
+same half,1,d2,standing,candidate and removed from the panel,10.555079620086051,9.770965394547119,11.352768180701894,% of named reviewers,45223,299,5000,42
+same half,1,d2,standing,"removed from the panel, given a candidate",59.60880767321128,58.28822879076461,60.93584626153857,% of named reviewers with a candidate,45223,299,5000,42
+same half,1,d2,standing and temporary,candidate and removed from the panel,9.76914277137645,9.04261925997415,10.507209932005336,% of named reviewers,45223,299,5000,42
+same half,1,d2,standing and temporary,"removed from the panel, given a candidate",55.17030411433064,53.92429575416169,56.38486455880177,% of named reviewers with a candidate,45223,299,5000,42
+same half,1,d1,standing,candidate and removed from the panel,1.0398256654925269,0.9208179110244632,1.1611912635390595,% of named reviewers,45223,299,5000,42
+same half,1,d1,standing,"removed from the panel, given a candidate",61.063930697527574,58.57491606132724,63.53867793320543,% of named reviewers with a candidate,45223,299,5000,42
+same half,1,d1,standing and temporary,candidate and removed from the panel,0.9682890062885537,0.8559450473148671,1.0808751052476848,% of named reviewers,45223,299,5000,42
+same half,1,d1,standing and temporary,"removed from the panel, given a candidate",56.86292879410278,54.41810821099244,59.26519525000096,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,any,standing,candidate and removed from the panel,28.42479364174494,27.307550898797665,29.50887329000693,% of named reviewers,45223,299,5000,42
+same half,2,any,standing,"removed from the panel, given a candidate",56.3377540241753,55.46924634012855,57.229423871837845,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,any,standing and temporary,candidate and removed from the panel,21.163387123650796,20.261913662257374,22.029847168708805,% of named reviewers,45223,299,5000,42
+same half,2,any,standing and temporary,"removed from the panel, given a candidate",41.9456940696877,41.14841896055697,42.736013281715614,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,d2,standing,candidate and removed from the panel,9.502849163787575,8.787908582466244,10.23445409861899,% of named reviewers,45223,299,5000,42
+same half,2,d2,standing,"removed from the panel, given a candidate",55.68858174253318,54.63697845605873,56.73515746748526,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,d2,standing and temporary,candidate and removed from the panel,7.133173228064731,6.592117275725961,7.684837133631947,% of named reviewers,45223,299,5000,42
+same half,2,d2,standing and temporary,"removed from the panel, given a candidate",41.801810546301944,40.832387938887244,42.75316391998717,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,d1,standing,candidate and removed from the panel,0.8900872543829126,0.7919855458930949,0.9907675221067305,% of named reviewers,45223,299,5000,42
+same half,2,d1,standing,"removed from the panel, given a candidate",57.398805096663736,55.64325314477162,59.15981868439464,% of named reviewers with a candidate,45223,299,5000,42
+same half,2,d1,standing and temporary,candidate and removed from the panel,0.6848570483342652,0.6070811514945886,0.7646053641166751,% of named reviewers,45223,299,5000,42
+same half,2,d1,standing and temporary,"removed from the panel, given a candidate",44.16418282909586,42.614621305776296,45.73864732061785,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,any,standing,candidate and removed from the panel,23.819935931743714,22.88908978464316,24.72220311595353,% of named reviewers,45223,299,5000,42
+same half,3,any,standing,"removed from the panel, given a candidate",47.65327957753043,47.002604809483394,48.30000265100472,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,any,standing and temporary,candidate and removed from the panel,12.782837573739313,12.157592893040691,13.388651716645635,% of named reviewers,45223,299,5000,42
+same half,3,any,standing and temporary,"removed from the panel, given a candidate",25.572870323458023,24.845269438685794,26.295850183623703,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,d2,standing,candidate and removed from the panel,7.861407931944692,7.26961587954778,8.463354497469377,% of named reviewers,45223,299,5000,42
+same half,3,d2,standing,"removed from the panel, given a candidate",47.34787555330016,46.547829605019196,48.154912557549686,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,d2,standing and temporary,candidate and removed from the panel,4.2702346267827505,3.9360305354326566,4.6134459530194665,% of named reviewers,45223,299,5000,42
+same half,3,d2,standing and temporary,"removed from the panel, given a candidate",25.71887115420145,24.912617694195607,26.533405519181784,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,d1,standing,candidate and removed from the panel,0.7153662972805765,0.6367871095918394,0.7942339873662596,% of named reviewers,45223,299,5000,42
+same half,3,d1,standing,"removed from the panel, given a candidate",48.776723689871716,47.40668534297285,50.18307708943528,% of named reviewers with a candidate,45223,299,5000,42
+same half,3,d1,standing and temporary,candidate and removed from the panel,0.40676616298145835,0.3603453427455993,0.4549143734588769,% of named reviewers,45223,299,5000,42
+same half,3,d1,standing and temporary,"removed from the panel, given a candidate",27.735050999130472,26.47980239129802,29.03672116651816,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,any,standing,candidate and removed from the panel,27.707400288384935,26.631542692631584,28.748067172022598,% of named reviewers,45223,299,5000,42
+same half,top3,any,standing,"removed from the panel, given a candidate",54.92736270221779,54.097358337787206,55.754941676966006,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,any,standing and temporary,candidate and removed from the panel,20.80063980170309,19.94952931091283,21.626928828424393,% of named reviewers,45223,299,5000,42
+same half,top3,any,standing and temporary,"removed from the panel, given a candidate",41.23534777477064,40.517925906433945,41.939761397838765,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,d2,standing,candidate and removed from the panel,9.306501847498415,8.625090758175604,10.00774890453091,% of named reviewers,45223,299,5000,42
+same half,top3,d2,standing,"removed from the panel, given a candidate",54.34425092559232,53.36001006030769,55.33428878576835,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,d2,standing and temporary,candidate and removed from the panel,7.057535894217538,6.533944419252911,7.595530917279051,% of named reviewers,45223,299,5000,42
+same half,top3,d2,standing and temporary,"removed from the panel, given a candidate",41.21167199411527,40.325429418114304,42.10379890096035,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,d1,standing,candidate and removed from the panel,0.8818160146109858,0.7874595379432215,0.9768820103314415,% of named reviewers,45223,299,5000,42
+same half,top3,d1,standing,"removed from the panel, given a candidate",56.04348533341468,54.404587181529685,57.730514620092876,% of named reviewers with a candidate,45223,299,5000,42
+same half,top3,d1,standing and temporary,candidate and removed from the panel,0.6866564246776539,0.6112281097215005,0.7622252889650672,% of named reviewers,45223,299,5000,42
+same half,top3,d1,standing and temporary,"removed from the panel, given a candidate",43.640190955812606,42.08642707548136,45.1648570081272,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,any,standing,candidate and removed from the panel,7.781851053306238,7.429585793396694,8.134275003891302,% of named reviewers,45223,299,5000,42
+same half,random,any,standing,"removed from the panel, given a candidate",16.32841284395016,15.837163365876435,16.829500684280358,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,any,standing and temporary,candidate and removed from the panel,4.715407640323258,4.48154786589856,4.944302163287574,% of named reviewers,45223,299,5000,42
+same half,random,any,standing and temporary,"removed from the panel, given a candidate",9.894191260060477,9.544173558379452,10.260220687469866,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,d2,standing,candidate and removed from the panel,2.49870922332654,2.3207894271614005,2.6810785068582184,% of named reviewers,45223,299,5000,42
+same half,random,d2,standing,"removed from the panel, given a candidate",16.663447035872096,16.13053710008402,17.243442285305957,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,d2,standing and temporary,candidate and removed from the panel,1.5468675010440696,1.4319064993807893,1.6655336740434759,% of named reviewers,45223,299,5000,42
+same half,random,d2,standing and temporary,"removed from the panel, given a candidate",10.315784019416155,9.894654271592621,10.763611195816917,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,d1,standing,candidate and removed from the panel,0.23580514002015257,0.21023282369516805,0.2619670716533402,% of named reviewers,45223,299,5000,42
+same half,random,d1,standing,"removed from the panel, given a candidate",18.673869003577423,17.691903618792608,19.715084752555146,% of named reviewers with a candidate,45223,299,5000,42
+same half,random,d1,standing and temporary,candidate and removed from the panel,0.15276290812248147,0.13498006486048128,0.17096934575793388,% of named reviewers,45223,299,5000,42
+same half,random,d1,standing and temporary,"removed from the panel, given a candidate",12.097592676058522,11.298590726042708,12.976362325614412,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,any,standing,candidate and removed from the panel,22.966722878774437,22.032267005917493,23.89181982735494,% of named reviewers,45223,299,5000,42
+other half,1,any,standing,"removed from the panel, given a candidate",45.12914236192155,44.21494680961012,46.049611709021484,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,any,standing and temporary,candidate and removed from the panel,18.135634785769223,17.34563948954812,18.912773864788807,% of named reviewers,45223,299,5000,42
+other half,1,any,standing and temporary,"removed from the panel, given a candidate",35.63615272369544,34.77990056400668,36.51496173714206,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,d2,standing,candidate and removed from the panel,7.7797360741319626,7.228805613412188,8.329319342375863,% of named reviewers,45223,299,5000,42
+other half,1,d2,standing,"removed from the panel, given a candidate",43.93531911486379,42.78605949847236,45.08946279012411,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,d2,standing and temporary,candidate and removed from the panel,6.17802144791942,5.742742000701121,6.6247424191654005,% of named reviewers,45223,299,5000,42
+other half,1,d2,standing and temporary,"removed from the panel, given a candidate",34.88978819157412,33.808664549617376,35.9901086480674,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,d1,standing,candidate and removed from the panel,0.78918615616115,0.6953240045298226,0.886322247266171,% of named reviewers,45223,299,5000,42
+other half,1,d1,standing,"removed from the panel, given a candidate",46.345084898867576,43.85038518167105,48.82676090445127,% of named reviewers with a candidate,45223,299,5000,42
+other half,1,d1,standing and temporary,candidate and removed from the panel,0.6373800795189466,0.5606551073580063,0.7184116799056779,% of named reviewers,45223,299,5000,42
+other half,1,d1,standing and temporary,"removed from the panel, given a candidate",37.430248449670806,35.144801563650155,39.77413203858005,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,any,standing,candidate and removed from the panel,18.760677358840862,17.993565075715445,19.51429975270782,% of named reviewers,45223,299,5000,42
+other half,2,any,standing,"removed from the panel, given a candidate",37.183539120476375,36.4558193604263,37.92868714247902,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,any,standing and temporary,candidate and removed from the panel,13.100122326268124,12.5169020191797,13.670054952546613,% of named reviewers,45223,299,5000,42
+other half,2,any,standing and temporary,"removed from the panel, given a candidate",25.96435628014622,25.33362403226429,26.62762593388096,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,d2,standing,candidate and removed from the panel,6.2207667551901995,5.780575042470873,6.658805487017685,% of named reviewers,45223,299,5000,42
+other half,2,d2,standing,"removed from the panel, given a candidate",36.45492756717256,35.547651792618346,37.368243461240716,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,d2,standing and temporary,candidate and removed from the panel,4.3924881109438365,4.077363740067314,4.706017987950545,% of named reviewers,45223,299,5000,42
+other half,2,d2,standing and temporary,"removed from the panel, given a candidate",25.74085192802383,24.967721209561468,26.540335376426892,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,d1,standing,candidate and removed from the panel,0.6077078399492917,0.5386451076801031,0.6777802383544564,% of named reviewers,45223,299,5000,42
+other half,2,d1,standing,"removed from the panel, given a candidate",39.18908364230763,37.48205167095777,40.911211235009475,% of named reviewers with a candidate,45223,299,5000,42
+other half,2,d1,standing and temporary,candidate and removed from the panel,0.44127833840208763,0.3909100409513732,0.49329792088308916,% of named reviewers,45223,299,5000,42
+other half,2,d1,standing and temporary,"removed from the panel, given a candidate",28.45659143482653,26.948272124871263,29.97543812143349,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,any,standing,candidate and removed from the panel,15.40994317140046,14.795765181661729,16.014140205023295,% of named reviewers,45223,299,5000,42
+other half,3,any,standing,"removed from the panel, given a candidate",30.828560258299817,30.26388047480714,31.411130445862213,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,any,standing and temporary,candidate and removed from the panel,9.781973486196001,9.351085015601745,10.203181839022408,% of named reviewers,45223,299,5000,42
+other half,3,any,standing and temporary,"removed from the panel, given a candidate",19.569453028481114,19.0988923250729,20.064615577003657,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,d2,standing,candidate and removed from the panel,5.045429351137156,4.685028019058575,5.412325201224518,% of named reviewers,45223,299,5000,42
+other half,3,d2,standing,"removed from the panel, given a candidate",30.3877324645479,29.693705775805874,31.131173456955,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,d2,standing and temporary,candidate and removed from the panel,3.254654919352313,3.0175131791750416,3.495799755207137,% of named reviewers,45223,299,5000,42
+other half,3,d2,standing and temporary,"removed from the panel, given a candidate",19.60221342340509,19.02014854476893,20.222630269619554,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,d1,standing,candidate and removed from the panel,0.46991450904294896,0.4160329607105499,0.5245001815937537,% of named reviewers,45223,299,5000,42
+other half,3,d1,standing,"removed from the panel, given a candidate",32.040774429242866,30.780795704029387,33.33690905117316,% of named reviewers with a candidate,45223,299,5000,42
+other half,3,d1,standing and temporary,candidate and removed from the panel,0.3165794453402459,0.27955577351401645,0.35470777706419976,% of named reviewers,45223,299,5000,42
+other half,3,d1,standing and temporary,"removed from the panel, given a candidate",21.58573613260057,20.477692200596444,22.73015674804208,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,any,standing,candidate and removed from the panel,19.04570857275201,18.28301086101784,19.79261810469268,% of named reviewers,45223,299,5000,42
+other half,top3,any,standing,"removed from the panel, given a candidate",37.7563586553745,37.05400986106969,38.47623364455767,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,any,standing and temporary,candidate and removed from the panel,13.672499464997376,13.084175444824973,14.244305333128903,% of named reviewers,45223,299,5000,42
+other half,top3,any,standing and temporary,"removed from the panel, given a candidate",27.104467735813156,26.4944573000835,27.748295605911014,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,d2,standing,candidate and removed from the panel,6.3486994489617485,5.906846008266453,6.79438186558479,% of named reviewers,45223,299,5000,42
+other half,top3,d2,standing,"removed from the panel, given a candidate",37.07250281138525,36.19915393116651,37.959498129027935,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,d2,standing and temporary,candidate and removed from the panel,4.608409904641174,4.288986767410468,4.937481748436755,% of named reviewers,45223,299,5000,42
+other half,top3,d2,standing and temporary,"removed from the panel, given a candidate",26.910281470918456,26.140368080241466,27.7290708144753,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,d1,standing,candidate and removed from the panel,0.622324890526436,0.5532857694153704,0.6913021502193147,% of named reviewers,45223,299,5000,42
+other half,top3,d1,standing,"removed from the panel, given a candidate",39.55162448509552,37.90155178620454,41.19814800036711,% of named reviewers with a candidate,45223,299,5000,42
+other half,top3,d1,standing and temporary,candidate and removed from the panel,0.46510103298974437,0.41344016192675076,0.5172310025692044,% of named reviewers,45223,299,5000,42
+other half,top3,d1,standing and temporary,"removed from the panel, given a candidate",29.55932131989659,28.058590452142496,31.065137561352124,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,any,standing,candidate and removed from the panel,7.781851053306238,7.429585793396694,8.134275003891302,% of named reviewers,45223,299,5000,42
+other half,random,any,standing,"removed from the panel, given a candidate",16.32841284395016,15.837163365876435,16.829500684280358,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,any,standing and temporary,candidate and removed from the panel,4.715407640323258,4.48154786589856,4.944302163287574,% of named reviewers,45223,299,5000,42
+other half,random,any,standing and temporary,"removed from the panel, given a candidate",9.894191260060477,9.544173558379452,10.260220687469866,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,d2,standing,candidate and removed from the panel,2.49870922332654,2.3207894271614005,2.6810785068582184,% of named reviewers,45223,299,5000,42
+other half,random,d2,standing,"removed from the panel, given a candidate",16.663447035872096,16.13053710008402,17.243442285305957,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,d2,standing and temporary,candidate and removed from the panel,1.5468675010440696,1.4319064993807893,1.6655336740434759,% of named reviewers,45223,299,5000,42
+other half,random,d2,standing and temporary,"removed from the panel, given a candidate",10.315784019416155,9.894654271592621,10.763611195816917,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,d1,standing,candidate and removed from the panel,0.23580514002015257,0.21023282369516805,0.2619670716533402,% of named reviewers,45223,299,5000,42
+other half,random,d1,standing,"removed from the panel, given a candidate",18.673869003577423,17.691903618792608,19.715084752555146,% of named reviewers with a candidate,45223,299,5000,42
+other half,random,d1,standing and temporary,candidate and removed from the panel,0.15276290812248147,0.13498006486048128,0.17096934575793388,% of named reviewers,45223,299,5000,42
+other half,random,d1,standing and temporary,"removed from the panel, given a candidate",12.097592676058522,11.298590726042708,12.976362325614412,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,any,standing,candidate and removed from the panel,22.846586221663724,21.934527197231958,23.767095836737056,% of named reviewers,45223,299,5000,42
+all papers,1,any,standing,"removed from the panel, given a candidate",43.95497264157933,42.931085501141624,44.971868105930426,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,any,standing and temporary,candidate and removed from the panel,18.561632354494428,17.793512736756412,19.325000473487584,% of named reviewers,45223,299,5000,42
+all papers,1,any,standing and temporary,"removed from the panel, given a candidate",35.711070109512534,34.75851178704462,36.68136818961421,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,d2,standing,candidate and removed from the panel,7.952301892813341,7.386821256277107,8.514077376365627,% of named reviewers,45223,299,5000,42
+all papers,1,d2,standing,"removed from the panel, given a candidate",42.13407166389781,40.953470429005506,43.31715321753233,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,d2,standing and temporary,candidate and removed from the panel,6.462993653496767,6.0084065556770545,6.921377473293154,% of named reviewers,45223,299,5000,42
+all papers,1,d2,standing and temporary,"removed from the panel, given a candidate",34.2431966781648,33.1069842893915,35.378583799333626,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,d1,standing,candidate and removed from the panel,0.8214293611657775,0.7126075073720378,0.9326163713828473,% of named reviewers,45223,299,5000,42
+all papers,1,d1,standing,"removed from the panel, given a candidate",44.35081086459055,41.49273360343784,47.26018570279806,% of named reviewers with a candidate,45223,299,5000,42
+all papers,1,d1,standing and temporary,candidate and removed from the panel,0.6703466757910411,0.5797551270159813,0.7637687417497317,% of named reviewers,45223,299,5000,42
+all papers,1,d1,standing and temporary,"removed from the panel, given a candidate",36.1935183197273,33.519842424279865,38.9265853442511,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,any,standing,candidate and removed from the panel,19.125620110153218,18.344900757657953,19.917920329154416,% of named reviewers,45223,299,5000,42
+all papers,2,any,standing,"removed from the panel, given a candidate",37.51320767117538,36.652099467873526,38.39105525642227,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,any,standing and temporary,candidate and removed from the panel,14.012390629365314,13.380055367198823,14.648142042366606,% of named reviewers,45223,299,5000,42
+all papers,2,any,standing and temporary,"removed from the panel, given a candidate",27.484061516518423,26.75654483101406,28.240632041592807,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,d2,standing,candidate and removed from the panel,6.419893542403023,5.948851882245792,6.907289771749394,% of named reviewers,45223,299,5000,42
+all papers,2,d2,standing,"removed from the panel, given a candidate",35.586003825073284,34.52849908160342,36.67824200667488,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,d2,standing and temporary,candidate and removed from the panel,4.739469153042362,4.378163164907716,5.106463008151986,% of named reviewers,45223,299,5000,42
+all papers,2,d2,standing and temporary,"removed from the panel, given a candidate",26.271271679974284,25.319108054361305,27.255022200017304,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,d1,standing,candidate and removed from the panel,0.6462746082344634,0.5628484796378257,0.7312026256217212,% of named reviewers,45223,299,5000,42
+all papers,2,d1,standing,"removed from the panel, given a candidate",38.38028736867971,35.74769791627867,41.206961535849,% of named reviewers with a candidate,45223,299,5000,42
+all papers,2,d1,standing and temporary,candidate and removed from the panel,0.48780746432267513,0.4203215658454936,0.5558757183471668,% of named reviewers,45223,299,5000,42
+all papers,2,d1,standing and temporary,"removed from the panel, given a candidate",28.969404681452353,26.706855600091494,31.452081300066318,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,any,standing,candidate and removed from the panel,16.284365729779605,15.599597406692133,16.980667422433463,% of named reviewers,45223,299,5000,42
+all papers,3,any,standing,"removed from the panel, given a candidate",32.00065626691807,31.241086538825265,32.77617911813246,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,any,standing and temporary,candidate and removed from the panel,10.822300968111035,10.32877221819676,11.316856816510573,% of named reviewers,45223,299,5000,42
+all papers,3,any,standing and temporary,"removed from the panel, given a candidate",21.267069227285347,20.666918816213446,21.866546078833977,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,d2,standing,candidate and removed from the panel,5.36438017665052,4.95588909730805,5.778531015803028,% of named reviewers,45223,299,5000,42
+all papers,3,d2,standing,"removed from the panel, given a candidate",30.830590365650586,29.79428730709472,31.892578602599475,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,d2,standing and temporary,candidate and removed from the panel,3.6013402479241883,3.32372076472483,3.8831844885504077,% of named reviewers,45223,299,5000,42
+all papers,3,d2,standing and temporary,"removed from the panel, given a candidate",20.697907734870576,19.894761021851945,21.528184563510294,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,d1,standing,candidate and removed from the panel,0.495325179930619,0.4232619267536768,0.5683917725290332,% of named reviewers,45223,299,5000,42
+all papers,3,d1,standing,"removed from the panel, given a candidate",33.10317741739722,30.510861326009515,35.77522489313584,% of named reviewers with a candidate,45223,299,5000,42
+all papers,3,d1,standing and temporary,candidate and removed from the panel,0.3549640118397101,0.30311866070083565,0.4090316848032183,% of named reviewers,45223,299,5000,42
+all papers,3,d1,standing and temporary,"removed from the panel, given a candidate",23.722671765580163,21.711955075401313,25.88359410370374,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,any,standing,candidate and removed from the panel,19.418434405205474,18.663722186670807,20.168026301035752,% of named reviewers,45223,299,5000,42
+all papers,top3,any,standing,"removed from the panel, given a candidate",37.865602892527434,37.09734891121909,38.65309395871478,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,any,standing and temporary,candidate and removed from the panel,14.465151493382084,13.878305817885865,15.055318768312432,% of named reviewers,45223,299,5000,42
+all papers,top3,any,standing and temporary,"removed from the panel, given a candidate",28.206789012909635,27.52480357011332,28.8953180390371,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,d2,standing,candidate and removed from the panel,6.578888118173413,6.123766305692559,7.033521842295703,% of named reviewers,45223,299,5000,42
+all papers,top3,d2,standing,"removed from the panel, given a candidate",36.33817269074515,35.4639300321681,37.2273217594848,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,d2,standing and temporary,candidate and removed from the panel,4.934640048885819,4.5953603395206,5.277363826931814,% of named reviewers,45223,299,5000,42
+all papers,top3,d2,standing and temporary,"removed from the panel, given a candidate",27.256247414778326,26.488138503231127,28.067191567546686,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,d1,standing,candidate and removed from the panel,0.6543726306614085,0.5801656182113665,0.7270245262622954,% of named reviewers,45223,299,5000,42
+all papers,top3,d1,standing,"removed from the panel, given a candidate",39.010242567768564,37.183874142980926,40.944635343230836,% of named reviewers with a candidate,45223,299,5000,42
+all papers,top3,d1,standing and temporary,candidate and removed from the panel,0.5044117480491862,0.4476676687619375,0.5619110962292699,% of named reviewers,45223,299,5000,42
+all papers,top3,d1,standing and temporary,"removed from the panel, given a candidate",30.07036621556455,28.446257872615842,31.746625439677352,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,any,standing,candidate and removed from the panel,7.781851053306238,7.429585793396694,8.134275003891302,% of named reviewers,45223,299,5000,42
+all papers,random,any,standing,"removed from the panel, given a candidate",16.32841284395016,15.837163365876435,16.829500684280358,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,any,standing and temporary,candidate and removed from the panel,4.715407640323258,4.48154786589856,4.944302163287574,% of named reviewers,45223,299,5000,42
+all papers,random,any,standing and temporary,"removed from the panel, given a candidate",9.894191260060477,9.544173558379452,10.260220687469866,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,d2,standing,candidate and removed from the panel,2.49870922332654,2.3207894271614005,2.6810785068582184,% of named reviewers,45223,299,5000,42
+all papers,random,d2,standing,"removed from the panel, given a candidate",16.663447035872096,16.13053710008402,17.243442285305957,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,d2,standing and temporary,candidate and removed from the panel,1.5468675010440696,1.4319064993807893,1.6655336740434759,% of named reviewers,45223,299,5000,42
+all papers,random,d2,standing and temporary,"removed from the panel, given a candidate",10.315784019416155,9.894654271592621,10.763611195816917,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,d1,standing,candidate and removed from the panel,0.23580514002015257,0.21023282369516805,0.2619670716533402,% of named reviewers,45223,299,5000,42
+all papers,random,d1,standing,"removed from the panel, given a candidate",18.673869003577423,17.691903618792608,19.715084752555146,% of named reviewers with a candidate,45223,299,5000,42
+all papers,random,d1,standing and temporary,candidate and removed from the panel,0.15276290812248147,0.13498006486048128,0.17096934575793388,% of named reviewers,45223,299,5000,42
+all papers,random,d1,standing and temporary,"removed from the panel, given a candidate",12.097592676058522,11.298590726042708,12.976362325614412,% of named reviewers with a candidate,45223,299,5000,42

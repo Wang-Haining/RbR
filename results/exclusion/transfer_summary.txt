@@ -1,0 +1,37 @@
+NIH public file: 2,375 discussed applications with complete finals of 4,651; within-application slope 0.52 (0.50 to 0.54); mean final on mean preliminary slope 1.17 (1.14 to 1.20), R2 0.70; conditional lower bound of the transfer 0.33, used as a sensitivity benchmark; transfer if discussion leaves the mean unchanged 1
+transfer 1 | 10% funded | blind, US funder shift: at the line +2.8 pp, all applicants +0.75 pp
+transfer 1 | 10% funded | blind, Norwegian funder shift: at the line -4.1 pp, all applicants -1.45 pp
+transfer 1 | 10% funded | known 1 s.d. lower, no shift: at the line +17.4 pp, all applicants +5.21 pp
+transfer 1 | 10% funded | directed at the line, delta 0.5: +9.5 pp (+6.0 to +13.0)
+transfer 1 | 10% funded | directed at the line, delta 1.0: +17.4 pp (+13.9 to +20.9)
+transfer 1 | 10% funded | directed at the line, delta 1.5: +23.0 pp (+19.4 to +26.5)
+transfer 1 | 20% funded | blind, US funder shift: at the line +3.2 pp, all applicants +1.39 pp
+transfer 1 | 20% funded | blind, Norwegian funder shift: at the line -4.2 pp, all applicants -2.16 pp
+transfer 1 | 20% funded | known 1 s.d. lower, no shift: at the line +19.9 pp, all applicants +9.28 pp
+transfer 1 | 20% funded | directed at the line, delta 0.5: +10.7 pp (+6.9 to +14.4)
+transfer 1 | 20% funded | directed at the line, delta 1.0: +19.9 pp (+16.0 to +23.6)
+transfer 1 | 20% funded | directed at the line, delta 1.5: +26.7 pp (+22.7 to +30.4)
+transfer 1 | 30% funded | blind, US funder shift: at the line +3.4 pp, all applicants +1.89 pp
+transfer 1 | 30% funded | blind, Norwegian funder shift: at the line -4.2 pp, all applicants -2.54 pp
+transfer 1 | 30% funded | known 1 s.d. lower, no shift: at the line +21.5 pp, all applicants +12.48 pp
+transfer 1 | 30% funded | directed at the line, delta 0.5: +11.5 pp (+7.5 to +15.2)
+transfer 1 | 30% funded | directed at the line, delta 1.0: +21.5 pp (+17.4 to +25.2)
+transfer 1 | 30% funded | directed at the line, delta 1.5: +29.2 pp (+25.1 to +33.0)
+transfer 0.33 | 10% funded | blind, US funder shift: at the line +0.5 pp, all applicants -0.00 pp
+transfer 0.33 | 10% funded | blind, Norwegian funder shift: at the line -1.8 pp, all applicants -0.73 pp
+transfer 0.33 | 10% funded | known 1 s.d. lower, no shift: at the line +6.3 pp, all applicants +1.87 pp
+transfer 0.33 | 10% funded | directed at the line, delta 0.5: +2.9 pp (+1.8 to +4.1)
+transfer 0.33 | 10% funded | directed at the line, delta 1.0: +6.3 pp (+5.1 to +7.4)
+transfer 0.33 | 10% funded | directed at the line, delta 1.5: +9.4 pp (+8.3 to +10.6)
+transfer 0.33 | 20% funded | blind, US funder shift: at the line +0.7 pp, all applicants +0.20 pp
+transfer 0.33 | 20% funded | blind, Norwegian funder shift: at the line -1.7 pp, all applicants -0.98 pp
+transfer 0.33 | 20% funded | known 1 s.d. lower, no shift: at the line +7.1 pp, all applicants +3.28 pp
+transfer 0.33 | 20% funded | directed at the line, delta 0.5: +3.4 pp (+2.2 to +4.6)
+transfer 0.33 | 20% funded | directed at the line, delta 1.0: +7.1 pp (+5.9 to +8.3)
+transfer 0.33 | 20% funded | directed at the line, delta 1.5: +10.6 pp (+9.4 to +11.8)
+transfer 0.33 | 30% funded | blind, US funder shift: at the line +0.9 pp, all applicants +0.42 pp
+transfer 0.33 | 30% funded | blind, Norwegian funder shift: at the line -1.6 pp, all applicants -1.04 pp
+transfer 0.33 | 30% funded | known 1 s.d. lower, no shift: at the line +7.6 pp, all applicants +4.35 pp
+transfer 0.33 | 30% funded | directed at the line, delta 0.5: +3.7 pp (+2.4 to +5.0)
+transfer 0.33 | 30% funded | directed at the line, delta 1.0: +7.6 pp (+6.3 to +8.9)
+transfer 0.33 | 30% funded | directed at the line, delta 1.5: +11.4 pp (+10.1 to +12.6)

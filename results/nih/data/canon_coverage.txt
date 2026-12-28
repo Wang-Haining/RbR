@@ -1,0 +1,1 @@
+applications 48852 | meetings 6072 | standing seats on a canonical institution 0.876 | applications at a canonical institution 0.959 | standing seats at the applicant institution: ROR 0.0102, canonical 0.0108

@@ -1,0 +1,110 @@
+{
+ "all targets": {
+  "largest difference from the stored application-level table": {
+   "k": 0.0,
+   "av": 0.0,
+   "att_el": 0.0,
+   "inel": 0.0,
+   "inel_rb": 0.0,
+   "disp": 0.0,
+   "disp_rb": 0.0,
+   "loss": 0.0,
+   "rb": 0.0,
+   "fa": 0.0,
+   "adv": 0.0
+  },
+  "main result and interval, difference from the stored ones": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "share within reach equals the stored availability": true,
+  "conditional difference equals the stored check of the main program": true,
+  "difference of the two levels equals the conditional difference": true,
+  "all of the main difference comes from targets within reach": true,
+  "product equals the main result": true,
+  "resamples": 2000,
+  "resamples in which the product equals the main result": 2000
+ },
+ "targets ranked 1 to 3": {
+  "largest difference from the stored application-level table": {
+   "k": 0.0,
+   "av": 0.0,
+   "att_el": 0.0,
+   "inel": 0.0,
+   "inel_rb": 0.0,
+   "disp": 0.0,
+   "disp_rb": 0.0,
+   "loss": 0.0,
+   "rb": 0.0,
+   "fa": 0.0,
+   "adv": 0.0
+  },
+  "main result and interval, difference from the stored ones": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "share within reach equals the stored availability": true,
+  "conditional difference equals the stored check of the main program": true,
+  "difference of the two levels equals the conditional difference": true,
+  "all of the main difference comes from targets within reach": true,
+  "product equals the main result": true,
+  "resamples": 2000,
+  "resamples in which the product equals the main result": 2000
+ },
+ "targets ranked 4 to 10": {
+  "largest difference from the stored application-level table": {
+   "k": 0.0,
+   "av": 0.0,
+   "att_el": 0.0,
+   "inel": 0.0,
+   "inel_rb": 0.0,
+   "disp": 0.0,
+   "disp_rb": 0.0,
+   "loss": 0.0,
+   "rb": 0.0,
+   "fa": 0.0,
+   "adv": 0.0
+  },
+  "main result and interval, difference from the stored ones": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "share within reach equals the stored availability": true,
+  "conditional difference equals the stored check of the main program": true,
+  "difference of the two levels equals the conditional difference": true,
+  "all of the main difference comes from targets within reach": true,
+  "product equals the main result": true,
+  "resamples": 2000,
+  "resamples in which the product equals the main result": 2000
+ },
+ "targets ranked 11 or lower": {
+  "largest difference from the stored application-level table": {
+   "k": 0.0,
+   "av": 0.0,
+   "att_el": 0.0,
+   "inel": 0.0,
+   "inel_rb": 0.0,
+   "disp": 0.0,
+   "disp_rb": 0.0,
+   "loss": 0.0,
+   "rb": 0.0,
+   "fa": 0.0,
+   "adv": 0.0
+  },
+  "main result and interval, difference from the stored ones": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "share within reach equals the stored availability": true,
+  "conditional difference equals the stored check of the main program": true,
+  "difference of the two levels equals the conditional difference": true,
+  "all of the main difference comes from targets within reach": true,
+  "product equals the main result": true,
+  "resamples": 2000,
+  "resamples in which the product equals the main result": 2000
+ }
+}

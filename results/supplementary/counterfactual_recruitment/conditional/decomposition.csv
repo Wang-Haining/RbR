@@ -1,0 +1,5 @@
+targets,"additional loss, all targets (pp)",share of fit advantage within reach (%),additional loss within reach (pp),product (pp),share of targets within reach (%),all-target loss divided by share of targets (pp),"roster-blind loss, targets out of reach (%)",mean fit advantage within reach / all targets,additional loss if every application with a target within reach weighed the same (pp)
+all targets,0.213459,7.257938,2.941037,0.213459,7.265783,2.937862,0.626777,0.998920,2.884190
+targets ranked 1 to 3,1.132261,9.493965,11.926111,1.132261,9.027184,12.542790,0.491968,1.051708,3.721924
+targets ranked 4 to 10,0.039320,7.281479,0.539997,0.039320,7.257560,0.541776,0.652224,1.003296,1.134219
+targets ranked 11 or lower,-0.031689,6.354831,-0.498658,-0.031689,6.514058,-0.486469,0.647736,0.975556,-0.261464

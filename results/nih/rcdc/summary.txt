@@ -1,0 +1,18 @@
+awards with RCDC terms 168949 | distinct terms 56272 | median terms per award 95
+school rule: standing pairs with a team institution 9397, not tied by school 1565
+standing pairs 759877 on 48852 applications
+standing pairs with an RCDC fit score 0.572 | applications with RCDC terms 1.000
+rcdc co20: top1 1.82 (1.75-1.89) | top3 1.46 | position 28.6 vs 44.2 | pairs 3587 on 3258 applications
+rcdc inst_only: top1 1.09 (1.01-1.16) | top3 1.06 | position 47.3 vs 49.2 | pairs 3605 on 3561 applications
+rcdc visible: top1 1.53 (1.47-1.58) | top3 1.28 | position 37.9 vs 46.7 | pairs 7240 on 6631 applications
+specter2_same_pairs co20: top1 1.66 (1.61-1.72) | top3 1.38 | position 24.3 vs 38.6 | pairs 3587 on 3258 applications
+specter2_same_pairs inst_only: top1 1.03 (0.96-1.09) | top3 1.01 | position 47.7 vs 48.4 | pairs 3605 on 3561 applications
+specter2_same_pairs visible: top1 1.43 (1.38-1.47) | top3 1.22 | position 36.0 vs 43.5 | pairs 7240 on 6631 applications
+ranked applications (>= 5 standing reviewers with both scores) 43740 | median reviewers per application 8
+within-application Spearman correlation of RCDC and SPECTER2 fit scores: median 0.43 (IQR 0.15-0.65)
+RCDC gaming fit loss (roster SD): n 45543 | median 0.58 | p25 0.42 | p75 0.71 | p90 0.81
+RCDC panel fit above the roster median (roster SD): n 45558 | median 1.19 | p25 0.91 | p75 1.47 | p90 1.69
+RCDC gaming loss as a share of that margin: n 45543 | median 0.49 | p25 0.35 | p75 0.65 | p90 0.83 | more than half 47.6%
+RCDC rule as written flags one of the three best-fitting: 8.0% | fit loss there: n 3644 | median 0.39 | p25 0.18 | p75 0.65 | p90 0.80
+section recovery within IRG, RCDC: applications 1949 | first 67.2% | MRR 0.810 | chance first 27.3% | SPECTER2 on the same applications: first 69.5%, MRR 0.825 (n 1949)
+section recovery over all sections, RCDC: applications 3625 | first 33.0% | median sections 171

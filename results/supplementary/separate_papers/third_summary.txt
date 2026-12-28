@@ -1,0 +1,5 @@
+rows 2428968: index rebuilt exactly; half scores bit for bit in 2425488 rows, largest gap in the others 2.4e-07 | third set, share of scored pairs and splits: standing at the meeting 0.856, temporary 0.776, due date 0.853
+papers of the due-date choice that are among the ten of the meeting: 0 in 374281 reviewers and splits checked by sets
+one title under two work numbers, share of papers: third set against the ten at the meeting 0.0289, third set before the due date against the ten at the meeting 0.0259, half A against half B in the main analysis 0.0153
+in the main analysis, of the five papers that choose before the due date, 4.46 also seat the panel at the meeting
+correlation over standing pairs, first split: third with A 0.7801, third with B 0.7803, A with B 0.7799

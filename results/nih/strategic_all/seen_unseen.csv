@@ -1,0 +1,9 @@
+model,term,per_1000,lo,hi
+against off-roster,on:1-3,0.056,-0.479,0.557
+against off-roster,unseen:1-3,0.496,-1.373,2.765
+against off-roster,on:11+,0.18,-0.115,0.454
+against off-roster,on:1-3 minus unseen:1-3,-0.44,-2.624,1.347
+against off-roster,on:1-3 minus on:11+,-0.124,-0.717,0.434
+seen against unseen,on:1-3,0.772,-1.064,2.421
+seen against unseen,on:11+,-0.623,-2.123,0.684
+seen against unseen,on:1-3 minus on:11+,1.395,-0.733,3.437

@@ -1,0 +1,17 @@
+funder,estimate,unit,three_applications,three_estimate,three_lower,three_upper,five_applications,five_estimate,five_lower,five_upper
+MRC,opportunity: candidate at the institution of the highest-fit reviewer,% of applications,289,71.972318,65.57971,77.544039,289,70.934256,64.834656,76.34443
+MRC,opportunity: candidate at the institution of a random reviewer,% of applications,289,69.03934,65.310898,72.91889,289,68.971098,65.171536,72.933708
+MRC,cost: targeted institutional exclusion,% of the fit advantage lost,289,19.424544,17.220776,21.749234,289,18.992815,16.765504,21.225871
+MRC,"cost: random institution, same applications",% of the fit advantage lost,289,3.046853,2.550386,3.603444,289,3.015735,2.524885,3.563494
+MRC,cost: ordinary collaborator exclusion,% of the fit advantage lost,99,14.052491,9.45321,18.828727,122,14.898229,10.550713,19.672133
+MRC,"cost: random reviewers, same number as the collaborators",% of the fit advantage lost,99,2.912963,2.425976,3.394043,122,3.092233,2.625874,3.521805
+MRC,cost: ordinary institutional exclusion,% of the fit advantage lost,195,4.688524,3.31892,6.120276,193,4.85988,3.427097,6.386469
+MRC,"cost: random reviewers, same number as at the institution",% of the fit advantage lost,195,3.066312,2.691081,3.475998,193,3.095629,2.693515,3.525506
+SNSF,opportunity: candidate at the institution of the highest-fit reviewer,% of applications,7173,66.457549,63.214377,69.548345,7173,66.513314,63.287976,69.590801
+SNSF,opportunity: candidate at the institution of a random reviewer,% of applications,7173,64.705579,62.226003,67.075869,7173,64.715168,62.234972,67.094573
+SNSF,cost: targeted institutional exclusion,% of the fit advantage lost,7173,19.025575,17.799037,20.228033,7173,19.082116,17.893687,20.199322
+SNSF,"cost: random institution, same applications",% of the fit advantage lost,7173,2.191948,1.993602,2.397918,7173,2.199608,2.004657,2.40176
+SNSF,cost: ordinary collaborator exclusion,% of the fit advantage lost,609,17.386693,15.434829,19.756636,805,17.00105,15.19577,19.289772
+SNSF,"cost: random reviewers, same number as the collaborators",% of the fit advantage lost,609,1.768694,1.616134,1.951768,805,1.809741,1.665647,1.992544
+SNSF,cost: ordinary institutional exclusion,% of the fit advantage lost,462,13.507214,11.523725,15.42231,444,13.205938,11.30512,15.153577
+SNSF,"cost: random reviewers, same number as at the institution",% of the fit advantage lost,462,1.942142,1.735615,2.153196,444,1.939512,1.735604,2.136971

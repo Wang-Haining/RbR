@@ -1,0 +1,24 @@
+applications 48852 | meetings 6072 | standing seats on a canonical institution 0.876 | applications at a canonical institution 0.959 | standing seats at the applicant institution: ROR 0.0102, canonical 0.0108
+PI records 171149 | on a canonical institution 0.940 | PIs 72883
+multi-PI applications 11673 | co-PI appearances 14368 | with an institution 12677 (0.882) | applications with a co-PI at another institution 4456
+co-PI appearances with any institution 13692 | co-PI institutions: set B, outputs suffix '_B', lookups 14368, from labels 14012
+works 5300957 loaded
+applications 0
+applications 5000
+applications 10000
+applications 15000
+applications 20000
+applications 25000
+applications 30000
+applications 35000
+applications 40000
+applications 45000
+standing seats 759877 | listed before the due date 0.800 | of those scored 0.897
+ranked applications, listed reviewers and papers before the due date: 44928 | listed scored reviewers per application, median 12
+target is the best-fitting listed reviewer 95.5% | same person as the main target 79.6%
+opportunity: candidate co-PI at the target's institution 50.3% | random listed reviewer with no fixed tie 46.1% | target institution linked 87.9%
+price among listed reviewers, fit at the due date (SD): n 44922 | median 0.35 | p25 0.23 | p75 0.49
+  as a share of the fit advantage: n 44922 | median 33% | p25 23% | p75 45% | more than half 17.9%
+  fit advantage (SD): n 44928 | median 1.10 | p25 0.83 | p75 1.37
+price of the same aim on the meeting roster, main fit scores (SD): n 44927 | median 0.29 | p25 0.17 | p75 0.43
+  as a share of the fit advantage: n 44927 | median 25% | p25 16% | p75 36% | more than half 7.8%

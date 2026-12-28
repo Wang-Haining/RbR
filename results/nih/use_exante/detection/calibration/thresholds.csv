@@ -1,0 +1,5 @@
+placement,detected_in,share_%_as_it_is,mc_lo_as_it_is,mc_hi_as_it_is,share_%_at_set_level,mc_lo_at_set_level,mc_hi_at_set_level,resamples_not_reaching_it_at_set_level
+random placement,80% of samples,1.883211678832117,1.8453482098042495,1.9218393875760047,2.069602272727273,2.0151833583968095,2.139170339642209,0
+random placement,90% of samples,2.196969696969697,2.1511985194533367,2.2444454656862747,2.412946428571429,2.3413352272727272,2.486850539811066,0
+whole study sections,80% of samples,,,,,,,2000
+whole study sections,90% of samples,,,,,,,2000

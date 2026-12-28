@@ -1,0 +1,26 @@
+what,n,of,%
+applications with a call deadline 2015-01 to 2024-10,7324,,
+   institute on the grant record,7317,7324.0,99.90442381212452
+   research institution on the grant record,7316,7324.0,99.89077007099945
+"      a class, not one institution (treated as unknown at the university level)",75,7324.0,1.02403058438012
+   distinct institutes,2651,,
+   distinct research institutions,73,,
+member-division rows,183,,
+   with an institute,176,183.0,96.17486338797814
+   with a research institution,175,183.0,95.62841530054645
+"      a class, not one institution",2,183.0,1.092896174863388
+   placed by a grant within five years of the term's midpoint,166,183.0,90.7103825136612
+   placed by the most recent workplace,10,183.0,5.46448087431694
+members with a dated placement and a workplace on record,165,,
+   same institute,110,165.0,66.66666666666667
+   same or nested institute,124,165.0,75.15151515151516
+   same research institution,147,165.0,89.0909090909091
+institutes that hold a member,165,,
+"   members per institute, largest",3,,
+research institutions that hold a member,24,,
+"   members per research institution, largest",28,,
+co-applicants on these applications,1628,,
+   with an institute,1620,1628.0,99.5085995085995
+institute spellings in the open data,45731,,
+   institutes after matching,44379,,
+   institutes that join several spellings,1169,,

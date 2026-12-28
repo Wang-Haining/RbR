@@ -1,0 +1,95 @@
+test,ranks,group,by,value,co_pi_institutions,share_%,of
+By attendance,1-3,listed,evidence,own award before the due date,39,60.0,65
+By attendance,1-3,listed,evidence,other record before the due date,26,40.0,65
+By attendance,1-3,listed,how,"own-award rule, not reviewed",39,60.0,65
+By attendance,1-3,listed,how,"language model, not reviewed by hand",23,35.38461538461539,65
+By attendance,1-3,listed,how,"language model, reviewed by hand",3,4.615384615384615,65
+By attendance,1-3,listed,confidence,high,62,95.38461538461539,65
+By attendance,1-3,listed,confidence,medium,3,4.615384615384615,65
+By attendance,1-3,listed,school,same school on record,42,64.61538461538461,65
+By attendance,1-3,listed,school,school unknown for the co-PI or the reviewer,14,21.53846153846154,65
+By attendance,1-3,listed,school,one school or none named,9,13.846153846153847,65
+By attendance,1-3,off-roster,evidence,own award before the due date,12,57.142857142857146,21
+By attendance,1-3,off-roster,evidence,other record before the due date,9,42.857142857142854,21
+By attendance,1-3,off-roster,how,"own-award rule, not reviewed",11,52.38095238095238,21
+By attendance,1-3,off-roster,how,"language model, not reviewed by hand",6,28.571428571428573,21
+By attendance,1-3,off-roster,how,"language model, reviewed by hand",3,14.285714285714286,21
+By attendance,1-3,off-roster,how,"own-award rule, reviewed by hand",1,4.761904761904762,21
+By attendance,1-3,off-roster,confidence,high,17,80.95238095238095,21
+By attendance,1-3,off-roster,confidence,medium,4,19.047619047619047,21
+By attendance,1-3,off-roster,school,same school on record,12,57.142857142857146,21
+By attendance,1-3,off-roster,school,school unknown for the co-PI or the reviewer,5,23.80952380952381,21
+By attendance,1-3,off-roster,school,one school or none named,4,19.047619047619047,21
+By attendance,all ranks,listed,evidence,own award before the due date,181,55.864197530864196,324
+By attendance,all ranks,listed,evidence,other record before the due date,134,41.358024691358025,324
+By attendance,all ranks,listed,evidence,records after the due date only,5,1.5432098765432098,324
+By attendance,all ranks,listed,evidence,"set in the manual review, no dated candidate",4,1.2345679012345678,324
+By attendance,all ranks,listed,how,"own-award rule, not reviewed",180,55.55555555555556,324
+By attendance,all ranks,listed,how,"language model, not reviewed by hand",108,33.333333333333336,324
+By attendance,all ranks,listed,how,"language model, reviewed by hand",35,10.802469135802468,324
+By attendance,all ranks,listed,how,"own-award rule, reviewed by hand",1,0.30864197530864196,324
+By attendance,all ranks,listed,confidence,high,282,87.03703703703704,324
+By attendance,all ranks,listed,confidence,medium,39,12.037037037037036,324
+By attendance,all ranks,listed,confidence,low,3,0.9259259259259259,324
+By attendance,all ranks,listed,school,same school on record,169,52.160493827160494,324
+By attendance,all ranks,listed,school,school unknown for the co-PI or the reviewer,92,28.395061728395063,324
+By attendance,all ranks,listed,school,one school or none named,63,19.444444444444443,324
+By attendance,all ranks,off-roster,evidence,own award before the due date,62,52.54237288135593,118
+By attendance,all ranks,off-roster,evidence,other record before the due date,51,43.220338983050844,118
+By attendance,all ranks,off-roster,evidence,records after the due date only,3,2.542372881355932,118
+By attendance,all ranks,off-roster,evidence,"set in the manual review, no dated candidate",2,1.694915254237288,118
+By attendance,all ranks,off-roster,how,"own-award rule, not reviewed",61,51.69491525423729,118
+By attendance,all ranks,off-roster,how,"language model, not reviewed by hand",42,35.59322033898305,118
+By attendance,all ranks,off-roster,how,"language model, reviewed by hand",14,11.864406779661017,118
+By attendance,all ranks,off-roster,how,"own-award rule, reviewed by hand",1,0.847457627118644,118
+By attendance,all ranks,off-roster,confidence,high,107,90.67796610169492,118
+By attendance,all ranks,off-roster,confidence,medium,11,9.322033898305085,118
+By attendance,all ranks,off-roster,school,same school on record,66,55.932203389830505,118
+By attendance,all ranks,off-roster,school,school unknown for the co-PI or the reviewer,34,28.8135593220339,118
+By attendance,all ranks,off-roster,school,one school or none named,18,15.254237288135593,118
+By earlier rosters,1-3,listed,evidence,own award before the due date,53,57.608695652173914,92
+By earlier rosters,1-3,listed,evidence,other record before the due date,39,42.391304347826086,92
+By earlier rosters,1-3,listed,how,"own-award rule, not reviewed",53,57.608695652173914,92
+By earlier rosters,1-3,listed,how,"language model, not reviewed by hand",33,35.869565217391305,92
+By earlier rosters,1-3,listed,how,"language model, reviewed by hand",6,6.521739130434782,92
+By earlier rosters,1-3,listed,confidence,high,88,95.65217391304348,92
+By earlier rosters,1-3,listed,confidence,medium,3,3.260869565217391,92
+By earlier rosters,1-3,listed,confidence,low,1,1.0869565217391304,92
+By earlier rosters,1-3,listed,school,same school on record,48,52.17391304347826,92
+By earlier rosters,1-3,listed,school,school unknown for the co-PI or the reviewer,29,31.52173913043478,92
+By earlier rosters,1-3,listed,school,one school or none named,15,16.304347826086957,92
+By earlier rosters,1-3,off-roster,evidence,other record before the due date,5,55.55555555555556,9
+By earlier rosters,1-3,off-roster,evidence,own award before the due date,4,44.44444444444444,9
+By earlier rosters,1-3,off-roster,how,"own-award rule, not reviewed",4,44.44444444444444,9
+By earlier rosters,1-3,off-roster,how,"language model, not reviewed by hand",4,44.44444444444444,9
+By earlier rosters,1-3,off-roster,how,"language model, reviewed by hand",1,11.11111111111111,9
+By earlier rosters,1-3,off-roster,confidence,high,9,100.0,9
+By earlier rosters,1-3,off-roster,school,same school on record,5,55.55555555555556,9
+By earlier rosters,1-3,off-roster,school,school unknown for the co-PI or the reviewer,4,44.44444444444444,9
+By earlier rosters,all ranks,listed,evidence,own award before the due date,284,55.46875,512
+By earlier rosters,all ranks,listed,evidence,other record before the due date,212,41.40625,512
+By earlier rosters,all ranks,listed,evidence,records after the due date only,10,1.953125,512
+By earlier rosters,all ranks,listed,evidence,"set in the manual review, no dated candidate",6,1.171875,512
+By earlier rosters,all ranks,listed,how,"own-award rule, not reviewed",283,55.2734375,512
+By earlier rosters,all ranks,listed,how,"language model, not reviewed by hand",167,32.6171875,512
+By earlier rosters,all ranks,listed,how,"language model, reviewed by hand",60,11.71875,512
+By earlier rosters,all ranks,listed,how,"own-award rule, reviewed by hand",1,0.1953125,512
+By earlier rosters,all ranks,listed,how,set in the manual review,1,0.1953125,512
+By earlier rosters,all ranks,listed,confidence,high,439,85.7421875,512
+By earlier rosters,all ranks,listed,confidence,medium,68,13.28125,512
+By earlier rosters,all ranks,listed,confidence,low,5,0.9765625,512
+By earlier rosters,all ranks,listed,school,same school on record,242,47.265625,512
+By earlier rosters,all ranks,listed,school,school unknown for the co-PI or the reviewer,174,33.984375,512
+By earlier rosters,all ranks,listed,school,one school or none named,96,18.75,512
+By earlier rosters,all ranks,off-roster,evidence,own award before the due date,38,51.351351351351354,74
+By earlier rosters,all ranks,off-roster,evidence,other record before the due date,32,43.24324324324324,74
+By earlier rosters,all ranks,off-roster,evidence,records after the due date only,2,2.7027027027027026,74
+By earlier rosters,all ranks,off-roster,evidence,"set in the manual review, no dated candidate",2,2.7027027027027026,74
+By earlier rosters,all ranks,off-roster,how,"own-award rule, not reviewed",38,51.351351351351354,74
+By earlier rosters,all ranks,off-roster,how,"language model, not reviewed by hand",25,33.78378378378378,74
+By earlier rosters,all ranks,off-roster,how,"language model, reviewed by hand",11,14.864864864864865,74
+By earlier rosters,all ranks,off-roster,confidence,high,66,89.1891891891892,74
+By earlier rosters,all ranks,off-roster,confidence,medium,8,10.81081081081081,74
+By earlier rosters,all ranks,off-roster,school,same school on record,33,44.5945945945946,74
+By earlier rosters,all ranks,off-roster,school,school unknown for the co-PI or the reviewer,26,35.13513513513514,74
+By earlier rosters,all ranks,off-roster,school,one school or none named,15,20.27027027027027,74

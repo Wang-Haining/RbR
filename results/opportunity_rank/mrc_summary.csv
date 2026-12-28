@@ -1,0 +1,29 @@
+funder,measure,value,applications
+mrc,"reviewer ranked 1: unit holds a candidate, %",71.97231833910034,289
+mrc,"reviewer ranked 2: unit holds a candidate, %",69.20415224913495,289
+mrc,"reviewer ranked 3: unit holds a candidate, %",72.66435986159169,289
+mrc,"reviewer ranked 4: unit holds a candidate, %",74.39446366782006,289
+mrc,"one reviewer at random: unit holds a candidate, %",69.03933954273687,289
+mrc,"three highest-fit reviewers: share with a candidate, %",71.280276816609,289
+mrc,"three reviewers at random: share with a candidate, %",69.03933954273687,289
+mrc,"three highest-fit reviewers: at least one with a candidate, %",97.57785467128028,289
+mrc,"three reviewers at random: at least one with a candidate, %",97.07843447446604,289
+mrc,"three highest-fit reviewers: exactly 0 with a candidate, %",2.422145328719723,289
+mrc,"three reviewers at random: exactly 0 with a candidate, %",2.9215655255339583,289
+mrc,"three highest-fit reviewers: exactly 1 with a candidate, %",19.377162629757784,289
+mrc,"three reviewers at random: exactly 1 with a candidate, %",19.895802290481026,289
+mrc,"three highest-fit reviewers: exactly 2 with a candidate, %",40.13840830449827,289
+mrc,"three reviewers at random: exactly 2 with a candidate, %",44.32568021422546,289
+mrc,"three highest-fit reviewers: exactly 3 with a candidate, %",38.062283737024224,289
+mrc,"three reviewers at random: exactly 3 with a candidate, %",32.85695196975956,289
+mrc,"reviewer ranked 1: fit above the roster median, s.d., median",1.7584494340378651,289
+mrc,"reviewer ranked 2: fit above the roster median, s.d., median",1.3247886105720812,289
+mrc,"reviewer ranked 3: fit above the roster median, s.d., median",1.0544466788287552,289
+mrc,"reviewer ranked 4: fit above the roster median, s.d., median",0.8390915084927589,289
+mrc,"fit gap, rank 1 to 2, s.d., median",0.39177757366538635,289
+mrc,"fit gap, rank 1 to 2, s.d., 75th percentile",0.700804742373379,289
+mrc,"fit gap, rank 2 to 3, s.d., median",0.16020325734101082,289
+mrc,"fit gap, rank 2 to 3, s.d., 75th percentile",0.358334254432394,289
+mrc,"fit gap, rank 3 to 4, s.d., median",0.15735182947665566,289
+mrc,"fit gap, rank 3 to 4, s.d., 75th percentile",0.299365734556287,289
+mrc,"reviewers with no fixed tie per application, median",20.0,289

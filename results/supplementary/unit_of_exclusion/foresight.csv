@@ -1,0 +1,9 @@
+funder,quantity,meetings,named,of them,%,lo,hi,"named per meeting, mean"
+BBSRC,core members on the page before the deadline who attended the committee's meeting,52.0,1304,375.0,28.757668711656443,25.581348874388862,31.829061610185747,25.076923076923077
+BBSRC,pool members named before the deadline who attended the committee's meeting,52.0,13912,609.0,4.377515813686027,4.054940065710515,4.697296682298854,267.53846153846155
+BBSRC,   who attended any of the committees that round,13.0,3478,604.0,17.36630247268545,15.809033733562035,18.838593020282588,267.53846153846155
+BBSRC,attendees named on either list before the deadline,52.0,1172,971.0,82.84982935153583,80.22707793651202,85.49960003428276,22.53846153846154
+BBSRC,   on the committee's page,52.0,1172,375.0,31.996587030716725,29.170369948343968,34.915356752323675,22.53846153846154
+MRC,members on the board's list at the closing date who are on the list on the day of the meeting,30.0,706,644.0,91.21813031161473,86.75188058298072,95.20468225431574,23.533333333333335
+MRC,members on the day of the meeting who were on the list at the closing date,30.0,705,644.0,91.34751773049645,86.26048913540123,95.8572906052578,23.5
+NIH,"standing reviewers listed in the year before the due date who sat as standing reviewers (paper, 34,160 applications)",,728057,,64.7,,,

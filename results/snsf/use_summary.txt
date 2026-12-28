@@ -1,0 +1,64 @@
+project-funding grants in divisions I-III: 39304; without a call deadline 656
+call deadlines 2015-01 to 2024-10: 7324 grants in 61 division-rounds; all are funded grants (states: {'Completed': 5331, 'Ongoing': 1990, 'Approved': 3})
+
+institute, same unit key: off-roster rows before any member of the unit took office, left out: 81091
+
+institute, same unit key: 166 unit-divisions (165 units); rows 326538; unsettled rows left out 7866
+  co-applicant: listed 36/168345 = 0.21 per 1,000; off-roster 21/150327 = 0.14; estimate +0.10 (-0.09 to +0.29); minimum detectable 0.27; units that switch 82 of 166
+    per 1,000 grants: +2.28 (-2.10 to +6.63), at 22.985 listed units per grant
+    % of the listed rate: +46.3 (-55.1 to +128.5)
+  co-applicant or project partner: listed 167/168345 = 0.99 per 1,000; off-roster 157/150327 = 1.04; estimate -0.08 (-0.62 to +0.43); minimum detectable 0.75; units that switch 82 of 166
+    per 1,000 grants: -1.92 (-14.22 to +9.99), at 22.985 listed units per grant
+    % of the listed rate: -8.4 (-65.5 to +45.9)
+  co-applicant, dated institutes only: listed 30/168345 = 0.18 per 1,000; off-roster 17/150327 = 0.11; estimate +0.05 (-0.12 to +0.22); minimum detectable 0.24; units that switch 82 of 166
+    per 1,000 grants: +1.17 (-2.76 to +4.97), at 22.985 listed units per grant
+    % of the listed rate: +28.6 (-83.5 to +117.2)
+  co-applicant or project partner, dated institutes only: listed 141/168345 = 0.84 per 1,000; off-roster 127/150327 = 0.84; estimate -0.15 (-0.67 to +0.35); minimum detectable 0.73; units that switch 82 of 166
+    per 1,000 grants: -3.34 (-15.42 to +8.10), at 22.985 listed units per grant
+    % of the listed rate: -17.3 (-81.8 to +44.4)
+  co-applicant, unit at another research institution: listed 20/149989 = 0.13 per 1,000; off-roster 11/133042 = 0.08; estimate +0.06 (-0.13 to +0.24); minimum detectable 0.27; units that switch 82 of 166
+    per 1,000 grants: +1.14 (-2.66 to +5.00), at 20.479 listed units per grant
+    % of the listed rate: +41.6 (-136.6 to +180.3)
+  co-applicant, another unit of the applicant's research institution: listed 16/18356 = 0.87 per 1,000; off-roster 10/17285 = 0.58; estimate +0.72 (-0.20 to +1.77); minimum detectable 1.42; units that switch 80 of 163
+    per 1,000 grants: +2.10 (-0.58 to +5.18), at 2.922 listed units per grant
+    % of the listed rate: +82.5 (-33.7 to +204.3)
+  co-applicant, resampling 61 division-rounds instead: -0.09 to +0.27
+  ties that are a council member, removed: listed 34, off-roster 23
+  ties read from a dated institute: listed 0.84, off-roster 0.81
+
+institute, nested unit: off-roster rows before any member of the unit took office, left out: 80935
+
+institute, nested unit: 166 unit-divisions (165 units); rows 326026; unsettled rows left out 7851
+  co-applicant: listed 62/168066 = 0.37 per 1,000; off-roster 40/150109 = 0.27; estimate +0.11 (-0.15 to +0.38); minimum detectable 0.37; units that switch 82 of 166
+    per 1,000 grants: +2.53 (-3.43 to +8.68), at 22.947 listed units per grant
+    % of the listed rate: +29.9 (-47.3 to +99.1)
+  co-applicant or project partner: listed 298/168066 = 1.77 per 1,000; off-roster 264/150109 = 1.76; estimate -0.28 (-0.94 to +0.38); minimum detectable 0.92; units that switch 82 of 166
+    per 1,000 grants: -6.34 (-21.48 to +8.74), at 22.947 listed units per grant
+    % of the listed rate: -15.6 (-51.3 to +22.6)
+  ties that are a council member, removed: listed 32, off-roster 18
+  ties read from a dated institute: listed 0.72, off-roster 0.73
+
+institute, every spelling the member used: off-roster rows before any member of the unit took office, left out: 81001
+
+institute, every spelling the member used: 166 unit-divisions (165 units); rows 326347; unsettled rows left out 7859
+  co-applicant: listed 46/168212 = 0.27 per 1,000; off-roster 30/150276 = 0.20; estimate -0.01 (-0.23 to +0.22); minimum detectable 0.32; units that switch 82 of 166
+    per 1,000 grants: -0.18 (-5.24 to +4.94), at 22.967 listed units per grant
+    % of the listed rate: -2.9 (-97.1 to +74.3)
+  co-applicant or project partner: listed 216/168212 = 1.28 per 1,000; off-roster 177/150276 = 1.18; estimate -0.05 (-0.63 to +0.51); minimum detectable 0.80; units that switch 82 of 166
+    per 1,000 grants: -1.22 (-14.41 to +11.72), at 22.967 listed units per grant
+    % of the listed rate: -4.2 (-49.1 to +42.0)
+  ties that are a council member, removed: listed 38, off-roster 26
+  ties read from a dated institute: listed 0.81, off-roster 0.81
+
+university: off-roster rows before any member of the unit took office, left out: 9472
+
+university: 42 unit-divisions (24 units); rows 84611; unsettled rows left out 1799
+  co-applicant: listed 335/65342 = 5.13 per 1,000; off-roster 47/17470 = 2.69; estimate -1.10 (-3.01 to +0.51); minimum detectable 2.49; units that switch 17 of 42
+    per 1,000 grants: -9.81 (-26.84 to +4.52), at 8.922 listed units per grant
+    % of the listed rate: -21.5 (-62.8 to +10.5)
+  co-applicant or project partner: listed 1491/65342 = 22.82 per 1,000; off-roster 208/17470 = 11.91; estimate +3.67 (-1.17 to +9.41); minimum detectable 7.38; units that switch 17 of 42
+    per 1,000 grants: +32.71 (-10.45 to +83.97), at 8.922 listed units per grant
+    % of the listed rate: +16.1 (-5.4 to +42.5)
+  co-applicant, resampling 61 division-rounds instead: -2.70 to +0.52
+  ties that are a council member, removed: listed 41, off-roster 5
+  ties read from a dated institute: listed 0.71, off-roster 0.70

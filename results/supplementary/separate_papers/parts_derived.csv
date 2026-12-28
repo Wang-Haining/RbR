@@ -1,0 +1,53 @@
+step,what,quantity,estimate,lower,upper,n,draws,seed
+1,"main analysis, its own applications","temporary reviewers join, meeting roster: aimed loss in fit, % change",-41.39198996654182,-42.85758209962203,-39.87716065678668,43256,5000,42
+1,"main analysis, its own applications","temporary reviewers join, meeting roster: aimed share, % change",-52.84737228689902,-54.337872152772405,-51.349762433258995,43256,5000,42
+1,"main analysis, its own applications","temporary reviewers join, earlier rosters: aimed loss in fit, % change",-37.065138998685974,-38.583099732113794,-35.481971365921744,43256,5000,42
+1,"main analysis, its own applications","temporary reviewers join, earlier rosters: aimed share, % change",-49.37149816976194,-50.902354148983356,-47.81462571408764,43256,5000,42
+1,"main analysis, its own applications","earlier rosters in place of the meeting roster, standing: aimed loss in fit, % change",-29.685134236583977,-30.701769650920298,-28.652908978803687,43256,5000,42
+1,"main analysis, its own applications","earlier rosters in place of the meeting roster, standing: aimed share, % change",-29.68214047028088,-30.698465395749587,-28.650808853703523,43256,5000,42
+1,"main analysis, its own applications","earlier rosters in place of the meeting roster, standing and temporary: aimed loss in fit, % change",-24.494001747878002,-25.588075982610746,-23.385382020648336,43256,5000,42
+1,"main analysis, its own applications","earlier rosters in place of the meeting roster, standing and temporary: aimed share, % change",-24.49863236551576,-25.59288895515955,-23.391176641895104,43256,5000,42
+2,"main analysis, common applications","temporary reviewers join, meeting roster: aimed loss in fit, % change",-41.18940984386259,-42.67439862716538,-39.644062790324455,42670,5000,42
+2,"main analysis, common applications","temporary reviewers join, meeting roster: aimed share, % change",-52.56835719445435,-54.07656280162938,-51.023976813391506,42670,5000,42
+2,"main analysis, common applications","temporary reviewers join, earlier rosters: aimed loss in fit, % change",-36.987032390693386,-38.51599450110053,-35.38257316930887,42670,5000,42
+2,"main analysis, common applications","temporary reviewers join, earlier rosters: aimed share, % change",-49.17916529753853,-50.73552328944545,-47.574359254777164,42670,5000,42
+2,"main analysis, common applications","earlier rosters in place of the meeting roster, standing: aimed loss in fit, % change",-29.383323500999715,-30.34208502498056,-28.381677989126768,42670,5000,42
+2,"main analysis, common applications","earlier rosters in place of the meeting roster, standing: aimed share, % change",-29.383014126455485,-30.341808905873503,-28.379876567043652,42670,5000,42
+2,"main analysis, common applications","earlier rosters in place of the meeting roster, standing and temporary: aimed loss in fit, % change",-24.33732875159703,-25.40881648274751,-23.25239464266124,42670,5000,42
+2,"main analysis, common applications","earlier rosters in place of the meeting roster, standing and temporary: aimed share, % change",-24.33713120630385,-25.409017490558043,-23.252178922313345,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","temporary reviewers join, meeting roster: aimed loss in fit, % change",-40.04356656192755,-41.610348486289865,-38.43946963008122,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","temporary reviewers join, meeting roster: aimed share, % change",-51.684209130609645,-53.294557695920695,-50.0299955248356,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","temporary reviewers join, earlier rosters: aimed loss in fit, % change",-35.975176940623676,-37.586915399490366,-34.30440993549413,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","temporary reviewers join, earlier rosters: aimed share, % change",-48.40674610244569,-50.058659166192655,-46.70588713937778,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","earlier rosters in place of the meeting roster, standing: aimed loss in fit, % change",-29.44754988333128,-30.426838235909212,-28.440401471273955,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","earlier rosters in place of the meeting roster, standing: aimed share, % change",-29.445457772038186,-30.424930246500026,-28.437189712739524,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","earlier rosters in place of the meeting roster, standing and temporary: aimed loss in fit, % change",-24.660159450765196,-25.808463655466568,-23.52610696386196,42670,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","earlier rosters in place of the meeting roster, standing and temporary: aimed share, % change",-24.659446833165678,-25.80771528209553,-23.52566954121408,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","temporary reviewers join, meeting roster: aimed loss in fit, % change",-40.54936866525971,-42.03074133759218,-39.00882327900961,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","temporary reviewers join, meeting roster: aimed share, % change",-52.09180890338694,-53.61349308192071,-50.493689186013455,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","temporary reviewers join, earlier rosters: aimed loss in fit, % change",-36.47692915383873,-37.9946880545179,-34.88340245719431,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","temporary reviewers join, earlier rosters: aimed share, % change",-48.811074112943366,-50.363406746488884,-47.179245076219296,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","earlier rosters in place of the meeting roster, standing: aimed loss in fit, % change",-29.536994188726617,-30.56670934727947,-28.474033969960725,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","earlier rosters in place of the meeting roster, standing: aimed share, % change",-29.534904729750235,-30.56445323191129,-28.474295558485725,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","earlier rosters in place of the meeting roster, standing and temporary: aimed loss in fit, % change",-24.71019382484837,-25.86039894354339,-23.561458177056906,42670,5000,42
+4,"chosen on separate papers, reviewers with three sets","earlier rosters in place of the meeting roster, standing and temporary: aimed share, % change",-24.709481680509427,-25.859288350082455,-23.560648269419666,42670,5000,42
+1,"main analysis, its own applications","collaborative tie, own base",17.477969670732737,16.455874575646664,18.574275980096186,4911,5000,42
+1,"main analysis, its own applications","aimed, own base, the same applications",21.799740782346603,20.750360979829935,22.888942970831938,4911,5000,42
+1,"main analysis, its own applications","aimed minus collaborative, own bases",4.3217711116138675,3.121765591448699,5.506860100037227,4911,5000,42
+1,"main analysis, its own applications",aimed on the collaborator base,18.01576455338838,17.20491075053982,18.862156543251977,4911,5000,42
+1,"main analysis, its own applications","aimed minus collaborative, collaborator base",0.5377948826556418,-0.7295244269240764,1.7905077670482332,4911,5000,42
+2,"main analysis, common applications","collaborative tie, own base",17.367193017173364,16.362931979087175,18.438393313033405,4876,5000,42
+2,"main analysis, common applications","aimed, own base, the same applications",21.718698230083387,20.683157797832017,22.791944637750056,4876,5000,42
+2,"main analysis, common applications","aimed minus collaborative, own bases",4.351505212910023,3.1453108078597833,5.542942662892278,4876,5000,42
+2,"main analysis, common applications",aimed on the collaborator base,17.972310831718314,17.16099673950428,18.81476601920953,4876,5000,42
+2,"main analysis, common applications","aimed minus collaborative, collaborator base",0.6051178145449536,-0.6671454195799755,1.875471426061928,4876,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","collaborative tie, own base",18.054089739792023,16.937919792263667,19.23006529212904,4662,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","aimed, own base, the same applications",23.008072082784324,21.75780047507635,24.318488156692307,4662,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","aimed minus collaborative, own bases",4.953982342992303,3.6644831177403994,6.241382648267067,4662,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets",aimed on the collaborator base,18.868933681818586,17.927761960086155,19.847919516794676,4662,5000,42
+3,"chosen on the papers that seat the panel, reviewers with three sets","aimed minus collaborative, collaborator base",0.8148439420265663,-0.5327674889255449,2.1387700406788257,4662,5000,42
+4,"chosen on separate papers, reviewers with three sets","collaborative tie, own base",18.054089739792023,16.937919792263667,19.23006529212904,4662,5000,42
+4,"chosen on separate papers, reviewers with three sets","aimed, own base, the same applications",21.615503941063103,20.38334295576382,22.893977086391768,4662,5000,42
+4,"chosen on separate papers, reviewers with three sets","aimed minus collaborative, own bases",3.5614142012710848,2.3677923860884538,4.772056892131563,4662,5000,42
+4,"chosen on separate papers, reviewers with three sets",aimed on the collaborator base,17.726887715559116,16.815435226538614,18.671768723164515,4662,5000,42
+4,"chosen on separate papers, reviewers with three sets","aimed minus collaborative, collaborator base",-0.32720202423290484,-1.5911572183712652,0.888190644925463,4662,5000,42

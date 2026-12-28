@@ -1,0 +1,17 @@
+what,n,of,%,lo,hi
+applications compared,7173,,,,
+co-applicants on them (application and person),1587,,,,
+   both universities known,1478,1587,,,
+   from another university,573,1478,,,
+      persons,535,,,,
+      applications,478,,,,
+      placed by an own grant near the deadline,347,573,,,
+"co-applicants from another university with an own project grant that started in the five years before the deadline, any division",174,573,30.36649214659686,24.425101675202807,36.43797773346627
+   with one in the application's division,151,573,26.352530541012218,20.582246998284734,31.912352869612814
+      persons,144,,,,
+      applications,139,,,,
+      with one at the university where they are placed,147,151,,,
+of those with one in the division: in the application's group of disciplines,88,151,58.27814569536424,48.695366132723116,66.84840957588689
+of those with one in the division: in the application's main discipline,59,151,39.0728476821192,29.332758620689653,49.45238095238094
+   expected of another eligible person at the co-applicant's university: group of disciplines,,150,24.82899683483656,20.356207264621393,29.093175492286374
+   expected of another eligible person at the co-applicant's university: main discipline,,150,8.886726707097614,6.279044915292344,11.811839217736887

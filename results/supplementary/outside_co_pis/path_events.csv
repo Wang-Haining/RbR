@@ -1,0 +1,12 @@
+event,"listed, 92","off-roster, 9"
+a. a co-PI at the institution,92,9
+b. the institution had a standing reviewer on the rosters of the year before the due date,92,0
+c. somebody of the university at the meeting,67,1
+d. at least one new exclusion at the institution,51,1
+   a standing reviewer,41,1
+   d with the school look-up of the test,51,1
+e. a new exclusion among the three best-matched eligible standing reviewers,34,1
+e. among the three best-matched eligible standing or temporary reviewers,29,1
+f. the reviewer named in advance (comparison group: the best former reviewer) is a new exclusion,35,0
+   and among the three best-matched eligible standing reviewers,34,0
+   and among the three best-matched eligible standing or temporary reviewers,27,0

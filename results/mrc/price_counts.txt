@@ -1,0 +1,3 @@
+MRC: ranked applications 359 | with two years of funding decisions 289 | meetings 33
+scored member lines 7592 | naming two organisations 132 (counted under the first)
+applications whose share for a member drawn at random differs from the opportunity table because of such a line 27

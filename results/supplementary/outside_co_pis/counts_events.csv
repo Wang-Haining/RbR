@@ -1,0 +1,49 @@
+population,event,applications,of,%,lo,hi
+all funded applications,a. co-PI at another institution,4456,48852,9.121427986571685,8.491787135722511,9.759885500368421
+all funded applications,b. that institution had a standing reviewer on the rosters of the year before the due date,732,45338,1.6145396797388505,1.4373905806488498,1.8001355105900527
+all funded applications,"   same university, any school",901,45338,1.9872954254709074,1.779866719341629,2.1915513129724404
+all funded applications,c. somebody of that university at the meeting,1254,48852,2.5669368705477766,2.3256766007417404,2.8162954023075937
+all funded applications,   a standing reviewer,720,48852,1.4738393515106853,1.312161424681207,1.6401082673730867
+all funded applications,d. at least one new exclusion,862,48852,1.7645132236141816,1.583757998321661,1.9407037111081045
+all funded applications,   a standing reviewer,492,48852,1.007123556865635,0.8822561240424373,1.1339276139643326
+all funded applications,   same school for certain,621,48852,1.2711864406779663,1.140529543748248,1.4007707915682024
+all funded applications,   any school of the university,1068,48852,2.186195038074183,1.9812131188339002,2.39574113460288
+all funded applications,e. a new exclusion among the three best-matched eligible standing reviewers,103,48852,0.21084090723000082,0.16929861595608525,0.2540244358455985
+all funded applications,   the best-matched one,36,48852,0.07369196757553427,0.05038962385727254,0.09849422600234162
+all funded applications,e. among the three best-matched eligible standing or temporary reviewers,110,48852,0.22516990092524358,0.18224591414217273,0.27193476240324926
+all funded applications,   the best-matched one,43,48852,0.08802096127077705,0.06251517488088033,0.11710631735329237
+all funded applications,f. the reviewer named in advance works at the co-PI's institution,53,35551,0.1490816010801384,0.11433688024535132,0.18844938133877615
+all funded applications,   and came to the meeting in any role,33,35551,0.09282439312536919,0.06561745398075465,0.12348515704015259
+all funded applications,   and is a new exclusion,21,35551,0.05907006835250767,0.03609070996770063,0.08368804627544342
+applications with an outside co-PI,a. co-PI at another institution,4456,4456,100.0,100.0,100.0
+applications with an outside co-PI,b. that institution had a standing reviewer on the rosters of the year before the due date,732,4172,17.545541706615534,16.163154702440416,18.991784526149903
+applications with an outside co-PI,"   same university, any school",901,4172,21.596356663470758,20.16824869009551,23.103771210701762
+applications with an outside co-PI,c. somebody of that university at the meeting,1254,4456,28.141831238779176,26.55607356290603,29.62599679355119
+applications with an outside co-PI,   a standing reviewer,720,4456,16.15798922800718,14.848001243650172,17.335245487954847
+applications with an outside co-PI,d. at least one new exclusion,862,4456,19.344703770197487,18.026325932358624,20.580884656975968
+applications with an outside co-PI,   a standing reviewer,492,4456,11.041292639138241,9.934072305677606,12.103407893184448
+applications with an outside co-PI,   same school for certain,621,4456,13.936265709156192,12.92469107164692,14.945103265735208
+applications with an outside co-PI,   any school of the university,1068,4456,23.967684021543985,22.608131864816944,25.29755921954101
+applications with an outside co-PI,e. a new exclusion among the three best-matched eligible standing reviewers,103,4456,2.3114901256732496,1.8779317389334929,2.769024722194795
+applications with an outside co-PI,   the best-matched one,36,4456,0.807899461400359,0.5681592559358046,1.0853348305256771
+applications with an outside co-PI,e. among the three best-matched eligible standing or temporary reviewers,110,4456,2.4685816876122084,2.0251792003140814,2.9774170578272643
+applications with an outside co-PI,   the best-matched one,43,4456,0.9649910233393177,0.6791453894464988,1.2894800866562992
+applications with an outside co-PI,f. the reviewer named in advance works at the co-PI's institution,53,3752,1.4125799573560769,1.07052056467535,1.762662186844156
+applications with an outside co-PI,   and came to the meeting in any role,33,3752,0.8795309168443497,0.6192859809662421,1.1580131401183735
+applications with an outside co-PI,   and is a new exclusion,21,3752,0.5597014925373134,0.3514299103233695,0.8077668246155287
+applications compared by earlier rosters,a. co-PI at another institution,3007,3007,100.0,100.0,100.0
+applications compared by earlier rosters,b. that institution had a standing reviewer on the rosters of the year before the due date,533,3007,17.725307615563686,16.073422237211695,19.3459357227889
+applications compared by earlier rosters,"   same university, any school",650,3007,21.61622879946791,19.85966810966811,23.291424552090245
+applications compared by earlier rosters,c. somebody of that university at the meeting,853,3007,28.36714333222481,26.467476066369056,30.26327077990102
+applications compared by earlier rosters,   a standing reviewer,500,3007,16.627868307283006,15.074304403906394,18.184757507654226
+applications compared by earlier rosters,d. at least one new exclusion,583,3007,19.388094446291984,17.76335145363542,21.01203273578414
+applications compared by earlier rosters,   a standing reviewer,345,3007,11.473229132025274,10.160822084889846,12.918681247581471
+applications compared by earlier rosters,   same school for certain,405,3007,13.468573328899236,12.24047087285632,14.740873319092094
+applications compared by earlier rosters,   any school of the university,728,3007,24.210176255404058,22.474650621118013,26.00248170803808
+applications compared by earlier rosters,e. a new exclusion among the three best-matched eligible standing reviewers,58,3007,1.9288327236448288,1.4705368161250514,2.4011100307797717
+applications compared by earlier rosters,   the best-matched one,19,3007,0.6318589956767542,0.3887908523736257,0.9171608528141685
+applications compared by earlier rosters,e. among the three best-matched eligible standing or temporary reviewers,70,3007,2.327901563019621,1.7747046337138337,2.8961081128442645
+applications compared by earlier rosters,   the best-matched one,31,3007,1.0309278350515463,0.6968530816769299,1.388965201465201
+applications compared by earlier rosters,f. the reviewer named in advance works at the co-PI's institution,44,3007,1.4632524110409046,1.0717678513432005,1.8810643059865986
+applications compared by earlier rosters,   and came to the meeting in any role,26,3007,0.8646491519787164,0.5746835590302015,1.1791776904224578
+applications compared by earlier rosters,   and is a new exclusion,16,3007,0.5320917858330562,0.3018868749825458,0.7884336109275768

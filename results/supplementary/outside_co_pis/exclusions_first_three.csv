@@ -1,0 +1,27 @@
+pool,quantity,applications,share (95% interval)
+standing and temporary,applications with a new exclusion by institution alone,862,
+standing and temporary,"applications of the 4,456 whose eligible reviewers can be ranked (five scored standing reviewers, four of them eligible)",4452,99.9% (99.8 to 100.0)
+standing and temporary,"with a new exclusion, a ranking, and a fit score for at least one of the excluded reviewers",762,88.4% (86.0 to 90.7)
+standing and temporary,an excluded reviewer among the three best-matched eligible reviewers of the pool,110,
+standing and temporary,   of the applications with a new exclusion,110,12.8% (10.5 to 15.3)
+standing and temporary,   of those where a place can be given,110,14.4% (11.9 to 17.3)
+standing and temporary,"   of those where it is known for every excluded reviewer, or one is among the three",110,14.6% (12.1 to 17.6) of 751
+standing and temporary,"   of all 4,456",110,2.5% (2.0 to 3.0)
+standing and temporary,   the best-matched one,43,5.6% (4.1 to 7.5) of those where a place can be given
+standing and temporary,every excluded reviewer is scored and none is among the three,641,74.4% (71.3 to 77.2)
+standing and temporary,"not known: no excluded reviewer found among the three, and at least one without a score or no ranking",111,12.9% (10.5 to 15.4)
+standing and temporary,   no excluded reviewer has a place,100,
+standing and temporary,"   one excluded reviewer has a place outside the three, another has no fit score",11,
+standing,applications with a new exclusion by institution alone,492,
+standing,"applications of the 4,456 whose eligible reviewers can be ranked (five scored standing reviewers, four of them eligible)",4452,99.9% (99.8 to 100.0)
+standing,"with a new exclusion, a ranking, and a fit score for at least one of the excluded reviewers",441,89.6% (86.5 to 92.7)
+standing,an excluded reviewer among the three best-matched eligible reviewers of the pool,103,
+standing,   of the applications with a new exclusion,103,20.9% (17.5 to 24.6)
+standing,   of those where a place can be given,103,23.4% (19.7 to 27.3)
+standing,"   of those where it is known for every excluded reviewer, or one is among the three",103,23.6% (19.9 to 27.5) of 437
+standing,"   of all 4,456",103,2.3% (1.9 to 2.8)
+standing,   the best-matched one,36,8.2% (5.9 to 10.7) of those where a place can be given
+standing,every excluded reviewer is scored and none is among the three,334,67.9% (63.8 to 71.9)
+standing,"not known: no excluded reviewer found among the three, and at least one without a score or no ranking",55,11.2% (8.0 to 14.3)
+standing,   no excluded reviewer has a place,51,
+standing,"   one excluded reviewer has a place outside the three, another has no fit score",4,

@@ -1,0 +1,9 @@
+what,applications,%,base
+"somebody of the co-PI's university at the meeting, any school",1254,28.141831238779176,"4,456 applications, equal weights"
+"somebody of the same unit: same school, or schools not known to differ",1028,23.070017953321365,same
+   at least one of them without another tie: a new exclusion,862,19.344703770197487,same
+   all of them tied to the team otherwise,166,3.725314183123878,same
+the same unit at the other sections' meetings of the same cycle,,16.31654622806991,"4,456 applications, equal weights; each the share of the other sections' meetings (median 172)"
+   own meeting minus those,,6.753471725251456,95% interval 5.36 to 8.13
+sections of the same broad field only: own meeting,,22.496147919876734,"2,596 applications"
+sections of the same broad field only: the other meetings,,20.55469953775038,same

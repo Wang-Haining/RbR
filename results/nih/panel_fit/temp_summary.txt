@@ -1,0 +1,4 @@
+ranked applications 48796 | with all three losses 48795 | with an eligible scored temporary reviewer 99.7% | temporary reviewers per application, median 12
+standing reviewers only (main): loss (roster SD) n 48795 | median 0.32 | p25 0.21 | p75 0.45 || share of fit advantage n 48795 | median 28% | p25 20% | p75 38% | positive 100.0%
+standing and temporary reviewers, before and after: loss (roster SD) n 48795 | median 0.20 | p25 0.10 | p75 0.32 || share of fit advantage n 48795 | median 14% | p25 7% | p75 23% | positive 93.7%
+standing before, standing and temporary after: loss (roster SD) n 48795 | median 0.03 | p25 -0.25 | p75 0.21 || share of fit advantage n 48795 | median 3% | p25 -23% | p75 17% | positive 53.7%

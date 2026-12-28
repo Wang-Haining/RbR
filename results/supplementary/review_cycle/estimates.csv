@@ -1,0 +1,43 @@
+item,estimate,unit,all_applications,all_estimate,all_lower,all_upper,same_applications,same_estimate,same_lower,same_upper
+Fig. 2a,targeted institutional exclusion,% of the fit advantage lost,45385,20.420315,19.569542,21.215969,29790,20.458731,19.641435,21.300941
+Fig. 2a,"random institution, same applications",% of the fit advantage lost,45385,5.464771,5.123462,5.840665,29790,5.446139,5.078419,5.812648
+Fig. 2a,ordinary collaborator exclusion,% of the fit advantage lost,5479,17.893881,16.782925,18.933752,3683,17.936351,16.793464,19.161386
+Fig. 2a,"random reviewers, same number as the collaborators",% of the fit advantage lost,5479,4.717049,4.459905,4.978126,3683,4.704923,4.441785,4.995661
+Fig. 2a,ordinary institutional exclusion,% of the fit advantage lost,5543,5.331063,4.830411,5.85317,3683,5.485587,4.895232,6.120285
+Fig. 2a,"random reviewers, same number as at the institution",% of the fit advantage lost,5543,4.268236,4.049098,4.503652,3683,4.199053,3.983175,4.441214
+Supplementary Fig. 1,"random institution, earlier rosters only",% of the fit advantage lost,4911,2.949854,2.729166,3.191303,3292,2.966183,2.721312,3.243505
+Supplementary Fig. 1,"random institution, meeting roster known",% of the fit advantage lost,4911,4.91712,4.546631,5.338,3292,4.899755,4.480064,5.38437
+Supplementary Fig. 1,"targeted institution, earlier rosters only",% of the fit advantage lost,4911,12.543371,11.856024,13.257818,3292,12.567577,11.779906,13.352862
+Supplementary Fig. 1,"targeted institution, meeting roster known",% of the fit advantage lost,4911,18.015765,17.196622,18.870184,3292,17.983323,17.082066,18.914006
+Supplementary Fig. 1,ordinary collaborator exclusion,% of the fit advantage lost,4911,17.47797,16.435899,18.532109,3292,17.568786,16.399984,18.803298
+Fig. 2c,highest-fit reviewer on earlier rosters: candidate at the institution,% of applications,45223,50.891113,49.034173,52.690189,29939,50.833709,48.926197,52.646198
+Fig. 2c,"highest-fit reviewer on earlier rosters: candidate, and the reviewer attended",% of applications,45223,32.59726,31.28817,33.867754,29939,32.654188,31.343373,33.957423
+Fig. 2c,highest-fit reviewer on earlier rosters: recruitment excludes the reviewer,% of applications,45223,18.135635,17.345639,18.912774,29939,18.071484,17.250167,18.880727
+Fig. 2c,second reviewer on earlier rosters: candidate at the institution,% of applications,45223,50.454254,48.594672,52.21989,29939,50.33962,48.417577,52.126812
+Fig. 2c,"second reviewer on earlier rosters: candidate, and the reviewer attended",% of applications,45223,32.082183,30.806994,33.313451,29939,32.075087,30.760014,33.357576
+Fig. 2c,second reviewer on earlier rosters: recruitment excludes the reviewer,% of applications,45223,13.100122,12.516902,13.670055,29939,13.008899,12.409277,13.581774
+Fig. 2c,third reviewer on earlier rosters: candidate at the institution,% of applications,45223,49.985932,48.127074,51.738053,29939,49.868036,47.980677,51.654755
+Fig. 2c,"third reviewer on earlier rosters: candidate, and the reviewer attended",% of applications,45223,31.676458,30.437166,32.873411,29939,31.66949,30.398159,32.916067
+Fig. 2c,third reviewer on earlier rosters: recruitment excludes the reviewer,% of applications,45223,9.781973,9.351085,10.203182,29939,9.734211,9.290409,10.169387
+Fig. 2c,random reviewer on earlier rosters: candidate at the institution,% of applications,45223,47.658343,45.93123,49.335731,29939,47.533197,45.76075,49.27624
+Fig. 2c,"random reviewer on earlier rosters: candidate, and the reviewer attended",% of applications,45223,30.069712,28.912701,31.188747,29939,30.01226,28.840167,31.150239
+Fig. 2c,random reviewer on earlier rosters: recruitment excludes the reviewer,% of applications,45223,4.715408,4.481548,4.944302,29939,4.681748,4.440322,4.917437
+Fig. 5c,"meeting roster known, standing reviewers",% of the fit advantage lost,43256,20.392978,19.553664,21.165341,28545,20.439454,19.580389,21.325473
+Fig. 5c,"meeting roster known, standing and temporary reviewers",% of the fit advantage lost,43256,9.615825,9.123812,10.09995,28545,9.474613,8.964129,9.968581
+Fig. 5c,"earlier rosters only, standing reviewers",% of the fit advantage lost,43256,14.339905,13.777077,14.863721,28545,14.42994,13.847695,15.021473
+Fig. 5c,"earlier rosters only, standing and temporary reviewers",% of the fit advantage lost,43256,7.260079,6.90435,7.612633,28545,7.18156,6.796422,7.538293
+"Extended Data Table 4, by attendance","listed institutions with a co-PI, fit rank 1-3","per 1,000 institutions",3010,10.268562,8.065122,13.066066,1975,8.93504,6.489402,12.290953
+"Extended Data Table 4, by attendance","listed institutions with a co-PI, fit rank 4-10","per 1,000 institutions",3010,9.417808,8.000761,11.08303,1975,9.713599,7.969619,11.834659
+"Extended Data Table 4, by attendance","listed institutions with a co-PI, fit rank 11+","per 1,000 institutions",3010,7.738206,6.247078,9.581823,1975,6.97112,5.277303,9.203558
+"Extended Data Table 4, by attendance","off-roster institutions with a co-PI, fit rank 1-3","per 1,000 institutions",3010,9.174312,6.00837,13.984986,1975,6.802721,3.699241,12.47726
+"Extended Data Table 4, by attendance","off-roster institutions with a co-PI, fit rank 4-10","per 1,000 institutions",3010,9.376724,7.13921,12.306809,1975,10.008579,7.205312,13.887216
+"Extended Data Table 4, by attendance","off-roster institutions with a co-PI, fit rank 11+","per 1,000 institutions",3010,5.072923,3.411408,7.537554,1975,5.218526,3.214767,8.460624
+"Extended Data Table 4, by attendance","adjusted excess, fit rank 1-3","per 1,000 institutions",3010,0.610339,-4.639963,5.554204,1975,1.857787,-4.467198,6.8646
+"Extended Data Table 4, by attendance","adjusted excess, fit rank 4-10","per 1,000 institutions",3010,-0.554198,-4.20399,2.740092,1975,-0.729959,-5.316895,3.507973
+"Extended Data Table 4, by attendance","adjusted excess, fit rank 11+","per 1,000 institutions",3010,1.851707,-1.107907,4.402927,1975,1.140906,-1.871139,4.076981
+"Extended Data Table 4, by attendance","adjusted excess, all funded applications, fit rank 1-3","per 1,000 institutions",30014,0.056,-0.479,0.557,19737,0.194,-0.365,0.712
+"Extended Data Table 4, by attendance","adjusted excess, all funded applications, fit rank 1-3",% of the rate at listed institutions,30014,5.664012,-48.447534,56.336694,19737,22.696951,-42.703027,83.300151
+Extended Data Fig. 5a,candidate at the institution of the highest-fit reviewer,% of applications,48796,48.561357,46.640032,50.538839,32346,48.268719,46.093771,50.242035
+Extended Data Fig. 5a,candidate at the institution of a random reviewer,% of applications,48796,44.579293,42.897328,46.378843,32346,44.279875,42.409727,46.028712
+Fig. 4b,"adjusted excess, both groups from rosters before the due date","per 1,000 institutions",3007,4.543745,-0.5254,9.287918,1960,4.535338,-2.186489,10.386728
+Service at the meeting,"listed institutions, reviewer did not sit minus sat","per 1,000 institutions",3007,6.668756,0.736175,12.826261,1960,10.731623,3.413886,18.230213

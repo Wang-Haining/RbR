@@ -1,0 +1,17 @@
+placement,share_of_applications_%,detected_%_t_above_1.96,detected_%_t_above_cut_off_from_streams_1_4,detected_%_lower_limit_at_set_level
+random placement,0.0,5.050000000000001,2.6,2.4
+random placement,0.25,9.25,5.8999999999999995,5.800000000000001
+random placement,0.5,16.85,10.549999999999999,10.45
+random placement,1.0,39.4,27.750000000000004,28.499999999999996
+random placement,1.5,65.60000000000001,53.55,54.400000000000006
+random placement,2.0,86.15,76.7,77.55
+random placement,2.25,92.05,86.2,86.35000000000001
+random placement,2.5,96.1,91.85,91.95
+random placement,3.0,99.15,98.1,98.15
+whole study sections,0.0,5.050000000000001,2.6,2.4
+whole study sections,0.25,7.3,4.45,4.9
+whole study sections,0.5,9.15,4.9,6.65
+whole study sections,1.0,14.05,7.000000000000001,12.2
+whole study sections,1.5,22.1,10.2,20.200000000000003
+whole study sections,2.0,34.25,16.35,33.300000000000004
+whole study sections,3.0,64.3,37.75,65.05

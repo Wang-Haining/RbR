@@ -1,0 +1,27 @@
+key,sample,applications,study_sections,listed_institutions,listed_hits,comparison_institutions,comparison_hits,per_1000_institutions,institutions_lo,institutions_hi,institutions_per_application,per_1000_applications,applications_lo,applications_hi,pairs,share_of_pairs_%,sat_%
+main,applications with a co-PI at another institution,3010.0,258.0,6330.0,65.0,2289.0,21.0,0.6103385649271419,-4.639963372507612,5.554203548012979,2.1029900332225915,1.283535918933159,-9.757796726901391,11.68043470396085,,,
+papers before the due date,applications with a co-PI at another institution,3010.0,258.0,6319.0,64.0,2270.0,23.0,-0.4100394465203451,-5.722619323684791,4.485006067566798,2.0993355481727574,-0.8608103862332427,-12.013698174871825,9.415532671413485,,,
+roster before the due date,applications with a co-PI at another institution,3007.0,253.0,7145.0,92.0,1310.0,9.0,4.543745476925542,-0.5253996848888545,9.287918492021415,2.3761223811107417,10.796495321793481,-1.2484139502929383,22.069231002824413,,,
+"roster before the due date, prior tie",applications with a co-PI at another institution,3007.0,253.0,7145.0,92.0,1310.0,9.0,3.8070033098737213,-1.0918062929565866,8.3332697057596,2.3761223811107417,9.045905769553622,-2.5942653685316968,19.80086865568751,,,
+sat,applications with a co-PI at another institution,3007.0,253.0,4680.0,50.0,1310.0,9.0,2.2485268876783384,-2.962618106136955,7.329677403959743,1.5563684735616894,3.499536359938352,-4.610925419594596,11.407678832900432,,,
+did not sit,applications with a co-PI at another institution,3007.0,253.0,2465.0,42.0,1310.0,9.0,8.917283163393135,2.429429816111217,15.287744083086846,0.8197539075490522,7.309977717912895,1.9915345848733454,12.532187949720344,,,
+did not sit minus sat,applications with a co-PI at another institution,3007.0,253.0,2465.0,42.0,4680.0,50.0,6.668756275714798,0.7361746631961664,12.82626081993417,,,,,,,
+"did not sit minus sat, history",applications with a co-PI at another institution,3007.0,253.0,2465.0,42.0,4680.0,50.0,9.49553727880302,2.6381232987940857,16.563354184348146,,,,,,,
+"sat, any reviewer",applications with a co-PI at another institution,3007.0,253.0,4785.0,55.0,1310.0,9.0,3.016149521954205,-2.1868310706145015,8.010174672708343,1.5912869970069836,4.799559515314557,-3.479875847319717,12.746486800435457,,,
+"did not sit, any reviewer",applications with a co-PI at another institution,3007.0,253.0,2360.0,37.0,1310.0,9.0,7.653774467006263,1.205791309623056,13.936057248165074,0.7848353841037579,6.006953023656395,0.9463476856369843,10.937510843255595,,,
+"did not sit minus sat, any reviewer",applications with a co-PI at another institution,3007.0,253.0,2360.0,37.0,4785.0,55.0,4.637624945052058,-1.3301414059607717,10.71876015907817,,,,,,,
+term running,applications with a co-PI at another institution,3007.0,253.0,5722.0,75.0,1310.0,9.0,4.695169217134813,-0.40758180703628555,9.401041021803568,1.9028932490854673,8.934405806599734,-0.7755846690594034,17.889177494765555,,,
+term ending,applications with a co-PI at another institution,3007.0,253.0,1423.0,17.0,1310.0,9.0,3.8259114676934445,-3.0548156946925173,11.246591970570742,0.47322913202527433,1.8105327630621122,-1.4456277796965253,5.322214956475612,,,
+term ending minus running,applications with a co-PI at another institution,3007.0,253.0,1423.0,17.0,5722.0,75.0,-0.8692577494413692,-6.716068591367468,5.503923443214146,,,,,,,
+both tests: main,applications with a co-PI at another institution,2898.0,,,,,,,,,,0.42611335786898674,-10.772904759422934,10.834186720254166,,,
+both tests: roster before the due date,applications with a co-PI at another institution,2898.0,,,,,,,,,,9.611399897661348,-2.675051686805822,21.528647992759822,,,
+both tests: difference,applications with a co-PI at another institution,2898.0,,,,,,,,,,9.185286539792362,-3.073810992498648,21.143418926548307,,,
+both tests: sat,applications with a co-PI at another institution,2898.0,,,,,,,,,,2.8996458890890304,-5.490487299023706,10.89851183693125,,,
+both tests: did not sit,applications with a co-PI at another institution,2898.0,,,,,,,,,,6.730201389046109,1.0612819447498216,12.15211902503281,,,
+both tests: sat minus main,applications with a co-PI at another institution,2898.0,,,,,,,,,,2.4735325312200436,-6.821434868827505,12.286925436485662,,,
+"sat, of those listed",all funded applications,34160.0,,,,,,,,,,,,,728057.0,100.0,64.66032192534375
+"sat, first seat under 3.5 years before",all funded applications,34160.0,,,,,,,,,,,,,590769.0,81.14323466431887,73.58510686918237
+"sat, first seat 3.5 years before or earlier",all funded applications,22819.0,,,,,,,,,,,,,137288.0,18.856765335681136,26.25575432667094
+"reviewer named as a PI, sat at the meeting",applications with a co-PI at another institution,,,1.0,1.0,,,,,,,,,,,,
+"reviewer named as a PI, did not sit",applications with a co-PI at another institution,,,0.0,0.0,,,,,,,,,,,,
+"reviewer named as a PI, off-roster",applications with a co-PI at another institution,,,0.0,0.0,,,,,,,,,,,,

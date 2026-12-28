@@ -1,0 +1,7 @@
+applications with a target member: 907 | target organisation missing: 0
+earlier-round pool, all rounds: n 907 | target 65.5% | random no-tie member 61.3%
+earlier-round pool, at least 3 earlier rounds (from 2019RM1): n 666 | target 83.0% | random no-tie member 78.2%
+earlier-round pool, at least 6 (from 2020RM1): n 469 | target 86.4% | random no-tie member 81.9%
+earlier-round pool, at least 9 (from 2021RM1): n 264 | target 89.8% | random no-tie member 83.4%
+pool of every other round: n 907 | target 89.4% | random no-tie member 83.5%
+two-year pool (six rounds assessed before the deadline), from 2020RM2: n 416 | target 82.2% | random no-tie member 78.0%

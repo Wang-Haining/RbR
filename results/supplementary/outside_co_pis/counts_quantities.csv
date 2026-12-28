@@ -1,0 +1,10 @@
+match,reviewers,applications,applications x institutions,seats,distinct reviewers,meetings
+"main: same university, schools not known to differ",standing,492,493,506,454,451
+"main: same university, schools not known to differ",temporary,398,402,409,400,373
+"main: same university, schools not known to differ",standing or temporary,862,877,915,844,758
+"sure: same school, or one-school institution",standing,356,356,363,334,329
+"sure: same school, or one-school institution",temporary,276,278,283,280,267
+"sure: same school, or one-school institution",standing or temporary,621,625,646,606,564
+"loose: same university, any school",standing,615,620,638,573,556
+"loose: same university, any school",temporary,492,501,514,501,452
+"loose: same university, any school",standing or temporary,1068,1094,1152,1054,912

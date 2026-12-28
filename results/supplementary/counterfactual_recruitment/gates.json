@@ -1,0 +1,140 @@
+{
+ "plumbing": {
+  "tie_flags_differ": 0,
+  "unit_ids_differ": 0,
+  "copi_institution_differs": 0,
+  "temporary_on_earlier_rosters": 0,
+  "fit_advantage_max_diff": 0.0,
+  "observed_unit_loss_max_diff": 0.0,
+  "meeting_small": 0,
+  "earlier_small": 0,
+  "old_rebuilt_applications": 250,
+  "old_not_evaluated": 0,
+  "old_rebuilt_max_diff": 0.0,
+  "fewer_than_three_after_an_institution_leaves": 0,
+  "applicant_institution_from_stored_table": {
+   "applicant_institution_differs_between_tables": 0,
+   "home_tie_meeting_differs": 0,
+   "meeting_rows_at_home": 960,
+   "home_tie_earlier_differs": 0,
+   "earlier_rows_at_home": 732,
+   "home_flag_differs": 0,
+   "eligibility_meeting_differs": 0,
+   "eligibility_earlier_differs": 0,
+   "eligibility_away_from_home_depends_on_schools": 0,
+   "team_school_differs": 0,
+   "team_members_at_home": 3697,
+   "person_twice_on_a_roster": 0
+  },
+  "with_the_four_names": {
+   "school_reading_differs_meeting_standing": 558,
+   "school_reading_differs_meeting_temporary": 543,
+   "school_reading_differs_outside_northwestern_and_utah": 0,
+   "tie_to_observed_copi_differs_meeting": 2,
+   "tie_to_observed_copi_gained": 0,
+   "school_reading_differs_earlier_standing": 713,
+   "school_reading_differs_earlier_temporary": 0,
+   "tie_to_observed_copi_differs_earlier": 1,
+   "eligibility_differs_meeting": 3,
+   "eligibility_differs_earlier": 2,
+   "eligibility_lost": 0,
+   "applicant_at_northwestern_or_utah": 65,
+   "observed_copi_school_differs": 47,
+   "observed_copi_school_differs_outside_northwestern_and_utah": 0,
+   "retained_team_school_differs_applications": 27,
+   "eligibility_differs_outside_applicants_at_northwestern_or_utah": 0,
+   "applications": {
+    "reviewer_school": 752,
+    "observed_copi_school": 47,
+    "team_school": 27,
+    "tie_to_observed_copi": 2,
+    "eligibility": 4,
+    "any": 1237
+   },
+   "applications_untouched": 2037,
+   "meeting_small": 0,
+   "earlier_small": 0,
+   "fewer_than_three_after_an_institution_leaves": 0
+  }
+ },
+ "run": {
+  "class_shares_sum_to_one": true,
+  "t1_equals_blind_where_no_member_removes_one_of_three": true,
+  "t2_equals_t1_outside_Z": true,
+  "reach_any_of_three_equals_P": true,
+  "three_reviewers_always_left": true,
+  "observed_copi_as_in_existing_program": true,
+  "no_member_at_applicant_institution_or_on_team": true,
+  "positions_in_order": true,
+  "one_unit_institutions_read_as_one_unit": true,
+  "layer_one_agrees_by_definition": true,
+  "no_missing_value": true,
+  "sets_without_substitutes": 156,
+  "designated_loss_splits_add_up": true,
+  "designated_shares_nested": true,
+  "designated_roster_blind_is_that_of_the_main_analysis": true,
+  "designated_reach_at_ranks_1_to_3_is_the_mean_of_D1": true,
+  "designated_every_evaluation_has_targets": true,
+  "designated_fit_advantage_is_that_of_the_main_analysis": true,
+  "designated_equals_roster_blind_without_substitutes": true,
+  "designated_bands": {
+   "all": {
+    "applications_with_a_target": 3274,
+    "in_all_40_evaluations": 3274,
+    "in_some": 0,
+    "evaluations": 130960
+   },
+   "r1_3": {
+    "applications_with_a_target": 3274,
+    "in_all_40_evaluations": 3274,
+    "in_some": 0,
+    "evaluations": 130960
+   },
+   "r4_10": {
+    "applications_with_a_target": 3274,
+    "in_all_40_evaluations": 3274,
+    "in_some": 0,
+    "evaluations": 130960
+   },
+   "r11": {
+    "applications_with_a_target": 3146,
+    "in_all_40_evaluations": 2965,
+    "in_some": 181,
+    "evaluations": 123186
+   }
+  },
+  "earlier_comparison_applications_with_no_changed_reading": 154,
+  "fit_advantage_equals_earlier_comparison": true,
+  "member_and_unit_remove_the_same_reviewers_applications": 150,
+  "observed_largest_difference_where_the_same_reviewers_leave": 0.0,
+  "observed_equals_earlier_comparison_where_the_same_reviewers_leave": true,
+  "observed_differs_where_other_reviewers_leave_applications": 4
+ },
+ "counts": {
+  "copi_row": 0,
+  "member_at_applicant_institution": 0,
+  "member_on_team": 0,
+  "member_twice": 0,
+  "positions": 0,
+  "positions_not_by_similarity": 0,
+  "one_unit_institution_not_read_as_one_unit": 0,
+  "copi_ties": 0,
+  "three_left_meeting": 0,
+  "three_left_earlier": 0,
+  "t1_not_blind_outside_P": 0,
+  "t2_not_t1_outside_Z": 0,
+  "reach_any_not_P": 0,
+  "layer1_disagrees": 0,
+  "dt_split": 0,
+  "dt_order": 0,
+  "dt_blind": 0,
+  "dt_reach_not_d1": 0
+ },
+ "for_the_record": {
+  "substitute_school_differs_from_the_reading_that_keeps_undated_records": 0,
+  "of_them_among_the_first_ten": 0
+ },
+ "ok": true,
+ "S_sha256_file": "9648790526e2681b837d0a81f959bf0456716f84e6c3028d62398256a62df549",
+ "school_table_sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3"
+}

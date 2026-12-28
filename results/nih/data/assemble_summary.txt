@@ -1,0 +1,4 @@
+roster rows 223497 | committees 308 | codes 308 | meeting pages 6837
+distinct meetings 6827 (duplicate listings removed 0) | cycles with more than one distinct meeting: 292 meetings in 146 code-cycles
+reviewer keys 55787 | ever standing 16953 | institution strings 9991
+awards 54095 in 308 codes | PIs 38680 linked to OpenAlex 35478 | org strings 773

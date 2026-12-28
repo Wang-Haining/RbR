@@ -1,0 +1,22 @@
+against off-roster: units 502908, applications 30014, study sections 269
+top band by arm:
+        units  hits
+unit               
+off     22140    21
+on      65743    65
+unseen   1624     3
+seen against unseen: units 88832, applications 7404, study sections 279
+top band by arm:
+        units  hits
+unit               
+on      13967    27
+unseen   2274     3
+              model                    term  per_1000    lo   hi
+ against off-roster                  on:1-3      0.06 -0.48 0.56
+ against off-roster              unseen:1-3      0.50 -1.37 2.76
+ against off-roster                  on:11+      0.18 -0.11 0.45
+ against off-roster on:1-3 minus unseen:1-3     -0.44 -2.62 1.35
+ against off-roster     on:1-3 minus on:11+     -0.12 -0.72 0.43
+seen against unseen                  on:1-3      0.77 -1.06 2.42
+seen against unseen                  on:11+     -0.62 -2.12 0.68
+seen against unseen     on:1-3 minus on:11+      1.40 -0.73 3.44

@@ -1,0 +1,304 @@
+{
+ "frozen_utc": "2026-12-28 01:36:13",
+ "frozen_local_eastern": "2026-12-27 20:36:13",
+ "protocol_sha256": "67bfed137a50f27abe5e0d319f9c727fd801b5470035ed7b1e258a5d33c22e9d",
+ "comparisons": {
+  "primary": "designated target minus roster-blind, pooled share of fit advantage lost, percentage points",
+  "secondary": "roster-informed (T1) minus roster-blind, a stress test of the rule",
+  "sensitivity": "T2; width of the set; R01/R37 substitutes; set without the observed co-PI",
+  "described": "observed recruitment",
+  "diagnostics": "D1, D2"
+ },
+ "school_table": {
+  "file": "coi_expnames_1227/out/pi_dept_names.parquet",
+  "sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3",
+  "md5": "5df9951a2f915aa87ef6d94a8f0ab203",
+  "bytes": 7632085,
+  "modified_utc": "2026-12-27 23:43:55"
+ },
+ "school_table_sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3",
+ "sample": {
+  "final_apps_names.parquet": "df20808db7987cf2e42f457c4d9ce8836dd322a85f72099e2e931643b66240ef",
+  "sample_flow_names.json": "579ad26f6662519761691ca1205d6eb3ef5c186e335a2c4aaedc1124d21ae10f",
+  "panel3_names.parquet": "4cbd6852ae1a5c225b77cbc27537d7659da5c43a2f0aa5f4dfe4728611599aa0",
+  "flow": {
+   "school_table_sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3",
+   "one_outside_co_pi_with_due_date": 3812,
+   "pass_first_five_steps": 3304,
+   "minimum_panel_stored_table": 3274,
+   "minimum_panel_with_the_four_names": 3274,
+   "leave": 0,
+   "enter": 0,
+   "entering": {
+    "applicant_at": {},
+    "observed_co_pi_at": {},
+    "study_sections": 0
+   },
+   "leaving": {
+    "applicant_at": {},
+    "observed_co_pi_at": {},
+    "study_sections": 0
+   },
+   "study_sections": 285,
+   "evaluations_stored_table": {
+    "evaluations": 132160,
+    "valid": 131850,
+    "invalid_meeting_only": 298,
+    "invalid_earlier_rosters_only": 10,
+    "invalid_both": 2,
+    "applications_all_40": 3274,
+    "applications_some": 26,
+    "applications_none": 4
+   },
+   "evaluations_with_the_four_names": {
+    "evaluations": 132160,
+    "valid": 131850,
+    "invalid_meeting_only": 298,
+    "invalid_earlier_rosters_only": 10,
+    "invalid_both": 2,
+    "applications_all_40": 3274,
+    "applications_some": 26,
+    "applications_none": 4
+   },
+   "applicant_at_northwestern_or_utah_in_the_sample": 65,
+   "all_40_evaluations_valid_equals_every_split_on_both_rosters": true,
+   "flags_changed_rows": {
+    "act: tied before, not now": 5,
+    "act: not tied before, tied now": 0,
+    "retained team members whose school reading at the meeting differs": 34,
+    "home_tie_meeting: tied before, not now": 5,
+    "home_tie_meeting: not tied before, tied now": 0,
+    "home_tie_earlier: tied before, not now": 2,
+    "home_tie_earlier: not tied before, tied now": 0
+   },
+   "flags_changed_applications": {
+    "act": 4,
+    "home_tie_earlier": 2,
+    "home_tie_meeting": 4,
+    "team": 32
+   },
+   "step1_rows": {
+    "reviewer_rows": 195494,
+    "earlier_rows_at_home": 778,
+    "meeting_rows_at_home": 1104,
+    "team_members_at_home": 4305
+   },
+   "step1_differences": {
+    "applicant_institution_differs_between_tables": 0,
+    "act": 0,
+    "home_tie_earlier": 0,
+    "home_tie_meeting": 0,
+    "team_school": 0
+   }
+  }
+ },
+ "S_sha256_file": "9648790526e2681b837d0a81f959bf0456716f84e6c3028d62398256a62df549",
+ "S_sha256_rows": "d715aae414fbf939c196fcf760d70fd30ce19ee130a894211e4ceeb75ea4ae55",
+ "S_rows": 143210,
+ "floor_sha256": "2b7f890800f094e68a687912102eb83934ad34aeacee7e9b203e8892f3e0860f",
+ "floor_values": {
+  "5-9|2013-16": "0.87569570541381836",
+  "5-9|2017-19": "0.88009795546531677",
+  "5-9|2020-22": "0.88175344467163086",
+  "5-9|2023-25": "0.88439397513866425",
+  "10-19|2013-16": "0.88186073303222656",
+  "10-19|2017-19": "0.88398292660713196",
+  "10-19|2020-22": "0.88677982985973358",
+  "10-19|2023-25": "0.88768880069255829",
+  "20-49|2013-16": "0.88540852069854736",
+  "20-49|2017-19": "0.88654562830924988",
+  "20-49|2020-22": "0.8875260055065155",
+  "20-49|2023-25": "0.89118325710296631",
+  "50-300|2013-16": "0.88426965475082397",
+  "50-300|2017-19": "0.8866313099861145",
+  "50-300|2020-22": "0.88762381672859192",
+  "50-300|2023-25": "0.8926130086183548"
+ },
+ "switches": {
+  "UNDATED": "strict",
+  "SCHOOL": "names"
+ },
+ "programs": {
+  "recheck_sample.py": "426bf1e95c61de78707e17a2ae53714e0af43f52b561b34cb36447b6c4e9394e",
+  "build_S.py": "0100bbbf814509618abe1361c0fd4ba1e382707d864faa211a151e08d9448912",
+  "freeze_step.py": "ef8751c10e6cfaa2e90597361ed8da0093d1d834709a9463efa774aa661b99e9",
+  "outcome.py": "896cf6ce3e001eb9964d53f906e3456e97ea719716c6ac9442b9ec499706e997",
+  "choice_rules.py": "8d84e96a326145373765564caf03f4168c7eba9b3701fbee3562c81866951e52",
+  "test_rules.py": "7be934c4ede474f310f485997abbb0b27c836afe03622a3412332bcf1cf16513",
+  "estimate.py": "6b492489ac1d739b6c638731f858091407f19151ebb152b785a729b037fb945a",
+  "survey_check.R": "1cd26dec84522e06ba08640b89452d3806f2c145c0cf04b1e625b93f10a691b7",
+  "school_units.py": "bc2b9110cb0be3ddd9dbfc2da48f20a2488c45a72a6fb558680fc6c67f27ae0c"
+ },
+ "existing_program_read_only": {
+  "panelfit_nih.py": "21ffbfd1c6abc727ac62fa1b512e1725253170efdb0d582dac949f9b07c9a440",
+  "panelfit_eval.py": "f07f453c4eca751839faea0789676465eeffdf611bce5dc8765b3ba2841ec1f6",
+  "school_units.py": "bc2b9110cb0be3ddd9dbfc2da48f20a2488c45a72a6fb558680fc6c67f27ae0c",
+  "paths.py": "7743c0a767e0974e8fd39ccefe25ab6a94337ebe790476258e4f9bbb2c196bbc",
+  "build/coi_common.py": "09fb2e3c2d4524119ee33f84caa7be36b8150cb3f33543c15dd55e072a796ebe",
+  "build/use_members.py": "a07191afccc2675f3752384fb654b2a6c698388b0c2f5bec244106eb58278808"
+ },
+ "existing_program_statements_followed": {
+  "supplementary/outside_co_pis/common_team.py": "3191895328e65b7105964146fb008d434e42e27902de76b7b1a238052155a275",
+  "supplementary/outside_co_pis/ties.py": "f407ddd6b2678ffac72b58cc756a2ff6befb4cfd5029b947d37bc1e7ebe4230d",
+  "supplementary/outside_co_pis/institution_choice.py": "b39f4474b8948ce2fc2e7bc068356ea298d3dbe416e923b2b5312f7301d1b091"
+ },
+ "stored_inputs": {
+  "common_team_scores.npy": "975b64ac226fa273b644fb7e0d3543ed5393133e24ab50532470a7724385d318",
+  "common_team_index.parquet": "f8ff0ab41a296a44c5385526afa700a6f4b68f3771ed7f9619cb43478157bd74",
+  "pi_dept.parquet": "4c2d29538386aed456e7b57a92051aab64501bb36fbd50c7c482b12983ac96c2",
+  "final_apps.parquet": "573ae74b7a3b3888e1219efaa5265b8ac896f1b2550850dd1186d4b1d6ae197b"
+ },
+ "summary": {
+  "UNDATED": "strict",
+  "SCHOOL": "names",
+  "applications": 3274,
+  "study_sections": 285,
+  "rows": 143210,
+  "sha256_rows": "d715aae414fbf939c196fcf760d70fd30ce19ee130a894211e4ceeb75ea4ae55",
+  "sha256_file": "9648790526e2681b837d0a81f959bf0456716f84e6c3028d62398256a62df549",
+  "floor_sha256": "2b7f890800f094e68a687912102eb83934ad34aeacee7e9b203e8892f3e0860f",
+  "lists": {
+   "k1": {
+    "slots": 3118,
+    "applications_with_k": 3118,
+    "applications_with_none": 156,
+    "scientists": 2639,
+    "institutions": 261,
+    "school_not_known": 67
+   },
+   "k3": {
+    "slots": 9258,
+    "applications_with_k": 3056,
+    "applications_with_none": 156,
+    "scientists": 6602,
+    "institutions": 315,
+    "school_not_known": 166
+   },
+   "k5": {
+    "slots": 15320,
+    "applications_with_k": 3023,
+    "applications_with_none": 156,
+    "scientists": 9653,
+    "institutions": 329,
+    "school_not_known": 276
+   },
+   "k10": {
+    "slots": 30161,
+    "applications_with_k": 2939,
+    "applications_with_none": 156,
+    "scientists": 15194,
+    "institutions": 352,
+    "school_not_known": 521
+   },
+   "k20": {
+    "slots": 58979,
+    "applications_with_k": 2831,
+    "applications_with_none": 156,
+    "scientists": 21999,
+    "institutions": 358,
+    "school_not_known": 995
+   },
+   "k50": {
+    "slots": 139936,
+    "applications_with_k": 2576,
+    "applications_with_none": 156,
+    "scientists": 31340,
+    "institutions": 361,
+    "school_not_known": 2236
+   },
+   "r01_r37_k10": {
+    "slots": 29864,
+    "applications_with_k": 2899,
+    "applications_with_none": 167,
+    "scientists": 13813,
+    "institutions": 332,
+    "school_not_known": 503
+   }
+  },
+  "coverage_k10": {
+   "0": 156,
+   "1": 34,
+   "2-5": 81,
+   "6-9": 64,
+   "10": 2939
+  },
+  "observed_copi_school_not_known": 562,
+  "observed_copi_school_not_known_stored_table": 586,
+  "observed_copi_school_reading_differs_from_stored_table": 47,
+  "school_table_sha256": "cfa48dc87af7b1f628aee7f5285607f44d3cf866ec0637f83565d93a69a98ea3",
+  "institutions_split_by_school": 237,
+  "k10_school_not_known_stored_reading": 864,
+  "undated_records": {
+   "candidate_rows": 2378275,
+   "placed_by_such_a_record": 757,
+   "eligible_only_through_such_records": 6,
+   "institution_would_differ": 126,
+   "lists": {
+    "k10": {
+     "slots": 30161,
+     "slots_placed_by_such_a_record": 33,
+     "applications_with_such_a_slot": 33,
+     "of_them_institution_differs": 0,
+     "eligible_only_through_such_a_record": 0,
+     "applications_whose_list_differs": 5,
+     "entering": 5,
+     "leaving": 5,
+     "same_number_of_substitutes": true
+    },
+    "k20": {
+     "slots": 58979,
+     "slots_placed_by_such_a_record": 59,
+     "applications_with_such_a_slot": 59,
+     "of_them_institution_differs": 0,
+     "eligible_only_through_such_a_record": 0,
+     "applications_whose_list_differs": 16,
+     "entering": 16,
+     "leaving": 16,
+     "same_number_of_substitutes": true
+    },
+    "k50": {
+     "slots": 139935,
+     "slots_placed_by_such_a_record": 118,
+     "applications_with_such_a_slot": 111,
+     "of_them_institution_differs": 0,
+     "eligible_only_through_such_a_record": 0,
+     "applications_whose_list_differs": 37,
+     "entering": 37,
+     "leaving": 36,
+     "same_number_of_substitutes": false
+    },
+    "r01_r37_k10": {
+     "slots": 29864,
+     "slots_placed_by_such_a_record": 39,
+     "applications_with_such_a_slot": 39,
+     "of_them_institution_differs": 0,
+     "eligible_only_through_such_a_record": 0,
+     "applications_whose_list_differs": 9,
+     "entering": 9,
+     "leaving": 9,
+     "same_number_of_substitutes": true
+    }
+   }
+  },
+  "k10_school_reading_differs_from_stored": 576,
+  "k10_school_not_known_by_status": {
+   "0": 20,
+   "1": 501,
+   "2": 21571,
+   "3": 8069
+  },
+  "k10_vs_design_report": {
+   "applications_whose_list_differs": 5,
+   "entering": 5,
+   "leaving": 5
+  },
+  "k10_description": {
+   "institutions_among_ten_substitutes_median": 9.0,
+   "p25": 8.0,
+   "p75": 9.0,
+   "min": 3,
+   "share_of_slots_at_observed_copi_institution": 0.02602698849507642,
+   "applications_with_a_substitute_at_observed_copi_institution": 573
+  }
+ }
+}

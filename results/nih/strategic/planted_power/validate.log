@@ -1,0 +1,108 @@
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 51968, applications 3056, clusters 258, hits 447 | lpm 3.370712 (-6.353828 to 13.219262) | difference 1.98e-13
+replicate 0 share 0.25%: rows 51968, applications 3056, clusters 258, hits 454 | lpm 5.609096 (-4.219278 to 15.388637) | difference 2.03e-13
+replicate 0 share 0.50%: rows 51968, applications 3056, clusters 258, hits 458 | lpm 7.947823 (-2.156185 to 18.180896) | difference 1.67e-13
+replicate 0 share 1.00%: rows 51968, applications 3056, clusters 258, hits 472 | lpm 13.052779 (2.435663 to 23.674367) | difference 1.53e-13
+replicate 0 share 1.50%: rows 51968, applications 3056, clusters 258, hits 487 | lpm 18.341672 (7.105016 to 29.566910) | difference 2.03e-13
+replicate 0 share 2.00%: rows 51968, applications 3056, clusters 258, hits 500 | lpm 23.085623 (11.592911 to 34.887809) | difference 3.98e-13
+replicate 0 share 3.00%: rows 51968, applications 3056, clusters 258, hits 530 | lpm 33.827987 (22.179964 to 45.933661) | difference 3.91e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 48378, applications 2890, clusters 258, hits 432 | lpm 6.738110 (-4.087584 to 16.998041) | difference 1.07e-13
+replicate 1 share 0.25%: rows 48378, applications 2890, clusters 258, hits 438 | lpm 9.179688 (-1.848422 to 19.888887) | difference 2.88e-13
+replicate 1 share 0.50%: rows 48378, applications 2890, clusters 258, hits 445 | lpm 11.649700 (0.495783 to 22.636275) | difference 2.89e-13
+replicate 1 share 1.00%: rows 48378, applications 2890, clusters 258, hits 457 | lpm 17.272422 (5.579505 to 28.154932) | difference 1.24e-13
+replicate 1 share 1.50%: rows 48378, applications 2890, clusters 258, hits 469 | lpm 21.779005 (9.362886 to 33.473307) | difference 2.49e-13
+replicate 1 share 2.00%: rows 48378, applications 2890, clusters 258, hits 481 | lpm 26.919644 (14.974055 to 38.421626) | difference 6.39e-14
+replicate 1 share 3.00%: rows 48378, applications 2890, clusters 258, hits 506 | lpm 36.900158 (24.236060 to 48.814127) | difference 7.46e-14
+world A, planting move: largest difference from lpm over 2 replicates and 7 shares: estimate 2.49e-13, lower limit 3.91e-13, upper limit 3.98e-13 (per 1,000 applications)
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 51968, applications 3056, clusters 258, hits 447 | lpm 0.588098 (-8.314416 to 9.363008) | difference 7.99e-14
+replicate 0 share 0.25%: rows 51968, applications 3056, clusters 258, hits 454 | lpm 3.147908 (-6.001747 to 11.923364) | difference 1.03e-13
+replicate 0 share 0.50%: rows 51968, applications 3056, clusters 258, hits 458 | lpm 5.157880 (-4.447444 to 14.193279) | difference 5.29e-13
+replicate 0 share 1.00%: rows 51968, applications 3056, clusters 258, hits 472 | lpm 10.244681 (0.129712 to 20.091192) | difference 5.01e-13
+replicate 0 share 1.50%: rows 51968, applications 3056, clusters 258, hits 487 | lpm 15.533574 (5.056078 to 25.611971) | difference 4.12e-13
+replicate 0 share 2.00%: rows 51968, applications 3056, clusters 258, hits 500 | lpm 20.289361 (9.441073 to 30.912153) | difference 3.13e-13
+replicate 0 share 3.00%: rows 51968, applications 3056, clusters 258, hits 530 | lpm 31.035835 (19.543898 to 42.203262) | difference 2.42e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 48378, applications 2890, clusters 258, hits 432 | lpm 7.560243 (-2.113215 to 16.691532) | difference 2.13e-14
+replicate 1 share 0.25%: rows 48378, applications 2890, clusters 258, hits 438 | lpm 9.995845 (0.312570 to 19.225944) | difference 1.24e-13
+replicate 1 share 0.50%: rows 48378, applications 2890, clusters 258, hits 445 | lpm 12.465856 (2.439988 to 22.389615) | difference 1.24e-13
+replicate 1 share 1.00%: rows 48378, applications 2890, clusters 258, hits 457 | lpm 18.063748 (7.631164 to 28.589798) | difference 1.67e-13
+replicate 1 share 1.50%: rows 48378, applications 2890, clusters 258, hits 469 | lpm 23.244760 (12.821287 to 34.058239) | difference 3.84e-13
+replicate 1 share 2.00%: rows 48378, applications 2890, clusters 258, hits 481 | lpm 28.395634 (17.403417 to 39.334917) | difference 4.26e-13
+replicate 1 share 3.00%: rows 48378, applications 2890, clusters 258, hits 506 | lpm 38.773960 (26.536799 to 49.869488) | difference 3.02e-13
+world B, planting move: largest difference from lpm over 2 replicates and 7 shares: estimate 1.95e-13, lower limit 3.22e-13, upper limit 5.29e-13 (per 1,000 applications)
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 50800, applications 3010, clusters 249, hits 477 | lpm 3.618035 (-14.620080 to 20.167094) | difference 2.46e-13
+replicate 0 share 0.25%: rows 50800, applications 3010, clusters 249, hits 485 | lpm 6.392052 (-12.227408 to 23.328307) | difference 2.06e-13
+replicate 0 share 0.50%: rows 50800, applications 3010, clusters 249, hits 492 | lpm 8.525563 (-10.061432 to 25.094780) | difference 2.15e-13
+replicate 0 share 1.00%: rows 50800, applications 3010, clusters 249, hits 504 | lpm 13.219352 (-4.775669 to 30.147635) | difference 4.93e-13
+replicate 0 share 1.50%: rows 50800, applications 3010, clusters 249, hits 515 | lpm 17.238168 (-1.446920 to 33.900944) | difference 2.24e-13
+replicate 0 share 2.00%: rows 50800, applications 3010, clusters 249, hits 527 | lpm 22.247590 (3.340125 to 38.747655) | difference 2.52e-13
+replicate 0 share 3.00%: rows 50800, applications 3010, clusters 249, hits 552 | lpm 31.612660 (12.432584 to 49.198990) | difference 2.88e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 51527, applications 3010, clusters 248, hits 466 | lpm -5.519599 (-23.223422 to 9.913506) | difference 7.25e-13
+replicate 1 share 0.25%: rows 51527, applications 3010, clusters 248, hits 472 | lpm -2.908144 (-20.682170 to 12.091661) | difference 2.03e-13
+replicate 1 share 0.50%: rows 51527, applications 3010, clusters 248, hits 477 | lpm -0.724577 (-19.145734 to 14.840793) | difference 2.27e-13
+replicate 1 share 1.00%: rows 51527, applications 3010, clusters 248, hits 490 | lpm 4.060582 (-14.916490 to 20.284398) | difference 2.33e-13
+replicate 1 share 1.50%: rows 51527, applications 3010, clusters 248, hits 502 | lpm 8.655265 (-10.546246 to 24.958847) | difference 1.71e-13
+replicate 1 share 2.00%: rows 51527, applications 3010, clusters 248, hits 515 | lpm 14.017245 (-5.701061 to 30.841614) | difference 3.20e-13
+replicate 1 share 3.00%: rows 51527, applications 3010, clusters 248, hits 542 | lpm 24.152888 (3.535597 to 41.765529) | difference 1.03e-13
+world P, planting move: largest difference from lpm over 2 replicates and 7 shares: estimate 2.77e-13, lower limit 7.25e-13, upper limit 2.27e-13 (per 1,000 applications)
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 51968, applications 3056, clusters 258, hits 447 | lpm 3.370712 (-6.353828 to 13.219262) | difference 1.98e-13
+replicate 0 share 0.25%: rows 51968, applications 3056, clusters 258, hits 455 | lpm 5.941927 (-4.098842 to 15.936352) | difference 3.48e-13
+replicate 0 share 0.50%: rows 51968, applications 3056, clusters 258, hits 462 | lpm 8.455427 (-1.871709 to 18.503491) | difference 2.24e-13
+replicate 0 share 1.00%: rows 51968, applications 3056, clusters 258, hits 478 | lpm 14.022130 (3.439319 to 24.829477) | difference 1.85e-13
+replicate 0 share 1.50%: rows 51968, applications 3056, clusters 258, hits 493 | lpm 19.015838 (7.894256 to 30.014682) | difference 1.92e-13
+replicate 0 share 2.00%: rows 51968, applications 3056, clusters 258, hits 508 | lpm 23.780877 (12.854887 to 35.054494) | difference 2.17e-13
+replicate 0 share 3.00%: rows 51968, applications 3056, clusters 258, hits 539 | lpm 33.564111 (21.965237 to 45.132736) | difference 3.34e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 48378, applications 2890, clusters 258, hits 432 | lpm 6.738110 (-4.087584 to 16.998041) | difference 1.07e-13
+replicate 1 share 0.25%: rows 48378, applications 2890, clusters 258, hits 439 | lpm 9.467221 (-1.658016 to 19.933102) | difference 1.66e-13
+replicate 1 share 0.50%: rows 48378, applications 2890, clusters 258, hits 446 | lpm 12.001250 (0.511553 to 22.379246) | difference 1.05e-13
+replicate 1 share 1.00%: rows 48378, applications 2890, clusters 258, hits 461 | lpm 17.165247 (6.041491 to 27.596419) | difference 1.95e-13
+replicate 1 share 1.50%: rows 48378, applications 2890, clusters 258, hits 475 | lpm 22.218371 (10.801202 to 32.433525) | difference 6.04e-14
+replicate 1 share 2.00%: rows 48378, applications 2890, clusters 258, hits 490 | lpm 27.502560 (15.722450 to 38.818864) | difference 9.24e-14
+replicate 1 share 3.00%: rows 48378, applications 2890, clusters 258, hits 519 | lpm 37.274904 (24.524604 to 48.647605) | difference 3.06e-13
+world A, planting add: largest difference from lpm over 2 replicates and 7 shares: estimate 3.34e-13, lower limit 1.72e-13, upper limit 3.48e-13 (per 1,000 applications)
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 51968, applications 3056, clusters 258, hits 447 | lpm 3.370712 (-6.353828 to 13.219262) | difference 1.98e-13
+replicate 0 share 0.25%: rows 51968, applications 3056, clusters 258, hits 458 | lpm 7.942681 (-1.848068 to 18.961795) | difference 2.98e-13
+replicate 0 share 0.50%: rows 51968, applications 3056, clusters 258, hits 461 | lpm 9.206539 (-0.756582 to 20.111688) | difference 2.08e-13
+replicate 0 share 1.00%: rows 51968, applications 3056, clusters 258, hits 472 | lpm 14.345958 (4.651463 to 24.738617) | difference 1.87e-13
+replicate 0 share 1.50%: rows 51968, applications 3056, clusters 258, hits 483 | lpm 18.200026 (7.899564 to 29.088917) | difference 2.20e-13
+replicate 0 share 2.00%: rows 51968, applications 3056, clusters 258, hits 501 | lpm 26.205612 (15.455414 to 36.888627) | difference 5.12e-13
+replicate 0 share 3.00%: rows 51968, applications 3056, clusters 258, hits 520 | lpm 35.004685 (23.886661 to 46.004581) | difference 2.06e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 48378, applications 2890, clusters 258, hits 432 | lpm 6.738110 (-4.087584 to 16.998041) | difference 1.07e-13
+replicate 1 share 0.25%: rows 48378, applications 2890, clusters 258, hits 437 | lpm 9.054659 (-1.832566 to 19.334263) | difference 9.59e-14
+replicate 1 share 0.50%: rows 48378, applications 2890, clusters 258, hits 440 | lpm 10.443366 (-0.824026 to 20.875105) | difference 8.17e-14
+replicate 1 share 1.00%: rows 48378, applications 2890, clusters 258, hits 460 | lpm 18.044772 (6.569471 to 28.815276) | difference 1.14e-13
+replicate 1 share 1.50%: rows 48378, applications 2890, clusters 258, hits 470 | lpm 22.396470 (9.930461 to 33.339756) | difference 3.41e-13
+replicate 1 share 2.00%: rows 48378, applications 2890, clusters 258, hits 483 | lpm 28.072168 (15.517247 to 39.565699) | difference 7.28e-14
+replicate 1 share 3.00%: rows 48378, applications 2890, clusters 258, hits 506 | lpm 37.114156 (24.186727 to 49.257363) | difference 1.99e-13
+world A, planting bernoulli: largest difference from lpm over 2 replicates and 7 shares: estimate 2.45e-13, lower limit 1.71e-13, upper limit 5.12e-13 (per 1,000 applications)
+gate passed: 1.283536 (-9.757797 to 11.680435) per 1,000 applications, as stored
+world B: model value without planting 1.909 per 1,000 applications
+replicate 0 share 0.00%: rows 51968, applications 3056, clusters 258, hits 447 | lpm 3.370712 (-6.353828 to 13.219262) | difference 1.98e-13
+replicate 0 share 0.25%: rows 51968, applications 3056, clusters 258, hits 455 | lpm 5.951506 (-4.919580 to 17.757404) | difference 1.63e-13
+replicate 0 share 0.50%: rows 51968, applications 3056, clusters 258, hits 461 | lpm 8.200663 (-3.980072 to 21.754706) | difference 1.63e-13
+replicate 0 share 1.00%: rows 51968, applications 3056, clusters 258, hits 477 | lpm 13.726847 (0.031628 to 28.715727) | difference 2.06e-13
+replicate 0 share 1.50%: rows 51968, applications 3056, clusters 258, hits 488 | lpm 18.504054 (2.290046 to 36.468569) | difference 1.35e-13
+replicate 0 share 2.00%: rows 51968, applications 3056, clusters 258, hits 500 | lpm 25.442198 (3.657603 to 54.879701) | difference 5.54e-13
+replicate 0 share 3.00%: rows 51968, applications 3056, clusters 258, hits 527 | lpm 35.653689 (10.453374 to 68.542131) | difference 2.49e-13
+replicate 1/2  16 s
+replicate 1 share 0.00%: rows 48378, applications 2890, clusters 258, hits 432 | lpm 6.738110 (-4.087584 to 16.998041) | difference 1.07e-13
+replicate 1 share 0.25%: rows 48378, applications 2890, clusters 258, hits 438 | lpm 9.856770 (-1.423441 to 20.902059) | difference 9.24e-14
+replicate 1 share 0.50%: rows 48378, applications 2890, clusters 258, hits 445 | lpm 12.349225 (0.042769 to 24.747236) | difference 3.38e-13
+replicate 1 share 1.00%: rows 48378, applications 2890, clusters 258, hits 459 | lpm 17.587114 (0.729508 to 38.624041) | difference 1.92e-13
+replicate 1 share 1.50%: rows 48378, applications 2890, clusters 258, hits 472 | lpm 22.726664 (4.059182 to 45.686668) | difference 2.56e-13
+replicate 1 share 2.00%: rows 48378, applications 2890, clusters 258, hits 483 | lpm 29.097572 (9.737704 to 53.584040) | difference 3.48e-13
+replicate 1 share 3.00%: rows 48378, applications 2890, clusters 258, hits 509 | lpm 39.226154 (16.945998 to 65.271832) | difference 1.85e-13
+world A, planting sections: largest difference from lpm over 2 replicates and 7 shares: estimate 2.49e-13, lower limit 1.55e-13, upper limit 5.54e-13 (per 1,000 applications)

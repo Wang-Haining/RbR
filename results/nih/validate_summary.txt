@@ -1,0 +1,3 @@
+tfidf: V1 all sections n=3700 median sections 174 top1 32.6% MRR 0.486 | within IRG n=1988 top1 68.9% MRR 0.819 | V2 n=2960 self first 88.2% mean percentile 2.5
+specter2: V1 all sections n=3700 median sections 174 top1 35.1% MRR 0.517 | within IRG n=1988 top1 69.2% MRR 0.823 | V2 n=2960 self first 84.3% mean percentile 3.2
+medcpt: V1 all sections n=3700 median sections 174 top1 34.1% MRR 0.507 | within IRG n=1988 top1 69.0% MRR 0.823 | V2 n=2960 self first 82.9% mean percentile 3.5

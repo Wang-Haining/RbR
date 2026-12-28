@@ -1,0 +1,22 @@
+quantity,by attendance,by earlier rosters
+"calibrated detection, random placement, 1% of applications",37.2,28.499999999999996
+"calibrated detection, random placement, 2% of applications",89.55,77.55
+"calibrated detection, whole study sections, 1% of applications",14.35,12.2
+"calibrated detection, whole study sections, 2% of applications",42.449999999999996,33.300000000000004
+calibrated percentile of the lower limit (at most 2.5% of samples without reassignment above zero),1.7,1.3
+correlation of estimate and bootstrap se,-0.6174264288347365,-0.6948274228916043
+coverage %,94.15,93.65
+lower limit above zero %,3.6999999999999997,4.45
+mean bootstrap se,5.402417353082981,5.904374443254342
+"no reassignment, stream 0 (the 2,000 samples of the main runs): lower limit above zero, 95% interval, %",3.6999999999999997,4.45
+"no reassignment, stream 0 (the 2,000 samples of the main runs): lower limit above zero, calibrated, %",2.65,2.4
+"no reassignment, streams 1-4 (level set here): lower limit above zero, 95% interval, %",3.395,3.84
+"no reassignment, streams 1-4 (level set here): lower limit above zero, calibrated, %",2.435,2.46
+"no reassignment, streams 1-8 together: lower limit above zero, 95% interval, %",3.4075,3.9675000000000002
+"no reassignment, streams 1-8 together: lower limit above zero, calibrated, %",2.445,2.4875000000000003
+"no reassignment, streams 5-8 (independent check): lower limit above zero, 95% interval, %",3.42,4.095
+"no reassignment, streams 5-8 (independent check): lower limit above zero, calibrated, %",2.455,2.5149999999999997
+sd of estimate,5.410590838375197,5.886368825570115
+share % detected in 80%,1.6767015706806283,1.883211678832117
+share % detected in 90%,1.9384816753926701,2.3649122807017546
+upper limit below zero %,2.15,1.8999999999999995

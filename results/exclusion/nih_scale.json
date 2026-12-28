@@ -1,0 +1,22 @@
+{
+ "reviews": 13221,
+ "applications": 4554,
+ "sd_single_score_points": 1.691838068203228,
+ "reviewer_pairs": 13005,
+ "pairs_2_points_or_more_apart": 5524,
+ "mean_abs_difference_points": 1.4963475586312958,
+ "share_pairs_2_points_or_more_apart": 0.4247597078046905,
+ "note": "preliminary overall impact scores, 1 (best) to 9; a reviewer one s.d. worse scores the application sd_single_score_points higher on this scale",
+ "mean_single_score_points": 4.0094546554723545,
+ "quality_sd_points": 0.997224923825557,
+ "even_odds_expected_score_points": {
+  "0.1": 2.2931621115210854,
+  "0.2": 2.8823251649140076,
+  "0.3": 3.307158159325221
+ },
+ "best_share_application_mean_points": {
+  "0.1": 2.3333333333333335,
+  "0.2": 3.0,
+  "0.3": 3.3333333333333335
+ }
+}

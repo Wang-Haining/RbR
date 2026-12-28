@@ -1,0 +1,10 @@
+reviewers,tie,seats,same school or not known to differ,same school for certain,applications (main match),distinct reviewers (main match)
+standing,also at the applicant institution (identifier match),2,2,2,2,2
+standing,also collaborated with the contact PI or a co-PI inside,27,23,18,23,22
+standing,"also collaborated, with outside co-PIs only",84,69,56,69,68
+standing,no other tie: new exclusion by institution alone,638,506,363,492,454
+temporary,also at the applicant institution (identifier match),4,4,4,4,4
+temporary,also collaborated with the contact PI or a co-PI inside,15,15,9,15,15
+temporary,"also collaborated, with outside co-PIs only",57,50,45,49,49
+temporary,is a PI of the application,22,22,17,22,22
+temporary,no other tie: new exclusion by institution alone,514,409,283,398,400

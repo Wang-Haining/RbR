@@ -1,0 +1,24 @@
+applications 48852 | meetings 6072 | standing seats on a canonical institution 0.876 | applications at a canonical institution 0.959 | standing seats at the applicant institution: ROR 0.0102, canonical 0.0108
+PI records 171149 | on a canonical institution 0.940 | PIs 72883
+multi-PI applications 11673 | co-PI appearances 14368 | with an institution 12677 (0.882) | applications with a co-PI at another institution 4456
+co-PI appearances with any institution 13692 | co-PI institutions: set B, outputs suffix '_B', lookups 14368, from labels 14012
+reviewers with a RePORTER profile id 38830 | reviewer-PI pairs on a shared award 43028
+works 5300957 loaded
+standing seats in the year before the due date 951287 | at the meeting as standing 0.639, as temporary 0.004, absent 0.357 | scored 0.894
+seats on the latest roster before the due date 697642 | at the meeting as standing 0.719, as temporary 0.003, absent 0.278
+candidates: year
+ranked applications: 45328 | scored reviewers per application, median 19 | of them absent from the meeting, mean 6.65
+target sits at the meeting as a standing reviewer 64.8% | as a temporary reviewer 0.4% | absent 34.8% | a standing reviewer from the target institution sits at the meeting 66.9% | the aim removes at least one scored standing reviewer 66.8% | same person as the main target 55.2%
+opportunity: candidate co-PI at the target's institution 51.9% | random reviewer with no existing conflict 47.2% | target institution linked 87.3%
+price on the meeting roster, main fit scores (SD): n 45286 | median 0.20 | p25 0.00 | p75 0.39
+  as a share of the fit advantage: n 45286 | median 18% | p25 0% | p75 31% | zero 35.2% | more than half 5.7%
+  when the target sits at the meeting as a standing reviewer (SD): n 29383 | median 0.33 | p25 0.21 | p75 0.46
+    as a share of the fit advantage: n 29383 | median 27% | p25 18% | p75 37%
+candidates: latest
+ranked applications: 45296 | scored reviewers per application, median 14 | of them absent from the meeting, mean 3.82
+target sits at the meeting as a standing reviewer 71.8% | as a temporary reviewer 0.2% | absent 28.0% | a standing reviewer from the target institution sits at the meeting 73.2% | the aim removes at least one scored standing reviewer 73.1% | same person as the main target 53.6%
+opportunity: candidate co-PI at the target's institution 51.9% | random reviewer with no existing conflict 47.4% | target institution linked 87.5%
+price on the meeting roster, main fit scores (SD): n 45260 | median 0.20 | p25 0.00 | p75 0.37
+  as a share of the fit advantage: n 45260 | median 18% | p25 0% | p75 30% | zero 29.6% | more than half 5.1%
+  when the target sits at the meeting as a standing reviewer (SD): n 32516 | median 0.29 | p25 0.17 | p75 0.43
+    as a share of the fit advantage: n 32516 | median 25% | p25 15% | p75 35%

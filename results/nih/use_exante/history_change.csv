@@ -1,0 +1,29 @@
+model,change,estimate,lo,hi
+Model 1 + funding strength,"Model 1 minus this model, ranks 1-3",0.045405235619013114,-0.05907850190418967,0.14620383653514363
+Model 1 + funding strength,"Model 1 minus this model, ranks 4-10",0.0395426272903025,-0.029886339437435273,0.13168891736356214
+Model 1 + funding strength,"Model 1 minus this model, ranks 11+",0.007663327656348001,-0.04288930510791471,0.06200782063671805
+Model 1 + funding strength,"Model 1 minus this model, ranks 1-3 minus change at ranks 11+",0.03774190796266511,-0.06348775644699782,0.14469768948789166
+Model 1 + field expertise,"Model 1 minus this model, ranks 1-3",0.8938853363340471,0.44480109933559514,1.365500812401332
+Model 1 + field expertise,"Model 1 minus this model, ranks 4-10",1.0492990404410816,0.6998303648977481,1.4321300652770022
+Model 1 + field expertise,"Model 1 minus this model, ranks 11+",1.214592173892795,0.8850986326814105,1.5961985844117428
+Model 1 + field expertise,"Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.3207068375587476,-0.8285713748506911,0.177026476397622
+Model 1 + collaboration network,"Model 1 minus this model, ranks 1-3",1.3488734615813651,0.18629026398157664,2.4679963879872444
+Model 1 + collaboration network,"Model 1 minus this model, ranks 4-10",0.1655566368082769,-0.7932636585782834,1.0483987910619363
+Model 1 + collaboration network,"Model 1 minus this model, ranks 11+",1.3984948571953504,0.9067771661195948,1.8604724169673652
+Model 1 + collaboration network,"Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.04962139561398528,-1.2228584027682747,1.0739971652185556
+Model 2,"Model 1 minus this model, ranks 1-3",1.946025937217132,0.692642498941083,3.1982563392470182
+Model 2,"Model 1 minus this model, ranks 4-10",0.8721436292891681,-0.15115006722868915,1.8662301189499066
+Model 2,"Model 1 minus this model, ranks 11+",2.145671566304429,1.6023540996859595,2.6979786689464795
+Model 2,"Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.19964562908729638,-1.4259345925607763,1.0025445813940221
+"Model 2, standing reviewers' own awards left out of the field measures","Model 1 minus this model, ranks 1-3",1.8230917020515807,0.5231363616339262,3.0596603390896653
+"Model 2, standing reviewers' own awards left out of the field measures","Model 1 minus this model, ranks 4-10",0.7664526378538925,-0.2706398187035229,1.7564629818246897
+"Model 2, standing reviewers' own awards left out of the field measures","Model 1 minus this model, ranks 11+",2.012639686254721,1.481709942192705,2.5486245763144426
+"Model 2, standing reviewers' own awards left out of the field measures","Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.1895479842031404,-1.4225796729427838,0.9883347082510358
+"Model 2, measures that exist for both windows, up to the due date","Model 1 minus this model, ranks 1-3",2.0082984408928746,0.754616765548505,3.2760107165730115
+"Model 2, measures that exist for both windows, up to the due date","Model 1 minus this model, ranks 4-10",0.6363343434854736,-0.37863430688316874,1.6555896147293143
+"Model 2, measures that exist for both windows, up to the due date","Model 1 minus this model, ranks 11+",2.0685707803310023,1.5105539480428527,2.6121886725117904
+"Model 2, measures that exist for both windows, up to the due date","Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.060272339438127445,-1.3281581209843558,1.1277859701388742
+"Model 2, the same measures, up to three years before the due date","Model 1 minus this model, ranks 1-3",1.361677246700685,0.2858542556052892,2.4099064055706982
+"Model 2, the same measures, up to three years before the due date","Model 1 minus this model, ranks 4-10",0.31298216442126714,-0.5702049009928076,1.2233555373519163
+"Model 2, the same measures, up to three years before the due date","Model 1 minus this model, ranks 11+",1.7731023646836874,1.2877075405371414,2.2795265560269775
+"Model 2, the same measures, up to three years before the due date","Model 1 minus this model, ranks 1-3 minus change at ranks 11+",-0.4114251179830027,-1.5138448234031747,0.6287058953962612

@@ -1,0 +1,45 @@
+targets,quantity,estimate,lo,hi,unit
+all targets,targets within reach,7.265783,6.934721,7.614870,% of targets
+all targets,fit advantage of targets within reach,7.257938,6.908875,7.619386,% of the fit advantage of all targets
+all targets,"fit advantage lost, designated target",4.082993,3.595305,4.603052,"% of fit advantage, targets within reach"
+all targets,"fit advantage lost, roster-blind",1.141955,0.985455,1.301558,"% of fit advantage, targets within reach"
+all targets,"additional loss, designated target minus roster-blind",2.941037,2.560063,3.355395,"percentage points, targets within reach"
+all targets,target attends and is eligible before the recruitment,65.159532,63.554363,66.721703,% of targets within reach
+all targets,"target disqualified at the meeting, designated target",64.436873,62.756603,66.006171,% of targets within reach
+all targets,"target disqualified at the meeting, roster-blind",7.569419,7.259422,7.882914,% of targets within reach
+all targets,"target displaced from the panel, designated target",18.305121,17.258036,19.378324,% of targets within reach
+all targets,"target displaced from the panel, roster-blind",2.219251,2.048846,2.402807,% of targets within reach
+all targets,"recruits who could reach the target, share of the comparable set",11.644814,11.407248,11.882068,"% of the set, targets within reach"
+targets ranked 1 to 3,targets within reach,9.027184,8.471835,9.589362,% of targets
+targets ranked 1 to 3,fit advantage of targets within reach,9.493965,8.819745,10.175202,% of the fit advantage of all targets
+targets ranked 1 to 3,"fit advantage lost, designated target",14.231863,12.981877,15.549992,"% of fit advantage, targets within reach"
+targets ranked 1 to 3,"fit advantage lost, roster-blind",2.305753,2.034102,2.582488,"% of fit advantage, targets within reach"
+targets ranked 1 to 3,"additional loss, designated target minus roster-blind",11.926111,10.862424,13.072427,"percentage points, targets within reach"
+targets ranked 1 to 3,target attends and is eligible before the recruitment,65.163819,62.740491,67.602410,% of targets within reach
+targets ranked 1 to 3,"target disqualified at the meeting, designated target",64.306660,61.867518,66.738428,% of targets within reach
+targets ranked 1 to 3,"target disqualified at the meeting, roster-blind",7.850541,7.314616,8.360014,% of targets within reach
+targets ranked 1 to 3,"target displaced from the panel, designated target",56.287712,54.002152,58.630326,% of targets within reach
+targets ranked 1 to 3,"target displaced from the panel, roster-blind",6.885918,6.400410,7.372828,% of targets within reach
+targets ranked 1 to 3,"recruits who could reach the target, share of the comparable set",12.016140,11.601631,12.443385,"% of the set, targets within reach"
+targets ranked 4 to 10,targets within reach,7.257560,6.891030,7.623049,% of targets
+targets ranked 4 to 10,fit advantage of targets within reach,7.281479,6.883849,7.680952,% of the fit advantage of all targets
+targets ranked 4 to 10,"fit advantage lost, designated target",1.356254,1.057611,1.683618,"% of fit advantage, targets within reach"
+targets ranked 4 to 10,"fit advantage lost, roster-blind",0.816258,0.675988,0.964865,"% of fit advantage, targets within reach"
+targets ranked 4 to 10,"additional loss, designated target minus roster-blind",0.539997,0.291473,0.814670,"percentage points, targets within reach"
+targets ranked 4 to 10,target attends and is eligible before the recruitment,64.804316,62.921431,66.631140,% of targets within reach
+targets ranked 4 to 10,"target disqualified at the meeting, designated target",64.308561,62.375066,66.145847,% of targets within reach
+targets ranked 4 to 10,"target disqualified at the meeting, roster-blind",7.475372,7.152866,7.800134,% of targets within reach
+targets ranked 4 to 10,"target displaced from the panel, designated target",12.223834,11.612844,12.897886,% of targets within reach
+targets ranked 4 to 10,"target displaced from the panel, roster-blind",1.423213,1.334548,1.520239,% of targets within reach
+targets ranked 4 to 10,"recruits who could reach the target, share of the comparable set",11.584655,11.331923,11.846490,"% of the set, targets within reach"
+targets ranked 11 or lower,targets within reach,6.514058,6.124462,6.896297,% of targets
+targets ranked 11 or lower,fit advantage of targets within reach,6.354831,5.934709,6.774735,% of the fit advantage of all targets
+targets ranked 11 or lower,"fit advantage lost, designated target",0.129410,0.021685,0.264396,"% of fit advantage, targets within reach"
+targets ranked 11 or lower,"fit advantage lost, roster-blind",0.628068,0.519650,0.742461,"% of fit advantage, targets within reach"
+targets ranked 11 or lower,"additional loss, designated target minus roster-blind",-0.498658,-0.653500,-0.334166,"percentage points, targets within reach"
+targets ranked 11 or lower,target attends and is eligible before the recruitment,64.417401,61.922201,66.698577,% of targets within reach
+targets ranked 11 or lower,"target disqualified at the meeting, designated target",63.760019,61.334128,66.015366,% of targets within reach
+targets ranked 11 or lower,"target disqualified at the meeting, roster-blind",7.344577,6.960955,7.730549,% of targets within reach
+targets ranked 11 or lower,"target displaced from the panel, designated target",0.380329,0.314419,0.452863,% of targets within reach
+targets ranked 11 or lower,"target displaced from the panel, roster-blind",0.041720,0.034156,0.050657,% of targets within reach
+targets ranked 11 or lower,"recruits who could reach the target, share of the comparable set",11.412537,11.125431,11.730104,"% of the set, targets within reach"

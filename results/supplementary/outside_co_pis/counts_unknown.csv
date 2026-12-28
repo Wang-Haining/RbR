@@ -1,0 +1,21 @@
+what,n
+co-PI appearances,14368
+   institution unknown,676
+"   institution known, not linked to the rosters",1015
+   applicant institution not linked to the rosters,408
+"   seats at the institutions of the last group, outside every count here",109
+outside co-PIs,5186
+   institution assigned with less than high confidence,467
+   institution that never appears on a roster,0
+   no OpenAlex record (collaborations not seen),217
+"   at an institution with several schools, school unknown",742
+reviewers at the meetings of these applications,140170
+   institution not linked,21925
+new exclusions (main match),915
+   school of either side unknown,269
+   reviewer without an OpenAlex record (collaborations not seen),87
+   reviewer without a fit score (cannot sit on a simulated panel),112
+"applications with a mail reviewer at the co-PI's university, outside every count here",36
+"   of them, without any other new exclusion",28
+"reviewers excluded only by a co-PI in another school of the applicant's university, outside every count here",155
+   applications,152

@@ -1,0 +1,9 @@
+background,level,unit,value,mc_lo,mc_hi
+"sections resampled, outcomes as observed",0.8,% of applications,2.684859154929578,2.6353474402798205,2.7381211180124225
+"sections resampled, outcomes as observed",0.8,"new listed institutions per 1,000 applications",26.298050419348563,25.84415984983774,26.778436393920522
+"sections resampled, outcomes as observed",0.9,% of applications,,2.9668269706188597,3.0
+"sections resampled, outcomes as observed",0.9,"new listed institutions per 1,000 applications",,29.060314495382386,29.386923669823275
+"sections resampled, observed excess removed (exact null)",0.8,% of applications,2.864274570982839,2.818178092399404,2.917989879074659
+"sections resampled, observed excess removed (exact null)",0.8,"new listed institutions per 1,000 applications",28.056571955878933,27.606611913843192,28.52092724276238
+"sections resampled, observed excess removed (exact null)",0.9,% of applications,,,
+"sections resampled, observed excess removed (exact null)",0.9,"new listed institutions per 1,000 applications",,,

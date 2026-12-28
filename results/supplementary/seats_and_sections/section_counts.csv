@@ -1,0 +1,113 @@
+group,band,units,recruited,fit,sample,support,per_1000
+A former,1-3,554,3,0.9151058958755934,applications with an outside co-PI,True,5.415162454873646
+A former,11+,2191,8,0.8785492011751013,applications with an outside co-PI,True,3.6513007759014147
+A former,4-10,1415,7,0.8990018562798786,applications with an outside co-PI,True,4.946996466431095
+A former,unscored,483,7,,applications with an outside co-PI,True,14.492753623188406
+A only,1-3,2754,25,0.9147090907969506,applications with an outside co-PI,True,9.07770515613653
+A only,11+,9704,56,0.8801704261633156,applications with an outside co-PI,True,5.7708161582852435
+A only,4-10,6985,51,0.898689776390215,applications with an outside co-PI,True,7.301360057265569
+A only,unscored,2167,15,,applications with an outside co-PI,True,6.92201199815413
+N former,1-3,453,4,0.9087288116514025,applications with an outside co-PI,True,8.830022075055188
+N former,11+,2587,6,0.8748522446936146,applications with an outside co-PI,True,2.3192887514495553
+N former,4-10,1528,10,0.8939623252649582,applications with an outside co-PI,True,6.544502617801047
+N former,unscored,555,7,,applications with an outside co-PI,True,12.612612612612613
+N only,1-3,2747,21,0.9090195177336541,applications with an outside co-PI,True,7.6447033127047685
+N only,11+,10340,51,0.8758555234689085,applications with an outside co-PI,True,4.932301740812379
+N only,4-10,6800,41,0.8941914870721452,applications with an outside co-PI,True,6.029411764705882
+N only,unscored,2079,14,,applications with an outside co-PI,True,6.734006734006734
+both,1-3,863,14,0.9173878416816164,applications with an outside co-PI,True,16.22247972190035
+both,11+,2163,24,0.8946201858066377,applications with an outside co-PI,True,11.095700416088766
+both,4-10,1879,23,0.9036959131199226,applications with an outside co-PI,True,12.240553485896754
+both,unscored,365,5,0.8922916905570576,applications with an outside co-PI,True,13.698630136986301
+both former,1-3,19,0,0.9151679622499567,applications with an outside co-PI,True,0.0
+both former,11+,38,0,0.8848655333644465,applications with an outside co-PI,True,0.0
+both former,4-10,51,0,0.9001466059217266,applications with an outside co-PI,True,0.0
+both former,unscored,23,0,,applications with an outside co-PI,True,0.0
+mixed,1-3,3354,44,0.9131273142304815,applications with an outside co-PI,True,13.11866428145498
+mixed,11+,10596,97,0.8803298134552213,applications with an outside co-PI,True,9.154397885994715
+mixed,4-10,7865,98,0.8976074738935991,applications with an outside co-PI,True,12.460267005721551
+mixed,unscored,2356,27,,applications with an outside co-PI,True,11.460101867572156
+A former,1-3,738,3,0.9162608086255185,applications with an outside co-PI,False,4.065040650406504
+A former,11+,3282,13,0.880359451502725,applications with an outside co-PI,False,3.9609993906154783
+A former,4-10,1826,12,0.9003717688780364,applications with an outside co-PI,False,6.571741511500548
+A former,unscored,673,9,,applications with an outside co-PI,False,13.37295690936107
+A only,1-3,3979,37,0.9161350032018339,applications with an outside co-PI,False,9.298818798693139
+A only,11+,14309,91,0.8816720891218781,applications with an outside co-PI,False,6.359633796911035
+A only,4-10,9946,84,0.9006579678985834,applications with an outside co-PI,False,8.445606273878946
+A only,unscored,3194,30,,applications with an outside co-PI,False,9.39261114589856
+N former,1-3,738,8,0.9037394005916306,applications with an outside co-PI,False,10.840108401084011
+N former,11+,3564,7,0.871127441291322,applications with an outside co-PI,False,1.9640852974186307
+N former,4-10,2196,16,0.8896848911416118,applications with an outside co-PI,False,7.285974499089253
+N former,unscored,752,8,,applications with an outside co-PI,False,10.638297872340425
+N only,1-3,3961,28,0.9046896641165943,applications with an outside co-PI,False,7.068921989396617
+N only,11+,14324,71,0.8719724914617161,applications with an outside co-PI,False,4.956716001117006
+N only,4-10,9884,60,0.8896667102675165,applications with an outside co-PI,False,6.070416835289357
+N only,unscored,2925,21,,applications with an outside co-PI,False,7.17948717948718
+both,1-3,1107,23,0.9180424083108394,applications with an outside co-PI,False,20.77687443541102
+both,11+,2954,32,0.8936469388839435,applications with an outside co-PI,False,10.832769126607989
+both,4-10,2440,27,0.9042027179090704,applications with an outside co-PI,False,11.065573770491802
+both,unscored,474,7,0.8897333225783179,applications with an outside co-PI,False,14.767932489451477
+both former,1-3,23,0,0.9148342764895895,applications with an outside co-PI,False,0.0
+both former,11+,63,0,0.8845738210375347,applications with an outside co-PI,False,0.0
+both former,4-10,67,0,0.9009031359829119,applications with an outside co-PI,False,0.0
+both former,unscored,29,0,,applications with an outside co-PI,False,0.0
+mixed,1-3,4663,59,0.9117179160181504,applications with an outside co-PI,False,12.65279862749303
+mixed,11+,14605,137,0.8790656898414301,applications with an outside co-PI,False,9.380349195481
+mixed,4-10,10846,127,0.896488982528069,applications with an outside co-PI,False,11.70938594873686
+mixed,unscored,3277,41,,applications with an outside co-PI,False,12.511443393347575
+A former,1-3,5348,3,0.9155956872069488,all eligible applications,True,0.5609573672400897
+A former,11+,21518,8,0.88004312843835,all eligible applications,True,0.37178176410447067
+A former,4-10,13801,7,0.9000551754145957,all eligible applications,True,0.5072096224911238
+A former,unscored,5108,7,,all eligible applications,True,1.370399373531715
+A only,1-3,27903,25,0.9155849080053627,all eligible applications,True,0.8959610077769415
+A only,11+,91647,56,0.8815651128913501,all eligible applications,True,0.6110401868037143
+A only,4-10,68301,51,0.8997632697449549,all eligible applications,True,0.7466947775288795
+A only,unscored,21686,15,,all eligible applications,True,0.691690491561376
+N former,1-3,4928,4,0.9104455664463631,all eligible applications,True,0.8116883116883117
+N former,11+,25343,6,0.87640895348145,all eligible applications,True,0.2367517657735864
+N former,4-10,14098,10,0.894954463402791,all eligible applications,True,0.7093204709887927
+N former,unscored,5332,7,,all eligible applications,True,1.312828207051763
+N only,1-3,27137,21,0.9100673442306508,all eligible applications,True,0.7738511994693592
+N only,11+,98126,51,0.8775888799028352,all eligible applications,True,0.5197399262173125
+N only,4-10,66781,41,0.8954374578151167,all eligible applications,True,0.6139470807565026
+N only,unscored,21241,14,,all eligible applications,True,0.6591026787816017
+both,1-3,8573,14,0.9175439254831269,all eligible applications,True,1.6330339437769743
+both,11+,21753,24,0.8956968910704096,all eligible applications,True,1.1032960970900565
+both,4-10,19361,23,0.90433725650187,all eligible applications,True,1.187955167604979
+both,unscored,3925,5,0.8918192878752335,all eligible applications,True,1.2738853503184713
+both former,1-3,201,0,0.917508643658007,all eligible applications,True,0.0
+both former,11+,408,0,0.8834822680435929,all eligible applications,True,0.0
+both former,4-10,454,0,0.9015146093484063,all eligible applications,True,0.0
+both former,unscored,166,0,,all eligible applications,True,0.0
+mixed,1-3,31715,44,0.9137801553780924,all eligible applications,True,1.3873561406274633
+mixed,11+,93029,97,0.8810537427711536,all eligible applications,True,1.0426856141633254
+mixed,4-10,72615,98,0.8985121616661849,all eligible applications,True,1.3495834194037044
+mixed,unscored,22119,27,,all eligible applications,True,1.2206700122067
+A former,1-3,7121,3,0.9167992516592502,all eligible applications,False,0.4212891447830361
+A former,11+,31654,13,0.881513032888277,all eligible applications,False,0.4106905920262842
+A former,4-10,18317,12,0.9015835256967546,all eligible applications,False,0.6551291150297538
+A former,unscored,7230,9,,all eligible applications,False,1.2448132780082988
+A only,1-3,40349,37,0.9171776183180544,all eligible applications,False,0.9169991821358646
+A only,11+,136625,91,0.8831135558388371,all eligible applications,False,0.6660567246111619
+A only,4-10,98041,84,0.9018182984342327,all eligible applications,False,0.8567844065238013
+A only,unscored,31437,30,,all eligible applications,False,0.9542895314438401
+N former,1-3,7813,8,0.9056223498467338,all eligible applications,False,1.0239344681940357
+N former,11+,34858,7,0.8725535938029678,all eligible applications,False,0.20081473406391645
+N former,4-10,20594,16,0.8903454585950374,all eligible applications,False,0.776925318053802
+N former,unscored,7262,8,,all eligible applications,False,1.1016248967226658
+N only,1-3,39494,28,0.9056756897878664,all eligible applications,False,0.7089684509039348
+N only,11+,136460,71,0.8735647079502752,all eligible applications,False,0.5202989887146416
+N only,4-10,96558,60,0.8909253617564781,all eligible applications,False,0.6213881811967936
+N only,unscored,29572,21,,all eligible applications,False,0.7101312051941026
+both,1-3,11208,23,0.9185776828783567,all eligible applications,False,2.0521056388294077
+both,11+,29617,32,0.8948002426444862,all eligible applications,False,1.0804605463078638
+both,4-10,25265,27,0.9049826148687296,all eligible applications,False,1.0686720759944588
+both,unscored,5084,7,0.8894640389357654,all eligible applications,False,1.3768686073957515
+both former,1-3,262,0,0.9176131307168771,all eligible applications,False,0.0
+both former,11+,683,0,0.8847723857201036,all eligible applications,False,0.0
+both former,4-10,600,0,0.9026956510543823,all eligible applications,False,0.0
+both former,unscored,242,0,,all eligible applications,False,0.0
+mixed,1-3,44190,59,0.9124106365675623,all eligible applications,False,1.335143697669156
+mixed,11+,131247,137,0.8796653249384074,all eligible applications,False,1.0438333828582749
+mixed,4-10,101559,127,0.8972901928580832,all eligible applications,False,1.250504632775037
+mixed,unscored,30586,41,,all eligible applications,False,1.3404825737265416

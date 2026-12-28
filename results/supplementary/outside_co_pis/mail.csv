@@ -1,0 +1,14 @@
+what,n
+"applications with a new exclusion by institution alone, reviewers seated at the meeting",862
+   a standing reviewer only,464
+   a temporary reviewer only,370
+   both,28
+seats,915
+   standing,506
+   temporary,409
+   the same person counted twice in an application,0
+"mail reviewers at the co-PI's institution without another tie, outside every count above: applications",36
+   mail reviewers,36
+   who also sat at the meeting,0
+   applications without any other new exclusion,28
+   applications with a new exclusion if mail reviewers were counted too,890

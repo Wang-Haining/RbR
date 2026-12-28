@@ -1,0 +1,45 @@
+funder,key,kind,parent,n,rule,units,made_by
+BBSRC,funded,funded,,956,"funded responsive-mode applications, first round of 2018 to first round of 2022",52 committee meetings,src/build/bbsrc_apps.py
+BBSRC,no_abstract,excluded,funded,11,no abstract,,src/build/bbsrc_fit.py
+BBSRC,names_member,excluded,funded,38,names a member of the meeting,,src/build/bbsrc_fit.py
+BBSRC,ranked,sample,funded,907,at least five members with fit scores,,src/build/bbsrc_fit.py
+BBSRC,opportunity_out,excluded,ranked,491,less than two years of records (fewer than six eligible rounds),,src/build/bbsrc_opportunity.py
+BBSRC,opportunity,sample,ranked,416,"two years of prior funding records (six eligible rounds), from the second round of 2020",,src/build/bbsrc_opportunity.py
+BBSRC,targeted_out,excluded,ranked,164,no prior funding records (first two rounds of 2018),,src/panelfit_bbsrc.py
+BBSRC,targeted,sample,ranked,743,an outside institution with a potential recruit from any eligible round,,src/panelfit_bbsrc.py
+BBSRC,core_no_recruit,excluded,targeted,27,no potential recruit at the institution of a core member who attended,,src/panelfit_bbsrc_common.py
+BBSRC,core_few_papers,excluded,targeted,55,that core member has too few papers for two separate sets of five,,src/panelfit_bbsrc_common.py
+BBSRC,core,sample,targeted,661,also a potential recruit at the institution of a core member who attended,,src/panelfit_bbsrc_common.py
+BBSRC,institutional,sample,ranked,404,an institutional tie excluded at least one reviewer,,src/panelfit_edge.py
+BBSRC,collaborator,sample,ranked,101,a collaborative tie excluded at least one reviewer,,src/panelfit_edge.py
+BBSRC,both,sample,collaborator,91,also has an outside institution with a potential recruit,,src/panelfit_edge.py
+BBSRC,comparison_record,excluded,ranked,1,one of its award records is empty,,src/uk_unified/uk_seen_unseen.py
+BBSRC,comparison_none,excluded,ranked,2,no institution of a new member to compare,,src/uk_unified/uk_seen_unseen.py
+BBSRC,comparison,sample,ranked,904,at least one institution of a returning member and one of new members only,52 committee meetings,src/uk_unified/uk_seen_unseen.py
+MRC,funded,funded,,482,"funded applications at board meetings with a closing date, June 2018 to March 2022",40 board meetings,src/mrc_apps.py
+MRC,no_list,excluded,funded,95,no archived list of the board (seven meetings),,src/mrc_opportunity.py
+MRC,names_member,excluded,funded,28,names a member of the board,,src/mrc_opportunity.py
+MRC,ranked,sample,funded,359,at least five members with fit scores,,src/mrc_opportunity.py
+MRC,opportunity_out,excluded,ranked,70,less than two years of records,,src/mrc_opportunity.py
+MRC,opportunity,sample,ranked,289,two years of funding decisions before the closing date,,src/mrc_opportunity.py
+MRC,targeted_out,excluded,ranked,70,less than two years of records,,src/panelfit_funders.py
+MRC,targeted,sample,ranked,289,"an outside institution with a potential recruit, two years of prior funding records",,src/panelfit_funders.py
+MRC,institutional,sample,ranked,195,an institutional tie excluded at least one reviewer,,src/panelfit_edge.py
+MRC,collaborator,sample,ranked,99,a collaborative tie excluded at least one reviewer,,src/panelfit_edge.py
+MRC,both,sample,collaborator,90,also has an outside institution with a potential recruit,,src/panelfit_edge.py
+MRC,comparison_former,excluded,ranked,182,"archived board lists incomplete, no former member can be identified: no archived list ends a year before the closing date, or a year of lists is missing",,src/uk_unified/uk_use_unified.py
+MRC,comparison_joint,excluded,ranked,1,the only former member had published with an applicant elsewhere,,src/uk_unified/uk_use_unified.py
+MRC,comparison,sample,ranked,176,"at least one institution of a serving member who was also listed in the year before the closing date, and one of a former member",16 board meetings,src/uk_unified/uk_use_unified.py
+MRC,comparison_recent,of these,comparison_former,32,nor a serving member who was listed before: no capture of the board page in the year before the closing date,,src/uk_unified/uk_use_unified.py
+SNSF,funded,funded,,7324,"funded project applications, call deadlines January 2015 to October 2024",61 funding rounds,src/snsf_apps.py
+SNSF,names_member,excluded,funded,146,names a serving member,,src/snsf_opportunity.py
+SNSF,no_abstract,excluded,funded,5,abstract missing or shorter than 200 characters,,src/snsf_opportunity.py
+SNSF,ranked,sample,funded,7173,at least five members with fit scores,,src/snsf_opportunity.py
+SNSF,opportunity,sample,ranked,7173,all ranked applications (awards of the five years before the deadline),,src/snsf_opportunity.py
+SNSF,targeted,sample,ranked,7173,all ranked applications,,src/panelfit_funders.py
+SNSF,institutional,sample,ranked,462,an institutional tie excluded at least one reviewer,,src/panelfit_edge.py
+SNSF,collaborator,sample,ranked,609,a collaborative tie excluded at least one reviewer,,src/panelfit_edge.py
+SNSF,both,sample,collaborator,609,also has an outside institution with a potential recruit,,src/panelfit_edge.py
+SNSF,rules,sample,targeted,7173,the institute rule and the university rule applied to the same panels,,src/supplementary/unit_of_exclusion/snsf_same_start.py
+SNSF,comparison,sample,funded,7324,"all funded applications, ranked or not",165 institutes,src/snsf_use.py
+SNSF,comparison_unranked,of these,comparison,151,not ranked,,src/snsf_use.py

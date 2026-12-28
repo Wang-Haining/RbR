@@ -1,0 +1,22 @@
+breadth,measure,row,n,pct,lo,hi
+division,opportunity,highest-fit member,7173,66.45754914261815,,
+division,opportunity,members ranked 2-3,7173,67.1546075561132,,
+division,opportunity,members ranked 4-10,7173,65.35420525382884,,
+division,opportunity,members ranked 11 and below,7173,63.30437896699828,,
+division,opportunity,member at random,7173,64.70557887448204,,
+group,opportunity,highest-fit member,7173,35.89850829499512,,
+group,opportunity,members ranked 2-3,7173,29.248571030252336,,
+group,opportunity,members ranked 4-10,7173,18.454123598414686,,
+group,opportunity,members ranked 11 and below,7173,11.86201733729356,,
+group,opportunity,member at random,7173,16.56267375872412,,
+discipline,opportunity,highest-fit member,7173,22.654398438589155,,
+discipline,opportunity,members ranked 2-3,7173,14.82643245503973,,
+discipline,opportunity,members ranked 4-10,7173,7.187668040867537,,
+discipline,opportunity,members ranked 11 and below,7173,3.7367523328761485,,
+discipline,opportunity,member at random,7173,6.609346983152438,,
+discipline,"cost, panel of three",aimed,4569,14.974577093371806,13.43275703561689,16.321411668080927
+discipline,"cost, panel of three",random,4569,9.292655567782235,8.06405442912245,10.525208417384155
+discipline,"cost, panel of three","aimed, labels exchanged",4569,3.982898000933938,3.709654962770706,4.246044084635462
+discipline,"cost, panel of three","random, labels exchanged",4569,1.9885136752535408,1.7721788792610373,2.224054033756139
+discipline,"cost, panel of three",aimed minus labels exchanged,4569,10.991679092437868,9.644323422736583,12.265355817969008
+discipline,"cost, panel of three","aimed, candidates from the division",4569,20.06827603383063,18.68483872808883,21.40798170628027

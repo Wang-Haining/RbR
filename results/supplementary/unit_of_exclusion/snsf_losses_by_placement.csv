@@ -1,0 +1,17 @@
+placement,applications,loss,"institute, %","university, %","relative reduction, %",lo,hi
+members placed as in the main analysis,7173,ordinary exclusion,0.9963612888570399,4.955947691014218,79.89564557625228,75.32345513210007,83.77005936862277
+members placed as in the main analysis,7173,"targeted exclusion, from the panel before any institutional exclusion",18.58208252663433,22.779707548744064,18.42703648906663,15.480434741553582,21.48238068386764
+members placed as in the main analysis,7173,"targeted exclusion, after the ordinary ones (the levels start from different panels)",18.83797830843867,25.65076593667855,26.559782444929382,23.732648321631324,29.4275155737486
+members placed as in the main analysis,7173,"ordinary minus targeted reduction, both from the same panel",,,61.46860908718565,57.10790943093666,65.25055833412587
+"workplace on record in place of the placement by grants, where both exist",7173,ordinary exclusion,0.7272563751484875,4.614318946128127,84.23913943446134,80.79170639708221,87.47029459116578
+"workplace on record in place of the placement by grants, where both exist",7173,"targeted exclusion, from the panel before any institutional exclusion",14.573749140356723,22.121316880224438,34.118980261138674,31.014109283092946,37.0872357557904
+"workplace on record in place of the placement by grants, where both exist",7173,"targeted exclusion, after the ordinary ones (the levels start from different panels)",14.752906087065409,24.807280811643963,40.52993474342929,37.669483626675266,43.29662547704438
+"workplace on record in place of the placement by grants, where both exist",7173,"ordinary minus targeted reduction, both from the same panel",,,50.12015917332266,45.408778286660294,54.598756067067804
+applications whose scored members were all placed by a grant near the date,1723,ordinary exclusion,0.937114547527271,4.587343677030666,79.57173882088873,74.52245186781983,85.12606241653715
+applications whose scored members were all placed by a grant near the date,1723,"targeted exclusion, from the panel before any institutional exclusion",16.974834970521872,20.898350937531514,18.774285008121716,12.510175308032952,25.689630176307404
+applications whose scored members were all placed by a grant near the date,1723,"targeted exclusion, after the ordinary ones (the levels start from different panels)",17.226174603631502,23.494855151690285,26.68107765545341,20.670093033958363,33.18702531738582
+applications whose scored members were all placed by a grant near the date,1723,"ordinary minus targeted reduction, both from the same panel",,,60.79745381276701,53.36553594150819,67.99364050930272
+the other applications,5450,ordinary exclusion,1.0152147722927194,5.0732447695705405,79.98884701203448,74.28992902491244,84.94161136822713
+the other applications,5450,"targeted exclusion, from the panel before any institutional exclusion",19.093540448134856,23.37839238625563,18.32825742389318,14.931891157169911,21.78032209629353
+the other applications,5450,"targeted exclusion, after the ordinary ones (the levels start from different panels)",19.35088608645482,26.33681933575649,26.52534901895741,23.356858536736233,29.812069932386123
+the other applications,5450,"ordinary minus targeted reduction, both from the same panel",,,61.660589588141306,56.49132420574006,66.14512413577938

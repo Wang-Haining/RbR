@@ -1,0 +1,145 @@
+block,quantity,estimate,lo,hi,unit,resamples
+primary,roster-blind,0.664168,0.583308,0.752632,% of fit advantage,2000
+primary,designated target,0.877627,0.771760,0.993490,% of fit advantage,2000
+primary,designated target minus roster-blind,0.213459,0.183967,0.245763,percentage points,2000
+secondary: stress test,roster-informed (T1),3.837257,3.388524,4.320270,% of fit advantage,2000
+secondary: stress test,roster-informed (T1) minus roster-blind,3.173089,2.794884,3.585764,percentage points,2000
+described,"observed recruitment (described, not compared)",0.438983,0.283101,0.616496,% of fit advantage,2000
+designated target: all targets,1 recruit available for the designated target,7.265783,6.934721,7.614870,% of targets,2000
+designated target: all targets,2 target attends (listed as a standing reviewer at the meeting),65.294236,64.456331,66.098689,% of targets,2000
+designated target: all targets,2 target attends and is eligible before the recruitment,65.235994,64.404632,66.034288,% of targets,2000
+designated target: all targets,2 target listed at the meeting as a temporary reviewer only,0.391231,0.311040,0.481015,% of targets,2000
+designated target: all targets,3 target made ineligible at the meeting: designated target,4.684056,4.420254,4.956843,% of targets,2000
+designated target: all targets,3 target made ineligible at the meeting: roster-blind,0.552190,0.517427,0.589387,% of targets,2000
+designated target: all targets,3 target made ineligible at the meeting: designated target minus roster-blind,4.131866,3.898232,4.371855,percentage points,2000
+designated target: all targets,4 target displaced from the simulated three-reviewer panel: designated target,1.330582,1.229642,1.433408,% of targets,2000
+designated target: all targets,4 target displaced from the simulated three-reviewer panel: roster-blind,0.161817,0.147101,0.177224,% of targets,2000
+designated target: all targets,4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind,1.168764,1.080960,1.256136,percentage points,2000
+designated target: all targets,5 number of other reviewers made ineligible: designated target,0.120818,0.113850,0.127558,mean number,2000
+designated target: all targets,5 number of other reviewers made ineligible: roster-blind,0.125113,0.117775,0.132099,mean number,2000
+designated target: all targets,5 number of other reviewers made ineligible: designated target minus roster-blind,-0.004295,-0.005308,-0.003261,mean number,2000
+designated target: all targets,"5 number of all reviewers made ineligible, the target included: designated target",0.167659,0.158625,0.176402,mean number,2000
+designated target: all targets,"5 number of all reviewers made ineligible, the target included: roster-blind",0.130635,0.122974,0.137910,mean number,2000
+designated target: all targets,6 fit advantage lost: designated target,0.877627,0.771760,0.993490,% of fit advantage,2000
+designated target: all targets,6 fit advantage lost: roster-blind,0.664168,0.583308,0.752632,% of fit advantage,2000
+designated target: all targets,6 loss when the target was displaced: designated target,0.275925,0.240698,0.312903,% of fit advantage,2000
+designated target: all targets,6 loss when only other reviewers were displaced: designated target,0.601702,0.526013,0.685823,% of fit advantage,2000
+designated target: all targets,6 loss when the target was displaced: roster-blind,0.034732,0.029350,0.040542,% of fit advantage,2000
+designated target: all targets,6 loss when only other reviewers were displaced: roster-blind,0.629436,0.552891,0.713079,% of fit advantage,2000
+designated target: all targets,7 designated target minus roster-blind,0.213459,0.183967,0.245763,percentage points,2000
+designated target: targets ranked 1 to 3,1 recruit available for the designated target,9.027184,8.471835,9.589362,% of targets,2000
+designated target: targets ranked 1 to 3,2 target attends (listed as a standing reviewer at the meeting),66.151751,65.134013,67.119397,% of targets,2000
+designated target: targets ranked 1 to 3,2 target attends and is eligible before the recruitment,66.024740,65.009850,66.993229,% of targets,2000
+designated target: targets ranked 1 to 3,2 target listed at the meeting as a temporary reviewer only,0.284565,0.199155,0.376414,% of targets,2000
+designated target: targets ranked 1 to 3,3 target made ineligible at the meeting: designated target,5.807510,5.393633,6.236176,% of targets,2000
+designated target: targets ranked 1 to 3,3 target made ineligible at the meeting: roster-blind,0.711112,0.645739,0.779862,% of targets,2000
+designated target: targets ranked 1 to 3,3 target made ineligible at the meeting: designated target minus roster-blind,5.096398,4.728415,5.472560,percentage points,2000
+designated target: targets ranked 1 to 3,4 target displaced from the simulated three-reviewer panel: designated target,5.083255,4.704174,5.467027,% of targets,2000
+designated target: targets ranked 1 to 3,4 target displaced from the simulated three-reviewer panel: roster-blind,0.623664,0.563479,0.686141,% of targets,2000
+designated target: targets ranked 1 to 3,4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind,4.459591,4.130522,4.792281,percentage points,2000
+designated target: targets ranked 1 to 3,5 number of other reviewers made ineligible: designated target,0.118384,0.111505,0.125248,mean number,2000
+designated target: targets ranked 1 to 3,5 number of other reviewers made ineligible: roster-blind,0.123524,0.116332,0.130425,mean number,2000
+designated target: targets ranked 1 to 3,5 number of other reviewers made ineligible: designated target minus roster-blind,-0.005140,-0.006778,-0.003426,mean number,2000
+designated target: targets ranked 1 to 3,"5 number of all reviewers made ineligible, the target included: designated target",0.176459,0.166977,0.186202,mean number,2000
+designated target: targets ranked 1 to 3,"5 number of all reviewers made ineligible, the target included: roster-blind",0.130635,0.122974,0.137910,mean number,2000
+designated target: targets ranked 1 to 3,6 fit advantage lost: designated target,1.796429,1.584884,2.017829,% of fit advantage,2000
+designated target: targets ranked 1 to 3,6 fit advantage lost: roster-blind,0.664168,0.583308,0.752632,% of fit advantage,2000
+designated target: targets ranked 1 to 3,6 loss when the target was displaced: designated target,1.310650,1.153359,1.473134,% of fit advantage,2000
+designated target: targets ranked 1 to 3,6 loss when only other reviewers were displaced: designated target,0.485778,0.420745,0.559746,% of fit advantage,2000
+designated target: targets ranked 1 to 3,6 loss when the target was displaced: roster-blind,0.160835,0.138455,0.184884,% of fit advantage,2000
+designated target: targets ranked 1 to 3,6 loss when only other reviewers were displaced: roster-blind,0.503333,0.442355,0.572656,% of fit advantage,2000
+designated target: targets ranked 1 to 3,7 designated target minus roster-blind,1.132261,0.994723,1.276322,percentage points,2000
+designated target: targets ranked 4 to 10,1 recruit available for the designated target,7.257560,6.891030,7.623049,% of targets,2000
+designated target: targets ranked 4 to 10,2 target attends (listed as a standing reviewer at the meeting),65.333252,64.485213,66.120175,% of targets,2000
+designated target: targets ranked 4 to 10,2 target attends and is eligible before the recruitment,65.274964,64.422106,66.062894,% of targets,2000
+designated target: targets ranked 4 to 10,2 target listed at the meeting as a temporary reviewer only,0.371651,0.286742,0.468373,% of targets,2000
+designated target: targets ranked 4 to 10,3 target made ineligible at the meeting: designated target,4.670187,4.375427,4.961377,% of targets,2000
+designated target: targets ranked 4 to 10,3 target made ineligible at the meeting: roster-blind,0.545485,0.506774,0.583029,% of targets,2000
+designated target: targets ranked 4 to 10,3 target made ineligible at the meeting: designated target minus roster-blind,4.124703,3.864710,4.381112,percentage points,2000
+designated target: targets ranked 4 to 10,4 target displaced from the simulated three-reviewer panel: designated target,0.887549,0.827504,0.947314,% of targets,2000
+designated target: targets ranked 4 to 10,4 target displaced from the simulated three-reviewer panel: roster-blind,0.103687,0.095439,0.112119,% of targets,2000
+designated target: targets ranked 4 to 10,4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind,0.783861,0.731013,0.837846,percentage points,2000
+designated target: targets ranked 4 to 10,5 number of other reviewers made ineligible: designated target,0.121103,0.114352,0.127717,mean number,2000
+designated target: targets ranked 4 to 10,5 number of other reviewers made ineligible: roster-blind,0.125180,0.117864,0.132230,mean number,2000
+designated target: targets ranked 4 to 10,5 number of other reviewers made ineligible: designated target minus roster-blind,-0.004077,-0.005224,-0.002931,mean number,2000
+designated target: targets ranked 4 to 10,"5 number of all reviewers made ineligible, the target included: designated target",0.167805,0.158676,0.176718,mean number,2000
+designated target: targets ranked 4 to 10,"5 number of all reviewers made ineligible, the target included: roster-blind",0.130635,0.122974,0.137910,mean number,2000
+designated target: targets ranked 4 to 10,6 fit advantage lost: designated target,0.703488,0.614807,0.800603,% of fit advantage,2000
+designated target: targets ranked 4 to 10,6 fit advantage lost: roster-blind,0.664168,0.583308,0.752632,% of fit advantage,2000
+designated target: targets ranked 4 to 10,6 loss when the target was displaced: designated target,0.075239,0.058564,0.093146,% of fit advantage,2000
+designated target: targets ranked 4 to 10,6 loss when only other reviewers were displaced: designated target,0.628249,0.550438,0.714582,% of fit advantage,2000
+designated target: targets ranked 4 to 10,6 loss when the target was displaced: roster-blind,0.009347,0.007016,0.011993,% of fit advantage,2000
+designated target: targets ranked 4 to 10,6 loss when only other reviewers were displaced: roster-blind,0.654821,0.575621,0.743168,% of fit advantage,2000
+designated target: targets ranked 4 to 10,7 designated target minus roster-blind,0.039320,0.021622,0.059585,percentage points,2000
+designated target: targets ranked 11 or lower,1 recruit available for the designated target,6.514058,6.124462,6.896297,% of targets,2000
+designated target: targets ranked 11 or lower,2 target attends (listed as a standing reviewer at the meeting),64.303809,63.250487,65.360187,% of targets,2000
+designated target: targets ranked 11 or lower,2 target attends and is eligible before the recruitment,64.280814,63.221898,65.334582,% of targets,2000
+designated target: targets ranked 11 or lower,2 target listed at the meeting as a temporary reviewer only,0.435881,0.336034,0.543504,% of targets,2000
+designated target: targets ranked 11 or lower,3 target made ineligible at the meeting: designated target,4.154690,3.847551,4.449988,% of targets,2000
+designated target: targets ranked 11 or lower,3 target made ineligible at the meeting: roster-blind,0.479755,0.443331,0.519258,% of targets,2000
+designated target: targets ranked 11 or lower,3 target made ineligible at the meeting: designated target minus roster-blind,3.674935,3.394693,3.938681,percentage points,2000
+designated target: targets ranked 11 or lower,4 target displaced from the simulated three-reviewer panel: designated target,0.024775,0.020381,0.029502,% of targets,2000
+designated target: targets ranked 11 or lower,4 target displaced from the simulated three-reviewer panel: roster-blind,0.002718,0.002218,0.003282,% of targets,2000
+designated target: targets ranked 11 or lower,4 target displaced from the simulated three-reviewer panel: designated target minus roster-blind,0.022057,0.018158,0.026322,percentage points,2000
+designated target: targets ranked 11 or lower,5 number of other reviewers made ineligible: designated target,0.123502,0.116441,0.130548,mean number,2000
+designated target: targets ranked 11 or lower,5 number of other reviewers made ineligible: roster-blind,0.127702,0.120340,0.134968,mean number,2000
+designated target: targets ranked 11 or lower,5 number of other reviewers made ineligible: designated target minus roster-blind,-0.004200,-0.005234,-0.003099,mean number,2000
+designated target: targets ranked 11 or lower,"5 number of all reviewers made ineligible, the target included: designated target",0.165049,0.156131,0.173589,mean number,2000
+designated target: targets ranked 11 or lower,"5 number of all reviewers made ineligible, the target included: roster-blind",0.132500,0.124856,0.140027,mean number,2000
+designated target: targets ranked 11 or lower,6 fit advantage lost: designated target,0.614798,0.534835,0.702174,% of fit advantage,2000
+designated target: targets ranked 11 or lower,6 fit advantage lost: roster-blind,0.646486,0.564157,0.733318,% of fit advantage,2000
+designated target: targets ranked 11 or lower,6 loss when the target was displaced: designated target,-0.001107,-0.002632,0.000414,% of fit advantage,2000
+designated target: targets ranked 11 or lower,6 loss when only other reviewers were displaced: designated target,0.615904,0.536655,0.703170,% of fit advantage,2000
+designated target: targets ranked 11 or lower,6 loss when the target was displaced: roster-blind,-0.000084,-0.000251,0.000098,% of fit advantage,2000
+designated target: targets ranked 11 or lower,6 loss when only other reviewers were displaced: roster-blind,0.646571,0.564299,0.733518,% of fit advantage,2000
+designated target: targets ranked 11 or lower,7 designated target minus roster-blind,-0.031689,-0.041709,-0.020870,percentage points,2000
+sensitivity: rule T2,roster-informed (T2),4.100547,3.609479,4.627537,% of fit advantage,2000
+sensitivity: rule T2,T2 minus roster-blind,3.436379,3.016966,3.890120,percentage points,2000
+sensitivity: rule T2,T2 minus T1,0.263290,0.184679,0.340615,percentage points,2000
+sensitivity: rule T2,"T2 minus T1, part arising where reviewers are within reach but none among the three",0.263290,0.184679,0.340615,percentage points,2000
+sensitivity: rule T2,"T2 minus T1, part arising elsewhere (program check: zero)",0.000000,0.000000,0.000000,percentage points,2000
+sensitivity: width,k = 1: roster-blind,0.650247,0.519242,0.791346,% of fit advantage,2000
+sensitivity: width,k = 1: roster-informed (T1),1.051635,0.827800,1.292448,% of fit advantage,2000
+sensitivity: width,k = 1: T1 minus roster-blind,0.401388,0.300624,0.511941,percentage points,2000
+sensitivity: width,k = 3: roster-blind,0.710304,0.608965,0.823548,% of fit advantage,2000
+sensitivity: width,k = 3: roster-informed (T1),1.915779,1.621773,2.241366,% of fit advantage,2000
+sensitivity: width,k = 3: T1 minus roster-blind,1.205475,0.997633,1.434197,percentage points,2000
+sensitivity: width,k = 5: roster-blind,0.705040,0.606991,0.817245,% of fit advantage,2000
+sensitivity: width,k = 5: roster-informed (T1),2.489697,2.131802,2.851609,% of fit advantage,2000
+sensitivity: width,k = 5: T1 minus roster-blind,1.784657,1.505247,2.061843,percentage points,2000
+sensitivity: width,k = 10: roster-blind,0.664168,0.583308,0.752632,% of fit advantage,2000
+sensitivity: width,k = 10: roster-informed (T1),3.837257,3.388524,4.320270,% of fit advantage,2000
+sensitivity: width,k = 10: T1 minus roster-blind,3.173089,2.794884,3.585764,percentage points,2000
+sensitivity: width,k = 20: roster-blind,0.608922,0.544079,0.680001,% of fit advantage,2000
+sensitivity: width,k = 20: roster-informed (T1),5.538698,5.003997,6.090682,% of fit advantage,2000
+sensitivity: width,k = 20: T1 minus roster-blind,4.929776,4.445383,5.437866,percentage points,2000
+sensitivity: width,k = 50: roster-blind,0.576122,0.522603,0.636428,% of fit advantage,2000
+sensitivity: width,k = 50: roster-informed (T1),8.655955,7.988127,9.351964,% of fit advantage,2000
+sensitivity: width,k = 50: T1 minus roster-blind,8.079833,7.448537,8.735989,percentage points,2000
+sensitivity: R01/R37 substitutes only,roster-blind,0.629365,0.551773,0.712792,% of fit advantage,2000
+sensitivity: R01/R37 substitutes only,roster-informed (T1),3.568853,3.149560,4.016890,% of fit advantage,2000
+sensitivity: R01/R37 substitutes only,T1 minus roster-blind,2.939488,2.580942,3.329208,percentage points,2000
+sensitivity: set without the observed co-PI,roster-blind,0.664020,0.581832,0.754814,% of fit advantage,2000
+sensitivity: set without the observed co-PI,roster-informed (T1),3.587459,3.139833,4.049893,% of fit advantage,2000
+sensitivity: set without the observed co-PI,T1 minus roster-blind,2.923439,2.548377,3.312061,percentage points,2000
+D1: reach by rank,"reviewer ranked 1 within reach, full set",10.005345,9.248632,10.805738,% of applications,2000
+D1: reach by rank,"reviewer ranked 2 within reach, full set",8.723274,8.139348,9.292297,% of applications,2000
+D1: reach by rank,"reviewer ranked 3 within reach, full set",8.352932,7.832052,8.857461,% of applications,2000
+D1: reach by rank,"any of the three within reach, full set",24.307422,22.907002,25.688316,% of applications,2000
+D1: reach by rank,"reviewer ranked 1 within reach, not counting reviewers tied to the observed co-PI",8.949297,8.229836,9.692946,% of applications,2000
+D1: reach by rank,"reviewer ranked 2 within reach, not counting reviewers tied to the observed co-PI",7.851252,7.285232,8.386596,% of applications,2000
+D1: reach by rank,"reviewer ranked 3 within reach, not counting reviewers tied to the observed co-PI",7.535125,7.057620,8.003527,% of applications,2000
+D1: reach by rank,"any of the three within reach, not counting reviewers tied to the observed co-PI",22.113622,20.735358,23.446998,% of applications,2000
+D1: reach by rank,among the three: reviewers whose school is not known,7.301975,6.292784,8.397404,% of the three,2000
+D1: reach by rank,among the three: reviewers at no institution of the study's list,12.693952,11.655132,13.740780,% of the three,2000
+D1: reach by rank,school units among the members of a set,8.897373,8.787596,8.999067,mean number,2000
+D1: reach by rank,of them with a listed reviewer within reach,1.222663,1.155831,1.286258,mean number,2000
+D2: choice classes,no listed reviewer within reach (N),31.832621,29.640927,34.132842,% of evaluations,2000
+D2: choice classes,"within reach, none among the three (Z)",43.859957,42.004069,45.740590,% of evaluations,2000
+D2: choice classes,at least one among the three (P),24.307422,22.907002,25.688316,% of evaluations,2000
+D2: choice classes,in P: every member with the greatest predicted loss is tied to the highest-ranked reviewer within reach,99.949738,99.898270,99.989589,% of P evaluations,2000
+D2: choice classes,in P: every reviewer within reach among the three is tied to the same members (layer 1),89.884711,88.787606,90.984914,% of P evaluations,2000
+D2: choice classes,agreement in layer 1 (by definition 100),100.000000,100.000000,100.000000,% of layer 1,2000
+D2: choice classes,agreement in layer 2 (the other P evaluations),99.503106,98.991763,99.889207,% of layer 2,2000
+D2: choice classes,in P: two or more members share the greatest predicted loss,19.391826,17.158901,21.510468,% of P evaluations,2000
+D2: choice classes,of these ties: the members leave the same three reviewers,100.000000,100.000000,100.000000,% of ties,2000

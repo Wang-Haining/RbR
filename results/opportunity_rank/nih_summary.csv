@@ -1,0 +1,29 @@
+funder,measure,value,applications
+nih,"reviewer ranked 1: unit holds a candidate, %",48.56135748831871,48796
+nih,"reviewer ranked 2: unit holds a candidate, %",48.14533978194934,48796
+nih,"reviewer ranked 3: unit holds a candidate, %",47.48749897532585,48796
+nih,"reviewer ranked 4: unit holds a candidate, %",46.547802028896406,48795
+nih,"one reviewer at random: unit holds a candidate, %",44.579292757703904,48796
+nih,"three highest-fit reviewers: share with a candidate, %",48.06473208186463,48796
+nih,"three reviewers at random: share with a candidate, %",44.579292757703904,48796
+nih,"three highest-fit reviewers: at least one with a candidate, %",80.9287646528404,48796
+nih,"three reviewers at random: at least one with a candidate, %",78.07608051409996,48796
+nih,"three highest-fit reviewers: exactly 0 with a candidate, %",19.071235347159604,48796
+nih,"three reviewers at random: exactly 0 with a candidate, %",21.923919485900047,48796
+nih,"three highest-fit reviewers: exactly 1 with a candidate, %",32.08049840150832,48796
+nih,"three reviewers at random: exactly 1 with a candidate, %",34.101636132676305,48796
+nih,"three highest-fit reviewers: exactly 2 with a candidate, %",34.43110090991065,48796
+nih,"three reviewers at random: exactly 2 with a candidate, %",32.28709100383555,48796
+nih,"three highest-fit reviewers: exactly 3 with a candidate, %",14.417165341421429,48796
+nih,"three reviewers at random: exactly 3 with a candidate, %",11.687353377588105,48796
+nih,"reviewer ranked 1: fit above the roster median, s.d., median",1.5936840176852614,48796
+nih,"reviewer ranked 2: fit above the roster median, s.d., median",1.117856485898387,48796
+nih,"reviewer ranked 3: fit above the roster median, s.d., median",0.8100223037946057,48796
+nih,"reviewer ranked 4: fit above the roster median, s.d., median",0.5664186926587962,48795
+nih,"fit gap, rank 1 to 2, s.d., median",0.3666866188939943,48796
+nih,"fit gap, rank 1 to 2, s.d., 75th percentile",0.6943746258450434,48796
+nih,"fit gap, rank 2 to 3, s.d., median",0.22247210151537827,48796
+nih,"fit gap, rank 2 to 3, s.d., 75th percentile",0.43211838838552763,48796
+nih,"fit gap, rank 3 to 4, s.d., median",0.17447097933143407,48795
+nih,"fit gap, rank 3 to 4, s.d., 75th percentile",0.33953589709975796,48795
+nih,"reviewers with no fixed tie per application, median",14.0,48796

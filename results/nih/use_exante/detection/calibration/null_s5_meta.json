@@ -1,0 +1,23 @@
+{
+ "tag": "null_s5",
+ "world": "A",
+ "plant": "move",
+ "replicates": 5000,
+ "inner_resamples": 2000,
+ "seed": 42,
+ "stream": 5,
+ "shares": [
+  0.0
+ ],
+ "input_md5": "e046e058807dcd895f15ed3018cc5b06",
+ "script_md5": "00d929d15eb057c11eb791ec9409dfde",
+ "python": "3.11.17",
+ "numpy": "2.4.6",
+ "pandas": "3.1.2",
+ "machine": "x86_64",
+ "seconds": 532.5,
+ "applications": 3007,
+ "sections": 253,
+ "parameters": 15,
+ "n13": 2.3761223811107417
+}

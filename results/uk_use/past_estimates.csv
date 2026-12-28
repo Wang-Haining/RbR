@@ -1,0 +1,397 @@
+comparison,funder,sample,exclusion,variant,controls,org_fe,outcome,n_apps,n_meetings,n_units,events,top_listed_events,top_listed_n,top_ref_events,top_ref_n,per_1000,lo,hi,net11,net11_lo,net11_hi,top_new_events,top_new_n,r11_listed_events,r11_listed_n,r11_ref_events,r11_ref_n,note,new,new_lo,new_hi,listed_minus_new,lmn_lo,lmn_hi
+meeting,BBSRC,all funded,any number of authors (main),main,False,False,coi,701,42,18455,116,15,1155,0,385,14.983,7.155,23.875,11.732,2.345,21.415,8,652,21,3618,6,2362,,14.671,7.377,23.681,0.312,-11.601,11.811
+meeting,BBSRC,all funded,any number of authors (main),main,False,False,any,701,42,18455,129,17,1155,0,385,16.084,7.947,25.327,12.624,3.037,22.546,8,652,22,3618,7,2362,,14.193,6.773,23.135,1.891,-9.898,13.297
+meeting,BBSRC,all funded,any number of authors (main),main,False,False,collab,701,42,18455,182,19,1155,4,385,4.918,-12.769,20.164,4.955,-13.237,21.462,10,652,25,3618,16,2362,,4.512,-13.236,18.873,0.406,-11.593,13.169
+meeting,BBSRC,all funded,any number of authors (main),main,True,False,coi,701,42,18455,116,15,1155,0,385,13.305,5.159,22.683,12.043,2.828,21.558,8,652,21,3618,6,2362,,12.91,5.289,21.937,0.395,-11.681,12.051
+meeting,BBSRC,all funded,any number of authors (main),main,True,False,any,701,42,18455,129,17,1155,0,385,14.337,5.821,24.042,12.981,3.312,22.942,8,652,22,3618,7,2362,,12.37,4.718,21.478,1.967,-9.974,13.498
+meeting,BBSRC,all funded,any number of authors (main),main,True,False,collab,701,42,18455,182,19,1155,4,385,1.781,-15.485,16.625,5.912,-11.369,21.543,10,652,25,3618,16,2362,,1.155,-15.617,14.735,0.626,-11.23,13.317
+meeting,BBSRC,all funded,any number of authors (main),main,False,True,coi,701,42,18455,116,15,1155,0,385,13.801,4.785,24.178,11.691,2.037,21.586,8,652,21,3618,6,2362,,12.023,3.716,21.374,1.778,-10.45,13.807
+meeting,BBSRC,all funded,any number of authors (main),main,False,True,any,701,42,18455,129,17,1155,0,385,13.868,4.211,24.675,12.504,2.366,23.172,8,652,22,3618,7,2362,,11.179,2.849,20.809,2.689,-9.259,14.791
+meeting,BBSRC,all funded,any number of authors (main),main,False,True,collab,701,42,18455,182,19,1155,4,385,-1.774,-18.182,12.814,4.973,-9.237,19.424,10,652,25,3618,16,2362,,-1.533,-19.359,12.671,-0.241,-12.237,12.495
+meeting,BBSRC,all funded,any number of authors (main),main,True,True,coi,701,42,18455,116,15,1155,0,385,13.691,4.798,23.874,11.681,2.029,21.566,8,652,21,3618,6,2362,,12.134,4.208,21.383,1.557,-10.432,13.228
+meeting,BBSRC,all funded,any number of authors (main),main,True,True,any,701,42,18455,129,17,1155,0,385,13.776,4.121,24.483,12.561,2.621,23.201,8,652,22,3618,7,2362,,11.314,3.223,20.739,2.462,-9.304,14.525
+meeting,BBSRC,all funded,any number of authors (main),main,True,True,collab,701,42,18455,182,19,1155,4,385,-2.028,-18.056,12.36,4.909,-9.346,19.258,10,652,25,3618,16,2362,,-1.574,-18.819,12.141,-0.454,-12.103,12.156
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,coi,199,42,5239,116,15,322,0,119,50.668,22.234,80.696,39.576,7.594,72.925,8,175,21,1021,6,678,,50.482,24.058,81.959,0.186,-43.788,41.159
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,any,199,42,5239,118,15,322,0,119,50.328,21.867,80.404,37.93,5.025,71.735,8,175,22,1021,6,678,,49.767,23.169,81.949,0.561,-43.578,41.619
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,collab,199,42,5239,72,9,322,3,119,3.329,-40.065,45.004,4.228,-42.063,51.035,3,175,12,1021,8,678,,-5.61,-46.754,29.993,8.939,-22.024,43.042
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,coi,199,42,5239,116,15,322,0,119,46.434,18.621,76.649,42.359,10.802,75.254,8,175,21,1021,6,678,,45.847,18.041,77.882,0.587,-42.459,41.207
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,any,199,42,5239,118,15,322,0,119,46.116,18.137,76.317,40.94,9.35,73.689,8,175,22,1021,6,678,,45.122,16.962,77.376,0.994,-41.951,41.311
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,collab,199,42,5239,72,9,322,3,119,0.368,-42.319,40.913,7.384,-37.85,52.002,3,175,12,1021,8,678,,-9.188,-49.253,25.004,9.557,-20.51,42.699
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,coi,199,42,5239,116,15,322,0,119,47.926,16.158,81.937,42.085,6.294,77.633,8,175,21,1021,6,678,,42.457,10.352,77.89,5.468,-39.282,48.554
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,any,199,42,5239,118,15,322,0,119,47.619,15.249,81.999,39.999,4.268,76.257,8,175,22,1021,6,678,,42.033,9.853,77.879,5.585,-39.409,48.555
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,collab,199,42,5239,72,9,322,3,119,-3.195,-41.983,33.992,11.939,-28.534,54.72,3,175,12,1021,8,678,,-17.99,-56.751,16.893,14.795,-17.312,46.901
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,coi,199,42,5239,116,15,322,0,119,47.414,16.284,80.92,41.741,6.094,76.238,8,175,21,1021,6,678,,40.893,10.307,74.38,6.521,-37.313,48.986
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,any,199,42,5239,118,15,322,0,119,47.176,15.326,80.684,39.689,3.834,75.224,8,175,22,1021,6,678,,40.629,9.941,73.975,6.548,-37.484,48.333
+meeting,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,collab,199,42,5239,72,9,322,3,119,-2.225,-41.41,34.853,13.264,-26.738,55.305,3,175,12,1021,8,678,,-18.357,-56.583,16.673,16.132,-15.567,46.537
+meeting,MRC,all funded,any number of authors (main),main,False,False,coi,176,16,3608,50,11,391,2,54,-10.554,-76.843,34.567,-4.551,-77.211,55.461,0,28,12,1241,3,192,,-38.415,-103.786,2.108,27.861,12.303,42.681
+meeting,MRC,all funded,any number of authors (main),main,False,False,any,176,16,3608,61,14,391,2,54,-4.958,-71.291,42.055,4.388,-63.349,62.225,0,28,13,1241,4,192,,-39.853,-103.497,0.67,34.896,14.428,58.357
+meeting,MRC,all funded,any number of authors (main),main,False,False,collab,176,16,3608,64,9,391,1,54,1.239,-24.595,25.128,18.227,-12.737,73.016,0,28,13,1241,5,192,,-14.756,-54.03,12.434,15.995,-3.146,43.965
+meeting,MRC,all funded,any number of authors (main),main,True,False,coi,176,16,3608,50,11,391,2,54,-9.835,-71.018,37.572,1.41,-66.31,60.887,0,28,12,1241,3,192,,-31.36,-93.131,9.782,21.525,5.571,40.467
+meeting,MRC,all funded,any number of authors (main),main,True,False,any,176,16,3608,61,14,391,2,54,-2.427,-64.393,48.745,11.64,-52.338,70.294,0,28,13,1241,4,192,,-30.457,-88.528,10.564,28.03,6.967,53.941
+meeting,MRC,all funded,any number of authors (main),main,True,False,collab,176,16,3608,64,9,391,1,54,5.025,-23.569,30.317,24.379,-10.739,78.097,0,28,13,1241,5,192,,-1.177,-39.653,30.195,6.202,-13.394,32.738
+meeting,MRC,all funded,any number of authors (main),main,False,True,coi,176,16,3608,50,11,391,2,54,-1.414,-60.055,57.091,-9.029,-80.025,55.607,0,28,12,1241,3,192,,-33.103,-93.079,19.206,31.69,8.594,65.904
+meeting,MRC,all funded,any number of authors (main),main,False,True,any,176,16,3608,61,14,391,2,54,18.077,-39.309,78.424,9.168,-57.804,71.312,0,28,13,1241,4,192,,-24.877,-83.224,25.209,42.953,14.336,87.293
+meeting,MRC,all funded,any number of authors (main),main,False,True,collab,176,16,3608,64,9,391,1,54,45.168,-19.381,152.282,41.864,0.101,101.848,0,28,13,1241,5,192,,39.443,-58.733,168.306,5.724,-30.516,62.141
+meeting,MRC,all funded,any number of authors (main),main,True,True,coi,176,16,3608,50,11,391,2,54,-13.756,-80.533,52.084,-8.417,-80.247,56.762,0,28,12,1241,3,192,,-45.426,-115.972,19.176,31.67,8.952,62.894
+meeting,MRC,all funded,any number of authors (main),main,True,True,any,176,16,3608,61,14,391,2,54,5.869,-61.627,77.902,10.273,-57.099,73.712,0,28,13,1241,4,192,,-36.374,-101.544,27.259,42.244,14.419,81.261
+meeting,MRC,all funded,any number of authors (main),main,True,True,collab,176,16,3608,64,9,391,1,54,62.392,-0.677,169.343,43.512,-0.081,103.582,0,28,13,1241,5,192,,55.232,-43.637,186.557,7.16,-28.223,59.589
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,coi,66,16,1322,50,11,141,2,23,-18.475,-190.797,94.801,-2.567,-192.056,145.251,0,10,12,460,3,70,,-97.113,-265.084,-0.0,78.638,29.98,143.106
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,any,66,16,1322,52,11,141,2,23,-16.833,-187.746,95.9,13.627,-161.776,153.099,0,10,12,460,4,70,,-94.684,-263.523,1.821,77.851,28.099,142.498
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,collab,66,16,1322,32,3,141,1,23,-23.081,-69.256,27.177,20.868,-42.496,137.058,0,10,7,460,4,70,,-44.276,-133.045,23.305,21.195,-13.526,90.388
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,coi,66,16,1322,50,11,141,2,23,-16.174,-176.077,101.347,16.686,-156.583,153.873,0,10,12,460,3,70,,-74.708,-228.579,17.629,58.535,16.711,111.874
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,any,66,16,1322,52,11,141,2,23,-14.317,-173.344,103.509,34.836,-127.732,163.492,0,10,12,460,4,70,,-70.398,-220.5,23.0,56.081,14.494,109.511
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,collab,66,16,1322,32,3,141,1,23,-11.671,-67.813,51.082,37.621,-34.836,134.752,0,10,7,460,4,70,,-18.308,-100.405,64.856,6.637,-32.318,64.565
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,coi,66,16,1322,50,11,141,2,23,-25.564,-215.517,155.282,-55.245,-246.464,110.51,0,10,12,460,3,70,,-104.21,-289.58,58.429,78.646,-3.19,193.724
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,any,66,16,1322,52,11,141,2,23,0.933,-172.022,176.737,-9.018,-184.961,136.929,0,10,12,460,4,70,,-76.014,-234.437,79.779,76.946,-9.446,192.678
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,collab,66,16,1322,32,3,141,1,23,51.934,-105.745,286.192,13.278,-47.881,82.51,0,10,7,460,4,70,,80.438,-112.462,343.803,-28.504,-77.68,61.712
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,coi,66,16,1322,50,11,141,2,23,-64.681,-261.42,126.459,-67.604,-273.004,105.349,0,10,12,460,3,70,,-134.228,-323.022,58.166,69.548,-1.415,158.898
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,any,66,16,1322,52,11,141,2,23,-44.845,-225.116,134.654,-22.32,-195.294,121.744,0,10,12,460,4,70,,-114.369,-276.739,69.056,69.523,-3.71,158.663
+meeting,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,collab,66,16,1322,32,3,141,1,23,90.062,-65.936,338.887,20.632,-44.99,91.407,0,10,7,460,4,70,,120.849,-66.311,402.099,-30.787,-85.782,58.928
+meeting,pooled,all funded,any number of authors (main),main,False,False,coi,877,58,22063,166,26,1546,2,439,12.971,2.889,23.057,11.012,0.018,21.872,8,680,33,4859,9,2554,,9.657,-0.888,19.923,3.315,-7.39,14.233
+meeting,pooled,all funded,any number of authors (main),main,False,False,any,877,58,22063,190,31,1546,2,439,15.039,4.503,25.592,13.515,2.381,25.265,8,680,35,4859,11,2554,,9.215,-1.414,19.466,5.824,-5.078,17.72
+meeting,pooled,all funded,any number of authors (main),main,False,False,collab,877,58,22063,246,28,1546,5,439,4.133,-10.612,17.344,6.294,-8.999,20.654,10,680,38,4859,21,2554,,3.607,-11.56,16.903,0.526,-10.459,11.996
+meeting,pooled,all funded,any number of authors (main),main,True,False,coi,877,58,22063,166,26,1546,2,439,11.804,2.106,21.914,12.156,1.569,23.038,8,680,33,4859,9,2554,,8.538,-1.732,18.835,3.266,-7.341,14.389
+meeting,pooled,all funded,any number of authors (main),main,True,False,any,877,58,22063,190,31,1546,2,439,13.926,3.471,24.781,14.791,4.056,26.653,8,680,35,4859,11,2554,,8.418,-1.782,19.038,5.507,-5.283,17.242
+meeting,pooled,all funded,any number of authors (main),main,True,False,collab,877,58,22063,246,28,1546,5,439,1.545,-12.551,14.334,7.575,-6.865,21.273,10,680,38,4859,21,2554,,1.705,-12.979,14.903,-0.16,-10.774,10.235
+meeting,pooled,all funded,any number of authors (main),main,False,True,coi,877,58,22063,166,26,1546,2,439,13.488,3.446,23.98,11.116,0.439,22.276,8,680,33,4859,9,2554,,8.293,-2.429,18.406,5.195,-5.43,16.58
+meeting,pooled,all funded,any number of authors (main),main,False,True,any,877,58,22063,190,31,1546,2,439,15.769,5.362,27.223,14.214,3.102,26.039,8,680,35,4859,11,2554,,8.67,-1.629,18.817,7.099,-3.808,18.958
+meeting,pooled,all funded,any number of authors (main),main,False,True,collab,877,58,22063,246,28,1546,5,439,1.125,-13.928,14.617,8.948,-4.533,22.09,10,680,38,4859,21,2554,,1.696,-14.801,16.171,-0.572,-11.878,11.307
+meeting,pooled,all funded,any number of authors (main),main,True,True,coi,877,58,22063,166,26,1546,2,439,13.21,2.981,23.823,11.181,0.437,22.386,8,680,33,4859,9,2554,,8.344,-1.975,18.643,4.866,-5.735,16.096
+meeting,pooled,all funded,any number of authors (main),main,True,True,any,877,58,22063,190,31,1546,2,439,15.542,4.778,26.817,14.437,2.906,26.315,8,680,35,4859,11,2554,,8.775,-1.313,19.194,6.767,-4.157,18.404
+meeting,pooled,all funded,any number of authors (main),main,True,True,collab,877,58,22063,246,28,1546,5,439,1.232,-13.485,14.763,8.653,-4.571,21.577,10,680,38,4859,21,2554,,1.899,-14.174,15.817,-0.667,-11.986,10.919
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,coi,265,58,6561,166,26,463,2,142,42.212,9.777,74.269,35.379,-0.801,71.611,8,185,33,1481,9,748,,33.088,-2.678,66.831,9.125,-27.843,49.06
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,any,265,58,6561,170,26,463,2,142,42.043,9.552,74.17,36.086,1.899,72.337,8,185,34,1481,10,748,,32.864,-2.713,67.025,9.179,-27.842,48.404
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,collab,265,58,6561,104,12,463,4,142,-3.445,-35.871,29.905,2.882,-33.563,40.443,3,185,19,1481,12,748,,-8.533,-42.981,22.473,5.088,-23.4,32.979
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,coi,265,58,6561,166,26,463,2,142,39.904,8.558,72.96,41.186,8.058,75.608,8,185,33,1481,9,748,,31.025,-4.736,65.882,8.88,-28.438,48.174
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,any,265,58,6561,170,26,463,2,142,39.812,8.868,72.709,42.417,9.559,76.244,8,185,34,1481,10,748,,30.941,-4.021,66.209,8.872,-28.757,48.224
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,collab,265,58,6561,104,12,463,4,142,-5.231,-36.756,26.817,7.066,-28.221,43.184,3,185,19,1481,12,748,,-8.767,-41.001,21.689,3.537,-24.625,32.18
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,coi,265,58,6561,166,26,463,2,142,42.187,9.369,76.81,34.443,-1.295,72.288,8,185,33,1481,9,748,,27.137,-11.153,64.364,15.05,-23.425,57.212
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,any,265,58,6561,170,26,463,2,142,44.361,12.716,79.156,37.103,1.452,74.243,8,185,34,1481,10,748,,29.187,-8.296,65.582,15.175,-23.482,57.173
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,collab,265,58,6561,104,12,463,4,142,-11.673,-43.816,19.201,5.585,-29.199,39.866,3,185,19,1481,12,748,,-17.443,-52.234,13.588,5.77,-22.874,35.11
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,coi,265,58,6561,166,26,463,2,142,40.182,7.211,74.351,32.673,-4.169,70.733,8,185,33,1481,9,748,,25.414,-11.806,61.267,14.768,-22.822,55.614
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,any,265,58,6561,170,26,463,2,142,42.36,10.8,76.541,35.511,0.011,71.97,8,185,34,1481,10,748,,27.26,-8.755,62.849,15.101,-22.382,55.49
+meeting,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,collab,265,58,6561,104,12,463,4,142,-9.37,-41.887,22.061,7.186,-27.148,41.769,3,185,19,1481,12,748,,-16.52,-51.775,13.84,7.15,-20.377,35.373
+meeting,BBSRC,all funded,at most 20 authors,main,False,False,coi,702,42,18500,117,15,1164,0,387,15.099,7.355,23.935,11.911,2.626,21.637,8,655,21,3624,6,2363,,14.766,7.541,23.759,0.334,-11.545,11.785
+meeting,BBSRC,all funded,at most 20 authors,main,False,False,any,702,42,18500,130,17,1164,0,387,16.192,8.142,25.304,12.794,3.408,22.685,8,655,22,3624,7,2363,,14.29,6.963,23.152,1.902,-9.827,13.217
+meeting,BBSRC,all funded,at most 20 authors,main,False,False,collab,702,42,18500,183,20,1164,4,387,5.736,-12.22,20.727,5.752,-12.815,22.55,10,655,25,3624,16,2363,,4.569,-13.031,18.88,1.168,-10.884,13.856
+meeting,BBSRC,all funded,at most 20 authors,main,True,False,coi,702,42,18500,117,15,1164,0,387,13.42,5.304,22.699,12.27,3.095,21.774,8,655,21,3624,6,2363,,12.992,5.44,21.892,0.429,-11.603,11.986
+meeting,BBSRC,all funded,at most 20 authors,main,True,False,any,702,42,18500,130,17,1164,0,387,14.443,6.1,24.057,13.199,3.676,23.08,8,655,22,3624,7,2363,,12.452,4.863,21.478,1.991,-9.879,13.482
+meeting,BBSRC,all funded,at most 20 authors,main,True,False,collab,702,42,18500,183,20,1164,4,387,2.584,-14.758,17.352,6.667,-10.778,22.512,10,655,25,3624,16,2363,,1.194,-15.497,14.854,1.39,-10.491,14.042
+meeting,BBSRC,all funded,at most 20 authors,main,False,True,coi,702,42,18500,117,15,1164,0,387,14.061,5.114,24.303,11.893,2.365,21.663,8,655,21,3624,6,2363,,12.173,3.829,21.54,1.888,-10.274,13.782
+meeting,BBSRC,all funded,at most 20 authors,main,False,True,any,702,42,18500,130,17,1164,0,387,14.117,4.558,24.75,12.698,2.669,23.3,8,655,22,3624,7,2363,,11.336,2.971,20.983,2.782,-9.178,14.697
+meeting,BBSRC,all funded,at most 20 authors,main,False,True,collab,702,42,18500,183,20,1164,4,387,-1.166,-17.695,13.6,5.65,-9.037,19.827,10,655,25,3624,16,2363,,-1.484,-19.26,12.753,0.318,-11.84,12.879
+meeting,BBSRC,all funded,at most 20 authors,main,True,True,coi,702,42,18500,117,15,1164,0,387,13.961,5.134,24.062,11.889,2.258,21.694,8,655,21,3624,6,2363,,12.275,4.396,21.415,1.686,-10.182,13.287
+meeting,BBSRC,all funded,at most 20 authors,main,True,True,any,702,42,18500,130,17,1164,0,387,14.032,4.511,24.584,12.759,2.842,23.297,8,655,22,3624,7,2363,,11.459,3.332,20.703,2.573,-9.049,14.395
+meeting,BBSRC,all funded,at most 20 authors,main,True,True,collab,702,42,18500,183,20,1164,4,387,-1.378,-17.689,13.221,5.605,-8.767,19.703,10,655,25,3624,16,2363,,-1.494,-18.759,12.199,0.117,-11.794,12.665
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,coi,200,42,5268,117,15,327,0,121,50.523,22.371,80.109,39.636,7.719,72.617,8,176,21,1026,6,678,,50.408,24.183,81.526,0.116,-43.556,40.874
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,any,200,42,5268,119,15,327,0,121,50.189,22.103,79.824,37.999,5.884,71.271,8,176,22,1026,6,678,,49.698,23.349,81.419,0.491,-43.171,41.159
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,collab,200,42,5268,72,9,327,3,121,3.326,-39.284,44.52,4.229,-41.198,50.126,3,176,12,1026,8,678,,-5.423,-45.323,29.812,8.749,-21.859,42.726
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,coi,200,42,5268,117,15,327,0,121,46.065,18.931,75.945,42.335,11.398,74.624,8,176,21,1026,6,678,,45.415,17.492,77.061,0.65,-41.8,41.191
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,any,200,42,5268,119,15,327,0,121,45.742,18.237,75.505,40.915,9.963,73.401,8,176,22,1026,6,678,,44.675,16.565,76.415,1.067,-41.489,41.127
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,collab,200,42,5268,72,9,327,3,121,0.253,-41.85,40.319,7.238,-37.499,51.54,3,176,12,1026,8,678,,-9.205,-48.759,24.402,9.458,-20.132,42.059
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,coi,200,42,5268,117,15,327,0,121,48.152,16.591,81.506,42.093,6.787,77.538,8,176,21,1026,6,678,,42.718,10.766,78.104,5.433,-38.815,47.782
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,any,200,42,5268,119,15,327,0,121,47.834,15.808,81.738,40.005,4.638,75.657,8,176,22,1026,6,678,,42.284,10.355,77.863,5.549,-38.987,47.991
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,collab,200,42,5268,72,9,327,3,121,-3.645,-41.844,32.824,11.535,-28.092,54.076,3,176,12,1026,8,678,,-17.871,-55.92,16.569,14.226,-17.287,45.645
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,coi,200,42,5268,117,15,327,0,121,47.569,16.963,80.525,41.695,6.534,75.999,8,176,21,1026,6,678,,41.049,10.665,74.359,6.519,-36.729,48.061
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,any,200,42,5268,119,15,327,0,121,47.321,15.943,79.969,39.644,3.872,74.758,8,176,22,1026,6,678,,40.777,10.164,74.144,6.544,-36.924,47.9
+meeting,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,collab,200,42,5268,72,9,327,3,121,-2.82,-41.355,33.627,12.73,-26.545,54.45,3,176,12,1026,8,678,,-18.365,-55.716,16.174,15.544,-15.52,45.786
+meeting,MRC,all funded,at most 20 authors,main,False,False,coi,176,16,3641,55,13,399,3,56,-22.794,-91.838,27.314,-16.99,-88.605,45.894,0,29,12,1249,3,192,,-58.947,-132.757,-7.803,36.152,16.938,55.655
+meeting,MRC,all funded,at most 20 authors,main,False,False,any,176,16,3641,66,16,399,3,56,-17.931,-87.506,33.943,-8.674,-78.741,52.589,0,29,13,1249,4,192,,-62.674,-138.269,-10.489,44.742,20.261,72.463
+meeting,MRC,all funded,at most 20 authors,main,False,False,collab,176,16,3641,65,10,399,1,56,5.445,-19.484,28.243,22.466,-10.483,80.673,0,29,13,1249,5,192,,-12.17,-49.752,13.883,17.615,-0.37,43.439
+meeting,MRC,all funded,at most 20 authors,main,True,False,coi,176,16,3641,55,13,399,3,56,-22.247,-86.092,27.096,-12.37,-81.212,48.767,0,29,12,1249,3,192,,-51.478,-119.836,-1.88,29.231,9.113,51.658
+meeting,MRC,all funded,at most 20 authors,main,True,False,any,176,16,3641,66,16,399,3,56,-15.898,-81.721,36.732,-2.663,-68.315,55.498,0,29,13,1249,4,192,,-53.24,-122.298,-2.193,37.341,12.324,65.988
+meeting,MRC,all funded,at most 20 authors,main,True,False,collab,176,16,3641,65,10,399,1,56,8.244,-19.788,32.396,27.751,-8.333,85.193,0,29,13,1249,5,192,,0.957,-34.967,31.905,7.287,-11.627,32.016
+meeting,MRC,all funded,at most 20 authors,main,False,True,coi,176,16,3641,55,13,399,3,56,-11.7,-68.856,48.813,-21.866,-91.126,49.235,0,29,12,1249,3,192,,-50.856,-116.669,4.045,39.156,12.272,75.493
+meeting,MRC,all funded,at most 20 authors,main,False,True,any,176,16,3641,66,16,399,3,56,6.866,-51.594,71.844,-4.186,-72.265,66.823,0,29,13,1249,4,192,,-45.419,-110.349,10.063,52.285,21.063,96.582
+meeting,MRC,all funded,at most 20 authors,main,False,True,collab,176,16,3641,65,10,399,1,56,48.246,-17.22,156.185,45.263,2.566,107.151,0,29,13,1249,5,192,,40.544,-55.455,167.727,7.703,-27.317,61.66
+meeting,MRC,all funded,at most 20 authors,main,True,True,coi,176,16,3641,55,13,399,3,56,-17.957,-88.554,53.419,-21.625,-94.075,50.607,0,29,12,1249,3,192,,-57.794,-133.315,10.72,39.837,12.683,71.564
+meeting,MRC,all funded,at most 20 authors,main,True,True,any,176,16,3641,66,16,399,3,56,2.322,-69.616,76.81,-3.65,-74.944,67.768,0,29,13,1249,4,192,,-49.428,-120.63,18.536,51.75,20.362,91.453
+meeting,MRC,all funded,at most 20 authors,main,True,True,collab,176,16,3641,65,10,399,1,56,64.528,-1.044,175.949,46.664,1.883,109.501,0,29,13,1249,5,192,,55.024,-41.367,188.274,9.504,-24.441,58.628
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,coi,66,16,1346,55,13,145,3,25,-41.551,-210.509,76.578,-26.376,-212.004,121.822,0,11,12,467,3,70,,-140.512,-327.911,-17.692,98.96,41.788,168.662
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,any,66,16,1346,57,13,145,3,25,-40.575,-210.542,79.256,-10.823,-188.649,127.801,0,11,12,467,4,70,,-144.461,-341.92,-16.274,103.886,41.3,182.384
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,collab,66,16,1346,33,4,145,1,25,-10.713,-57.251,36.182,33.338,-36.231,155.841,0,11,7,467,4,70,,-35.613,-118.598,25.777,24.899,-6.824,87.133
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,coi,66,16,1346,55,13,145,3,25,-40.256,-202.333,73.935,-9.852,-184.691,121.172,0,11,12,467,3,70,,-116.947,-288.993,-2.238,76.691,24.186,138.957
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,any,66,16,1346,57,13,145,3,25,-39.029,-199.869,75.595,7.798,-155.225,131.926,0,11,12,467,4,70,,-118.663,-296.024,-0.0,79.634,23.254,150.363
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,collab,66,16,1346,33,4,145,1,25,-1.764,-54.466,56.212,46.771,-29.082,150.644,0,11,7,467,4,70,,-10.538,-85.694,67.759,8.773,-28.427,57.107
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,coi,66,16,1346,55,13,145,3,25,-42.889,-219.686,134.924,-78.054,-252.87,92.684,0,11,12,467,3,70,,-136.56,-311.726,26.065,93.672,16.119,197.914
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,any,66,16,1346,57,13,145,3,25,-17.688,-184.976,164.148,-33.075,-192.378,129.125,0,11,12,467,4,70,,-115.286,-277.669,40.46,97.598,17.775,203.767
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,collab,66,16,1346,33,4,145,1,25,63.735,-97.696,304.869,26.44,-45.267,103.508,0,11,7,467,4,70,,85.906,-104.809,350.954,-22.171,-68.698,54.781
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,coi,66,16,1346,55,13,145,3,25,-61.64,-258.238,134.206,-86.322,-274.533,88.418,0,11,12,467,3,70,,-149.943,-339.821,41.315,88.303,15.771,179.733
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,any,66,16,1346,57,13,145,3,25,-37.263,-216.844,153.963,-41.408,-201.406,115.837,0,11,12,467,4,70,,-130.584,-302.541,50.979,93.321,17.889,187.565
+meeting,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,collab,66,16,1346,33,4,145,1,25,101.617,-55.201,361.965,35.286,-37.037,112.311,0,11,7,467,4,70,,123.923,-59.198,410.001,-22.306,-72.658,51.851
+meeting,pooled,all funded,at most 20 authors,main,False,False,coi,878,58,22141,172,28,1563,3,443,11.887,0.848,21.892,10.196,-1.137,20.912,8,684,33,4873,9,2555,,7.392,-4.752,18.244,4.495,-6.655,15.871
+meeting,pooled,all funded,at most 20 authors,main,False,False,any,878,58,22141,196,33,1563,3,443,13.775,2.391,24.575,12.486,0.748,24.303,8,684,35,4873,11,2555,,6.858,-5.173,17.707,6.916,-4.175,18.991
+meeting,pooled,all funded,at most 20 authors,main,False,False,collab,878,58,22141,248,30,1563,5,443,5.534,-9.226,19.006,7.695,-7.777,22.629,10,684,38,4873,21,2555,,3.912,-11.182,17.168,1.622,-9.472,13.113
+meeting,pooled,all funded,at most 20 authors,main,True,False,coi,878,58,22141,172,28,1563,3,443,10.683,0.168,20.793,11.244,0.394,22.165,8,684,33,4873,9,2555,,6.358,-4.894,17.057,4.326,-6.866,15.579
+meeting,pooled,all funded,at most 20 authors,main,True,False,any,878,58,22141,196,33,1563,3,443,12.599,1.535,23.494,13.687,2.293,25.498,8,684,35,4873,11,2555,,6.1,-5.069,17.205,6.5,-4.56,18.394
+meeting,pooled,all funded,at most 20 authors,main,True,False,collab,878,58,22141,248,30,1563,5,443,2.829,-11.302,15.667,8.836,-5.621,22.882,10,684,38,4873,21,2555,,1.954,-12.559,14.906,0.875,-9.762,11.637
+meeting,pooled,all funded,at most 20 authors,main,False,True,coi,878,58,22141,172,28,1563,3,443,12.861,3.014,23.441,10.402,-0.851,21.675,8,684,33,4873,9,2555,,6.515,-4.411,16.848,6.346,-4.609,18.064
+meeting,pooled,all funded,at most 20 authors,main,False,True,any,878,58,22141,196,33,1563,3,443,15.072,4.439,26.477,13.408,1.558,25.763,8,684,35,4873,11,2555,,6.815,-3.859,17.2,8.257,-2.912,20.355
+meeting,pooled,all funded,at most 20 authors,main,False,True,collab,878,58,22141,248,30,1563,5,443,2.285,-12.663,16.104,10.261,-3.41,23.68,10,684,38,4873,21,2555,,1.928,-14.465,16.236,0.357,-11.186,12.255
+meeting,pooled,all funded,at most 20 authors,main,True,True,coi,878,58,22141,172,28,1563,3,443,12.616,2.292,23.046,10.257,-1.207,21.471,8,684,33,4873,9,2555,,6.65,-3.738,16.909,5.966,-4.835,17.394
+meeting,pooled,all funded,at most 20 authors,main,True,True,any,878,58,22141,196,33,1563,3,443,14.896,4.006,26.215,13.396,1.444,25.674,8,684,35,4873,11,2555,,7.035,-3.114,17.593,7.862,-3.082,19.637
+meeting,pooled,all funded,at most 20 authors,main,True,True,collab,878,58,22141,248,30,1563,5,443,2.405,-12.439,16.253,10.008,-3.531,23.396,10,684,38,4873,21,2555,,2.073,-14.111,15.836,0.332,-11.136,12.105
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,coi,266,58,6614,172,28,472,3,146,38.64,3.986,70.835,32.604,-3.826,67.841,8,187,33,1493,9,748,,25.67,-14.034,61.764,12.971,-25.454,52.888
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,any,266,58,6614,176,28,472,3,146,38.331,3.575,70.814,33.079,-2.038,68.669,8,187,34,1493,10,748,,25.08,-15.364,61.427,13.251,-25.168,52.885
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,collab,266,58,6614,105,13,472,4,146,-0.624,-32.876,32.231,5.848,-30.449,43.899,3,187,19,1493,12,748,,-7.436,-40.559,23.275,6.812,-21.351,34.019
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,coi,266,58,6614,172,28,472,3,146,35.89,2.974,67.459,37.737,3.202,71.682,8,187,33,1493,9,748,,23.8,-14.137,59.895,12.089,-25.48,51.781
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,any,266,58,6614,176,28,472,3,146,35.678,2.226,67.126,38.78,5.04,71.845,8,187,34,1493,10,748,,23.35,-14.78,59.413,12.328,-25.78,51.427
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,collab,266,58,6614,105,13,472,4,146,-2.706,-33.703,29.31,9.532,-25.463,45.631,3,187,19,1493,12,748,,-7.777,-39.415,21.782,5.071,-22.147,32.295
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,coi,266,58,6614,172,28,472,3,146,40.97,8.736,74.904,32.737,-3.82,70.32,8,187,33,1493,9,748,,22.853,-14.672,59.463,18.117,-19.521,59.595
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,any,266,58,6614,176,28,472,3,146,43.202,11.462,77.354,35.395,-0.512,73.045,8,187,34,1493,10,748,,24.57,-12.221,61.239,18.632,-19.352,60.185
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,collab,266,58,6614,105,13,472,4,146,-9.645,-41.189,20.439,7.944,-26.058,42.286,3,187,19,1493,12,748,,-16.743,-50.998,14.196,7.098,-21.74,35.908
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,coi,266,58,6614,172,28,472,3,146,39.089,6.383,71.807,30.465,-6.345,66.966,8,187,33,1493,9,748,,21.714,-15.442,57.373,17.375,-19.632,57.586
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,any,266,58,6614,176,28,472,3,146,41.489,9.162,75.025,33.338,-2.294,69.946,8,187,34,1493,10,748,,23.42,-13.032,58.208,18.069,-19.21,58.138
+meeting,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,collab,266,58,6614,105,13,472,4,146,-7.239,-39.116,23.782,9.83,-23.917,43.918,3,187,19,1493,12,748,,-15.994,-50.426,13.843,8.755,-18.365,36.264
+page,BBSRC,all funded,any number of authors (main),main,False,False,coi,278,18,7106,47,14,875,0,157,18.365,10.864,26.391,15.122,4.83,24.882,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,False,False,any,278,18,7106,52,14,875,0,157,19.467,11.406,27.921,15.7,5.018,25.917,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,False,False,collab,278,18,7106,92,20,875,3,157,6.866,-11.585,23.27,19.734,-2.347,39.623,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,False,coi,278,18,7106,47,14,875,0,157,18.008,10.985,26.04,11.911,2.675,21.624,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,False,any,278,18,7106,52,14,875,0,157,19.1,11.464,27.55,12.374,2.808,22.324,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,False,collab,278,18,7106,92,20,875,3,157,7.214,-12.235,24.217,15.983,-4.76,34.096,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,False,True,coi,278,18,7106,47,14,875,0,157,24.695,10.31,40.856,13.617,0.831,24.399,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,False,True,any,278,18,7106,52,14,875,0,157,30.745,14.145,48.819,14.274,0.297,25.883,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,False,True,collab,278,18,7106,92,20,875,3,157,15.534,-5.171,33.546,21.481,-0.102,41.318,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,True,coi,278,18,7106,47,14,875,0,157,24.246,5.821,42.151,14.603,0.6,25.88,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,True,any,278,18,7106,52,14,875,0,157,29.365,7.845,47.804,14.15,-0.79,26.235,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),main,True,True,collab,278,18,7106,92,20,875,3,157,13.084,-10.986,32.803,21.164,0.359,42.359,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,coi,75,18,1900,47,14,248,0,51,60.078,33.997,90.158,47.783,13.545,86.855,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,any,75,18,1900,48,14,248,0,51,60.106,33.964,90.158,47.593,13.543,86.853,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,False,collab,75,18,1900,34,10,248,1,51,24.804,-10.964,56.119,25.239,-0.246,53.52,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,coi,75,18,1900,47,14,248,0,51,51.964,28.39,87.285,31.335,1.396,73.168,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,any,75,18,1900,48,14,248,0,51,52.374,28.734,87.298,31.531,1.145,73.391,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,False,collab,75,18,1900,34,10,248,1,51,18.455,-13.788,50.684,15.753,-7.128,43.537,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,coi,75,18,1900,47,14,248,0,51,58.004,18.644,95.656,25.625,-9.706,68.763,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,any,75,18,1900,48,14,248,0,51,58.157,17.164,97.555,21.133,-19.46,67.114,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,False,True,collab,75,18,1900,34,10,248,1,51,30.284,-8.619,70.602,15.02,-12.219,37.611,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,coi,75,18,1900,47,14,248,0,51,56.853,-0.771,113.755,30.483,-10.053,82.48,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,any,75,18,1900,48,14,248,0,51,57.208,-1.565,115.19,25.859,-20.225,79.548,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,any number of authors (main),main,True,True,collab,75,18,1900,34,10,248,1,51,27.165,-6.96,71.317,15.192,-10.206,38.893,0,0,8,469,3,131,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,False,coi,155,14,3205,38,9,386,0,31,21.067,7.244,36.381,19.364,-1.721,47.912,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,False,any,155,14,3205,49,12,386,0,31,26.802,9.278,46.639,30.007,3.606,65.311,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,False,collab,155,14,3205,64,11,386,1,31,-11.995,-68.233,31.088,-0.683,-36.887,41.121,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,False,coi,155,14,3205,38,9,386,0,31,22.067,4.153,42.06,23.466,0.585,56.222,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,False,any,155,14,3205,49,12,386,0,31,28.34,5.152,53.054,35.066,4.003,73.786,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,False,collab,155,14,3205,64,11,386,1,31,-15.306,-59.354,23.813,2.502,-28.005,48.332,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,True,coi,155,14,3205,38,9,386,0,31,11.248,-3.817,30.721,19.165,-4.341,57.429,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,True,any,155,14,3205,49,12,386,0,31,15.261,-3.957,39.057,29.996,0.288,71.2,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,False,True,collab,155,14,3205,64,11,386,1,31,-5.641,-47.322,43.152,14.183,-20.092,68.23,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,True,coi,155,14,3205,38,9,386,0,31,17.193,-0.164,40.203,20.417,-5.599,63.03,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,True,any,155,14,3205,49,12,386,0,31,21.593,0.509,49.082,31.018,-1.418,74.669,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),main,True,True,collab,155,14,3205,64,11,386,1,31,-5.265,-39.523,48.137,19.062,-17.654,79.942,0,0,17,1315,4,164,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,coi,53,14,1093,38,9,137,0,11,59.994,22.137,115.738,55.384,-1.504,149.692,0,0,15,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,any,53,14,1093,40,9,137,0,11,63.452,25.616,118.521,75.83,13.008,170.171,0,0,15,446,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,False,collab,53,14,1093,23,3,137,1,11,-74.596,-254.51,21.185,-51.475,-191.667,49.152,0,0,5,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,coi,53,14,1093,38,9,137,0,11,72.452,26.7,139.884,81.178,17.568,186.568,0,0,15,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,any,53,14,1093,40,9,137,0,11,77.473,31.529,144.655,103.822,33.788,207.225,0,0,15,446,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,False,collab,53,14,1093,23,3,137,1,11,-68.604,-235.156,33.426,-38.828,-169.909,62.648,0,0,5,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,coi,53,14,1093,38,9,137,0,11,64.752,-5.059,142.205,91.079,1.574,227.963,0,0,15,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,any,53,14,1093,40,9,137,0,11,78.547,-0.198,161.509,121.51,18.61,253.401,0,0,15,446,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,False,True,collab,53,14,1093,23,3,137,1,11,-111.634,-307.858,7.783,-93.063,-201.857,-23.976,0,0,5,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,coi,53,14,1093,38,9,137,0,11,84.604,10.367,174.29,97.35,6.717,253.477,0,0,15,446,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,any,53,14,1093,40,9,137,0,11,95.737,13.307,187.751,124.711,18.19,271.378,0,0,15,446,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,any number of authors (main),main,True,True,collab,53,14,1093,23,3,137,1,11,-108.016,-250.994,-0.18,-84.497,-156.867,-17.438,0,0,5,446,2,60,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,False,coi,433,32,10311,85,23,1261,0,188,19.054,12.458,26.562,16.167,7.056,26.878,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,False,any,433,32,10311,101,26,1261,0,188,21.383,13.731,30.158,19.739,8.957,32.521,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,False,collab,433,32,10311,156,31,1261,4,188,3.224,-14.425,18.965,16.613,-0.871,33.318,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,False,coi,433,32,10311,85,23,1261,0,188,18.968,12.271,26.932,14.883,6.322,26.238,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,False,any,433,32,10311,101,26,1261,0,188,21.186,13.213,30.531,18.522,7.999,31.962,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,False,collab,433,32,10311,156,31,1261,4,188,2.476,-14.749,18.929,14.592,-1.473,30.43,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,True,coi,433,32,10311,85,23,1261,0,188,18.595,6.582,29.983,15.217,4.12,28.142,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,True,any,433,32,10311,101,26,1261,0,188,22.874,9.261,36.268,18.664,6.326,33.237,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,False,True,collab,433,32,10311,156,31,1261,4,188,8.23,-14.334,29.927,20.536,2.721,38.171,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,True,coi,433,32,10311,85,23,1261,0,188,20.591,7.889,32.726,16.353,4.402,30.215,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,True,any,433,32,10311,101,26,1261,0,188,23.783,8.96,37.489,18.804,6.023,34.411,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),main,True,True,collab,433,32,10311,156,31,1261,4,188,5.452,-17.748,29.728,21.006,3.58,40.378,0,0,36,3168,16,658,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,coi,128,32,2993,85,23,385,0,62,59.691,38.481,86.892,49.675,21.048,90.695,0,0,25,915,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,any,128,32,2993,88,23,385,0,62,59.772,38.421,86.975,55.376,25.062,95.406,0,0,25,915,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,False,collab,128,32,2993,57,13,385,2,62,3.336,-45.718,41.236,12.806,-23.093,45.419,0,0,13,915,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,coi,128,32,2993,85,23,385,0,62,56.253,35.597,89.233,45.3,16.705,90.952,0,0,25,915,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,any,128,32,2993,88,23,385,0,62,56.943,36.135,90.078,51.793,20.387,96.957,0,0,25,915,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,False,collab,128,32,2993,57,13,385,2,62,-1.869,-46.559,37.017,7.322,-22.571,37.854,0,0,13,915,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,coi,128,32,2993,85,23,385,0,62,52.781,20.06,87.4,43.217,9.36,93.267,0,0,25,915,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,any,128,32,2993,88,23,385,0,62,52.784,17.439,89.652,46.476,7.569,98.467,0,0,25,915,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,False,True,collab,128,32,2993,57,13,385,2,62,-9.511,-79.54,35.834,-6.201,-38.228,17.123,0,0,13,915,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,coi,128,32,2993,85,23,385,0,62,58.787,20.204,101.969,47.559,7.983,107.046,0,0,25,915,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,any,128,32,2993,88,23,385,0,62,57.922,17.614,102.967,50.076,6.286,111.813,0,0,25,915,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,any number of authors (main),main,True,True,collab,128,32,2993,57,13,385,2,62,-12.78,-74.399,34.786,-4.544,-33.005,19.718,0,0,13,915,5,191,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,False,coi,278,18,7112,47,14,877,0,157,18.346,10.857,26.393,15.111,4.824,24.856,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,False,any,278,18,7112,52,14,877,0,157,19.449,11.403,27.918,15.69,5.013,25.881,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,False,collab,278,18,7112,92,20,877,3,157,6.854,-11.627,23.285,19.746,-2.328,39.565,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,False,coi,278,18,7112,47,14,877,0,157,17.994,10.991,26.018,11.905,2.709,21.622,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,False,any,278,18,7112,52,14,877,0,157,19.086,11.463,27.55,12.368,2.816,22.321,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,False,collab,278,18,7112,92,20,877,3,157,7.226,-12.212,24.257,16.012,-4.714,34.125,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,True,coi,278,18,7112,47,14,877,0,157,24.735,10.436,40.877,13.651,0.875,24.428,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,True,any,278,18,7112,52,14,877,0,157,30.787,14.225,48.826,14.31,0.318,25.887,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,False,True,collab,278,18,7112,92,20,877,3,157,15.57,-5.113,33.521,21.519,-0.101,41.309,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,True,coi,278,18,7112,47,14,877,0,157,24.288,5.899,42.213,14.634,0.65,25.873,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,True,any,278,18,7112,52,14,877,0,157,29.41,7.991,47.864,14.185,-0.737,26.256,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,at most 20 authors,main,True,True,collab,278,18,7112,92,20,877,3,157,13.133,-10.971,32.82,21.205,0.402,42.373,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,coi,75,18,1903,47,14,249,0,51,59.929,33.783,90.095,47.678,13.444,86.838,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,any,75,18,1903,48,14,249,0,51,59.958,33.748,90.095,47.488,13.334,86.554,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,False,collab,75,18,1903,34,10,249,1,51,24.723,-11.102,56.136,25.232,-0.115,53.468,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,coi,75,18,1903,47,14,249,0,51,51.883,28.519,87.126,31.314,1.558,73.152,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,any,75,18,1903,48,14,249,0,51,52.301,28.771,87.126,31.518,1.214,73.382,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,False,collab,75,18,1903,34,10,249,1,51,18.518,-13.616,50.717,15.885,-6.85,43.571,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,coi,75,18,1903,47,14,249,0,51,58.104,18.856,95.934,25.702,-9.486,68.75,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,any,75,18,1903,48,14,249,0,51,58.256,17.484,97.6,21.214,-19.288,66.762,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,False,True,collab,75,18,1903,34,10,249,1,51,30.337,-8.555,70.604,15.097,-12.104,37.707,0,0,8,469,3,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,coi,75,18,1903,47,14,249,0,51,57.019,-0.51,113.889,30.565,-9.67,82.479,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,any,75,18,1903,48,14,249,0,51,57.372,-1.175,115.256,25.947,-20.11,79.589,0,0,10,469,1,131,,,,,,,
+page,BBSRC,co-investigator elsewhere,at most 20 authors,main,True,True,collab,75,18,1903,34,10,249,1,51,27.304,-6.292,71.283,15.309,-10.165,39.105,0,0,8,469,3,131,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,False,coi,155,14,3223,38,9,395,0,31,20.309,6.886,35.067,18.59,-2.086,46.327,0,0,15,1318,2,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,False,any,155,14,3223,49,12,395,0,31,25.477,8.508,45.101,28.729,2.814,63.859,0,0,16,1318,3,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,False,collab,155,14,3223,64,11,395,1,31,-12.828,-69.68,30.537,-1.606,-38.443,39.677,0,0,17,1318,4,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,False,coi,155,14,3223,38,9,395,0,31,21.183,3.771,40.846,22.823,0.842,54.23,0,0,15,1318,2,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,False,any,155,14,3223,49,12,395,0,31,26.796,4.483,52.0,33.875,3.283,72.906,0,0,16,1318,3,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,False,collab,155,14,3223,64,11,395,1,31,-16.531,-60.879,22.676,2.626,-26.711,47.883,0,0,17,1318,4,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,True,coi,155,14,3223,38,9,395,0,31,10.416,-4.503,29.469,18.366,-4.804,55.545,0,0,15,1318,2,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,True,any,155,14,3223,49,12,395,0,31,14.212,-5.033,38.077,29.041,-0.571,69.182,0,0,16,1318,3,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,False,True,collab,155,14,3223,64,11,395,1,31,-6.35,-48.451,42.418,13.324,-20.077,67.098,0,0,17,1318,4,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,True,coi,155,14,3223,38,9,395,0,31,16.538,-1.464,40.026,20.577,-5.881,62.273,0,0,15,1318,2,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,True,any,155,14,3223,49,12,395,0,31,20.638,-0.804,48.391,31.042,-1.852,74.991,0,0,16,1318,3,164,,,,,,,
+page,MRC,all funded,at most 20 authors,main,True,True,collab,155,14,3223,64,11,395,1,31,-6.174,-40.941,46.034,18.807,-18.34,78.778,0,0,17,1318,4,164,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,coi,53,14,1101,38,9,141,0,11,57.521,21.102,108.405,52.831,-2.354,141.933,0,0,15,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,any,53,14,1101,40,9,141,0,11,61.036,24.634,112.392,73.315,11.594,163.594,0,0,15,448,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,False,collab,53,14,1101,23,3,141,1,11,-76.241,-257.338,20.772,-53.3,-194.582,48.398,0,0,5,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,coi,53,14,1101,38,9,141,0,11,69.353,25.942,134.281,79.254,18.815,180.286,0,0,15,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,any,53,14,1101,40,9,141,0,11,74.453,29.274,141.303,102.07,32.78,200.945,0,0,15,448,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,False,collab,53,14,1101,23,3,141,1,11,-70.788,-237.35,31.829,-39.287,-171.368,61.494,0,0,5,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,coi,53,14,1101,38,9,141,0,11,63.299,-6.787,139.467,89.494,1.302,221.248,0,0,15,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,any,53,14,1101,40,9,141,0,11,77.057,-1.757,158.695,119.863,17.738,247.833,0,0,15,448,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,False,True,collab,53,14,1101,23,3,141,1,11,-112.263,-311.351,8.731,-94.027,-203.738,-23.995,0,0,5,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,coi,53,14,1101,38,9,141,0,11,85.165,9.892,176.295,100.05,6.924,253.294,0,0,15,448,2,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,any,53,14,1101,40,9,141,0,11,96.143,13.084,192.482,127.378,18.831,271.555,0,0,15,448,3,60,,,,,,,
+page,MRC,co-investigator elsewhere,at most 20 authors,main,True,True,collab,53,14,1101,23,3,141,1,11,-111.38,-256.304,-4.787,-88.157,-161.432,-23.086,0,0,5,448,2,60,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,False,coi,433,32,10335,85,23,1272,0,188,18.844,12.321,26.184,15.945,7.022,26.436,0,0,25,3171,3,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,False,any,433,32,10335,101,26,1272,0,188,21.011,13.423,29.725,19.362,8.496,31.935,0,0,27,3171,4,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,False,collab,433,32,10335,156,31,1272,4,188,2.993,-14.781,18.858,16.369,-1.12,32.911,0,0,36,3171,16,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,False,coi,433,32,10335,85,23,1272,0,188,18.765,12.231,26.752,14.749,6.328,25.92,0,0,25,3171,3,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,False,any,433,32,10335,101,26,1272,0,188,20.81,12.939,30.258,18.223,7.905,31.586,0,0,27,3171,4,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,False,collab,433,32,10335,156,31,1272,4,188,2.249,-14.975,18.865,14.729,-1.263,30.683,0,0,36,3171,16,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,True,coi,433,32,10335,85,23,1272,0,188,18.334,6.37,29.629,15.003,3.984,27.678,0,0,25,3171,3,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,True,any,433,32,10335,101,26,1272,0,188,22.537,8.916,35.898,18.385,6.311,32.756,0,0,27,3171,4,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,False,True,collab,433,32,10335,156,31,1272,4,188,8.042,-14.821,29.83,20.291,2.428,37.836,0,0,36,3171,16,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,True,coi,433,32,10335,85,23,1272,0,188,20.243,7.615,32.143,16.346,4.245,30.219,0,0,25,3171,3,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,True,any,433,32,10335,101,26,1272,0,188,23.307,8.323,36.814,18.764,6.059,34.175,0,0,27,3171,4,658,,,,,,,
+page,pooled,all funded,at most 20 authors,main,True,True,collab,433,32,10335,156,31,1272,4,188,5.146,-18.518,29.275,21.097,3.824,40.226,0,0,36,3171,16,658,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,coi,128,32,3004,85,23,390,0,62,58.854,37.993,85.731,48.8,20.473,88.827,0,0,25,917,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,any,128,32,3004,88,23,390,0,62,58.944,37.968,85.682,54.506,24.29,93.738,0,0,25,917,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,False,collab,128,32,3004,57,13,390,2,62,2.734,-47.097,41.082,12.211,-24.402,45.017,0,0,13,917,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,coi,128,32,3004,85,23,390,0,62,55.5,35.208,87.712,45.022,17.097,89.139,0,0,25,917,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,any,128,32,3004,88,23,390,0,62,56.219,35.714,89.039,51.572,20.679,96.369,0,0,25,917,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,False,collab,128,32,3004,57,13,390,2,62,-2.184,-47.199,36.85,7.624,-22.715,38.055,0,0,13,917,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,coi,128,32,3004,85,23,390,0,62,52.38,19.631,86.844,42.811,9.428,92.161,0,0,25,917,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,any,128,32,3004,88,23,390,0,62,52.379,16.721,88.922,46.063,7.404,97.25,0,0,25,917,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,False,True,collab,128,32,3004,57,13,390,2,62,-9.757,-80.385,35.795,-6.595,-39.476,16.761,0,0,13,917,5,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,coi,128,32,3004,85,23,390,0,62,58.572,19.871,102.198,48.278,8.088,107.833,0,0,25,917,3,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,any,128,32,3004,88,23,390,0,62,57.675,17.25,102.882,50.856,6.8,111.445,0,0,25,917,4,191,,,,,,,
+page,pooled,co-investigator elsewhere,at most 20 authors,main,True,True,collab,128,32,3004,57,13,390,2,62,-12.886,-74.003,33.824,-4.638,-33.363,19.406,0,0,13,917,5,191,,,,,,,
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,coi,701,42,18455,116,15,1155,0,385,14.983,7.155,23.875,11.732,2.345,21.415,8,652,21,3618,6,2362,,14.671,7.377,23.681,0.312,-11.601,11.811
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,any,701,42,18455,129,17,1155,0,385,16.084,7.947,25.327,12.624,3.037,22.546,8,652,22,3618,7,2362,,14.193,6.773,23.135,1.891,-9.898,13.297
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,collab,701,42,18455,182,19,1155,4,385,4.918,-12.769,20.164,4.955,-13.237,21.462,10,652,25,3618,16,2362,,4.512,-13.236,18.873,0.406,-11.593,13.169
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,coi,701,42,18455,116,15,1155,0,385,14.182,6.33,23.383,12.933,3.881,22.192,8,652,21,3618,6,2362,,13.419,5.977,22.53,0.762,-11.103,12.325
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,any,701,42,18455,129,17,1155,0,385,15.19,6.88,24.508,13.939,4.503,23.493,8,652,22,3618,7,2362,,12.813,5.316,21.991,2.377,-9.318,14.032
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,collab,701,42,18455,182,19,1155,4,385,3.149,-14.004,17.736,7.204,-9.901,23.272,10,652,25,3618,16,2362,,1.799,-15.127,15.403,1.349,-10.844,14.655
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,coi,701,42,18455,116,15,1155,0,385,13.801,4.785,24.178,11.691,2.037,21.586,8,652,21,3618,6,2362,,12.023,3.716,21.374,1.778,-10.45,13.807
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,any,701,42,18455,129,17,1155,0,385,13.868,4.211,24.675,12.504,2.366,23.172,8,652,22,3618,7,2362,,11.179,2.849,20.809,2.689,-9.259,14.791
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,collab,701,42,18455,182,19,1155,4,385,-1.774,-18.182,12.814,4.973,-9.237,19.424,10,652,25,3618,16,2362,,-1.533,-19.359,12.671,-0.241,-12.237,12.495
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,coi,701,42,18455,116,15,1155,0,385,13.475,4.508,23.59,11.567,1.959,21.463,8,652,21,3618,6,2362,,11.881,3.631,21.224,1.594,-10.629,13.378
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,any,701,42,18455,129,17,1155,0,385,13.503,3.708,24.046,12.382,2.39,22.979,8,652,22,3618,7,2362,,11.043,2.843,20.45,2.46,-9.49,14.529
+meeting,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,collab,701,42,18455,182,19,1155,4,385,-2.17,-18.456,12.389,4.838,-9.604,19.185,10,652,25,3618,16,2362,,-1.839,-19.912,12.258,-0.331,-11.969,12.315
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,False,coi,176,16,3608,50,11,391,2,54,-10.554,-76.843,34.567,-4.551,-77.211,55.461,0,28,12,1241,3,192,,-38.415,-103.786,2.108,27.861,12.303,42.681
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,False,any,176,16,3608,61,14,391,2,54,-4.958,-71.291,42.055,4.388,-63.349,62.225,0,28,13,1241,4,192,,-39.853,-103.497,0.67,34.896,14.428,58.357
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,False,collab,176,16,3608,64,9,391,1,54,1.239,-24.595,25.128,18.227,-12.737,73.016,0,28,13,1241,5,192,,-14.756,-54.03,12.434,15.995,-3.146,43.965
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,False,coi,176,16,3608,50,11,391,2,54,-11.547,-74.998,33.71,1.552,-66.44,61.177,0,28,12,1241,3,192,,-33.65,-100.036,8.342,22.103,7.69,42.258
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,False,any,176,16,3608,61,14,391,2,54,-4.287,-68.59,45.316,11.533,-52.003,69.46,0,28,13,1241,4,192,,-33.136,-98.166,8.544,28.85,9.383,55.834
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,False,collab,176,16,3608,64,9,391,1,54,5.454,-19.526,31.064,25.245,-7.16,79.895,0,28,13,1241,5,192,,-5.611,-43.637,22.886,11.065,-7.61,38.435
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,True,coi,176,16,3608,50,11,391,2,54,-1.414,-60.055,57.091,-9.029,-80.025,55.607,0,28,12,1241,3,192,,-33.103,-93.079,19.206,31.69,8.594,65.904
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,True,any,176,16,3608,61,14,391,2,54,18.077,-39.309,78.424,9.168,-57.804,71.312,0,28,13,1241,4,192,,-24.877,-83.224,25.209,42.953,14.336,87.293
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,False,True,collab,176,16,3608,64,9,391,1,54,45.168,-19.381,152.282,41.864,0.101,101.848,0,28,13,1241,5,192,,39.443,-58.733,168.306,5.724,-30.516,62.141
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,True,coi,176,16,3608,50,11,391,2,54,-19.852,-83.835,42.825,-8.916,-80.732,55.489,0,28,12,1241,3,192,,-54.09,-121.236,8.057,34.238,11.575,65.789
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,True,any,176,16,3608,61,14,391,2,54,-2.721,-66.055,65.974,9.441,-56.85,72.632,0,28,13,1241,4,192,,-48.518,-108.898,13.215,45.797,18.389,87.503
+meeting,MRC,all funded,any number of authors (main),size from all-time project links,True,True,collab,176,16,3608,64,9,391,1,54,57.672,0.063,167.564,44.134,2.126,103.51,0,28,13,1241,5,192,,48.456,-45.723,179.563,9.216,-27.273,64.195
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,False,coi,877,58,22063,166,26,1546,2,439,12.971,2.889,23.057,11.012,0.018,21.872,8,680,33,4859,9,2554,,9.657,-0.888,19.923,3.315,-7.39,14.233
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,False,any,877,58,22063,190,31,1546,2,439,15.039,4.503,25.592,13.515,2.381,25.265,8,680,35,4859,11,2554,,9.215,-1.414,19.466,5.824,-5.078,17.72
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,False,collab,877,58,22063,246,28,1546,5,439,4.133,-10.612,17.344,6.294,-8.999,20.654,10,680,38,4859,21,2554,,3.607,-11.56,16.903,0.526,-10.459,11.996
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,False,coi,877,58,22063,166,26,1546,2,439,12.132,2.262,22.157,12.637,2.239,23.265,8,680,33,4859,9,2554,,8.736,-1.955,19.21,3.396,-7.342,14.51
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,False,any,877,58,22063,190,31,1546,2,439,14.161,3.652,24.878,15.231,4.679,26.586,8,680,35,4859,11,2554,,8.53,-2.089,19.145,5.631,-5.28,17.352
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,False,collab,877,58,22063,246,28,1546,5,439,2.534,-11.687,15.282,8.305,-5.92,21.898,10,680,38,4859,21,2554,,2.199,-12.547,15.416,0.335,-10.446,11.306
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,True,coi,877,58,22063,166,26,1546,2,439,13.488,3.446,23.98,11.116,0.439,22.276,8,680,33,4859,9,2554,,8.293,-2.429,18.406,5.195,-5.43,16.58
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,True,any,877,58,22063,190,31,1546,2,439,15.769,5.362,27.223,14.214,3.102,26.039,8,680,35,4859,11,2554,,8.67,-1.629,18.817,7.099,-3.808,18.958
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,False,True,collab,877,58,22063,246,28,1546,5,439,1.125,-13.928,14.617,8.948,-4.533,22.09,10,680,38,4859,21,2554,,1.696,-14.801,16.171,-0.572,-11.878,11.307
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,True,coi,877,58,22063,166,26,1546,2,439,12.83,2.701,23.359,11.132,0.356,22.218,8,680,33,4859,9,2554,,7.796,-2.853,18.196,5.034,-5.633,16.406
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,True,any,877,58,22063,190,31,1546,2,439,15.027,4.404,26.42,14.303,2.904,26.204,8,680,35,4859,11,2554,,8.102,-2.235,18.464,6.925,-4.003,18.661
+meeting,pooled,all funded,any number of authors (main),size from all-time project links,True,True,collab,877,58,22063,246,28,1546,5,439,1.267,-13.745,14.721,9.0,-4.466,22.14,10,680,38,4859,21,2554,,1.613,-14.555,15.738,-0.346,-11.684,11.197
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,coi,278,18,7106,47,14,875,0,157,18.365,10.864,26.391,15.122,4.83,24.882,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,any,278,18,7106,52,14,875,0,157,19.467,11.406,27.921,15.7,5.018,25.917,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,False,collab,278,18,7106,92,20,875,3,157,6.866,-11.585,23.27,19.734,-2.347,39.623,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,coi,278,18,7106,47,14,875,0,157,19.119,11.901,27.034,13.361,3.945,22.89,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,any,278,18,7106,52,14,875,0,157,20.273,12.566,28.775,13.793,3.841,23.605,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,False,collab,278,18,7106,92,20,875,3,157,8.783,-10.673,26.647,16.554,-4.584,34.837,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,coi,278,18,7106,47,14,875,0,157,24.695,10.31,40.856,13.617,0.831,24.399,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,any,278,18,7106,52,14,875,0,157,30.745,14.145,48.819,14.274,0.297,25.883,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,False,True,collab,278,18,7106,92,20,875,3,157,15.534,-5.171,33.546,21.481,-0.102,41.318,0,0,19,1853,12,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,coi,278,18,7106,47,14,875,0,157,25.784,8.27,43.007,14.582,1.36,25.502,0,0,10,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,any,278,18,7106,52,14,875,0,157,31.139,10.138,47.99,14.266,-0.148,25.9,0,0,11,1853,1,494,,,,,,,
+page,BBSRC,all funded,any number of authors (main),size from all-time project links,True,True,collab,278,18,7106,92,20,875,3,157,14.935,-7.973,33.011,21.442,0.106,41.764,0,0,19,1853,12,494,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,False,coi,155,14,3205,38,9,386,0,31,21.067,7.244,36.381,19.364,-1.721,47.912,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,False,any,155,14,3205,49,12,386,0,31,26.802,9.278,46.639,30.007,3.606,65.311,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,False,collab,155,14,3205,64,11,386,1,31,-11.995,-68.233,31.088,-0.683,-36.887,41.121,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,False,coi,155,14,3205,38,9,386,0,31,20.576,3.163,39.939,24.118,0.746,58.548,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,False,any,155,14,3205,49,12,386,0,31,26.255,4.638,49.881,34.962,3.918,73.674,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,False,collab,155,14,3205,64,11,386,1,31,-15.263,-61.84,27.285,0.679,-29.661,46.522,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,True,coi,155,14,3205,38,9,386,0,31,11.248,-3.817,30.721,19.165,-4.341,57.429,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,True,any,155,14,3205,49,12,386,0,31,15.261,-3.957,39.057,29.996,0.288,71.2,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,False,True,collab,155,14,3205,64,11,386,1,31,-5.641,-47.322,43.152,14.183,-20.092,68.23,0,0,17,1315,4,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,True,coi,155,14,3205,38,9,386,0,31,11.858,-3.389,32.333,18.688,-5.453,58.63,0,0,15,1315,2,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,True,any,155,14,3205,49,12,386,0,31,15.685,-3.524,40.869,28.956,-1.88,71.625,0,0,16,1315,3,164,,,,,,,
+page,MRC,all funded,any number of authors (main),size from all-time project links,True,True,collab,155,14,3205,64,11,386,1,31,-7.651,-44.003,43.573,18.076,-17.918,77.094,0,0,17,1315,4,164,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,False,coi,433,32,10311,85,23,1261,0,188,19.054,12.458,26.562,16.167,7.056,26.878,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,False,any,433,32,10311,101,26,1261,0,188,21.383,13.731,30.158,19.739,8.957,32.521,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,False,collab,433,32,10311,156,31,1261,4,188,3.224,-14.425,18.965,16.613,-0.871,33.318,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,False,coi,433,32,10311,85,23,1261,0,188,19.589,13.104,27.852,16.285,7.295,27.719,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,False,any,433,32,10311,101,26,1261,0,188,21.696,13.955,30.998,19.64,9.098,32.926,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,False,collab,433,32,10311,156,31,1261,4,188,3.466,-13.979,20.363,14.253,-2.285,30.732,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,True,coi,433,32,10311,85,23,1261,0,188,18.595,6.582,29.983,15.217,4.12,28.142,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,True,any,433,32,10311,101,26,1261,0,188,22.874,9.261,36.268,18.664,6.326,33.237,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,False,True,collab,433,32,10311,156,31,1261,4,188,8.23,-14.334,29.927,20.536,2.721,38.171,0,0,36,3168,16,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,True,coi,433,32,10311,85,23,1261,0,188,19.325,5.704,31.652,16.137,4.731,29.496,0,0,25,3168,3,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,True,any,433,32,10311,101,26,1261,0,188,22.494,6.891,36.263,18.624,6.326,33.729,0,0,27,3168,4,658,,,,,,,
+page,pooled,all funded,any number of authors (main),size from all-time project links,True,True,collab,433,32,10311,156,31,1261,4,188,5.699,-17.662,29.355,21.227,3.691,39.858,0,0,36,3168,16,658,,,,,,,
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,False,coi,665,40,11899,72,15,1086,0,152,14.3,5.161,24.685,9.484,-0.885,21.06,1,170,21,3545,2,1309,,5.402,-4.275,21.559,8.898,-8.159,22.794
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,False,any,665,40,11899,79,17,1086,0,152,15.631,6.204,26.072,10.28,-0.131,21.548,1,170,22,3545,2,1309,,3.98,-5.612,19.963,11.651,-5.711,25.265
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,False,collab,665,40,11899,95,18,1086,0,152,14.538,5.329,26.464,10.075,-0.93,24.337,1,170,25,3545,3,1309,,3.868,-4.34,15.102,10.67,-3.208,24.206
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,False,coi,665,40,11899,72,15,1086,0,152,9.207,-0.828,20.076,9.153,-1.005,20.399,1,170,21,3545,2,1309,,5.31,-4.049,20.327,3.897,-12.46,17.722
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,False,any,665,40,11899,79,17,1086,0,152,10.406,0.407,21.455,10.132,-0.39,21.724,1,170,22,3545,2,1309,,3.951,-5.243,18.793,6.455,-10.566,20.238
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,False,collab,665,40,11899,95,18,1086,0,152,7.525,-1.736,19.051,8.894,-1.468,22.073,1,170,25,3545,3,1309,,3.379,-4.099,13.089,4.146,-9.692,18.492
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,True,coi,665,40,11899,72,15,1086,0,152,5.65,-6.161,17.55,7.065,-3.319,17.379,1,170,21,3545,2,1309,,6.292,-5.668,23.419,-0.642,-20.516,13.272
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,True,any,665,40,11899,79,17,1086,0,152,5.153,-7.838,17.575,8.732,-1.513,18.932,1,170,22,3545,2,1309,,5.294,-6.596,22.193,-0.141,-20.94,14.208
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,False,True,collab,665,40,11899,95,18,1086,0,152,1.763,-10.17,14.282,7.352,-4.207,21.471,1,170,25,3545,3,1309,,4.162,-4.867,13.233,-2.399,-14.854,11.446
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,True,coi,665,40,11899,72,15,1086,0,152,6.297,-5.724,18.199,7.948,-2.137,17.895,1,170,21,3545,2,1309,,5.986,-5.957,23.175,0.311,-19.317,14.156
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,True,any,665,40,11899,79,17,1086,0,152,5.877,-7.13,18.716,9.512,-0.587,19.657,1,170,22,3545,2,1309,,4.829,-6.869,22.272,1.047,-19.124,15.829
+meeting,BBSRC,all funded,any number of authors (main),no other visible member,True,True,collab,665,40,11899,95,18,1086,0,152,1.751,-10.836,14.62,7.26,-4.08,21.104,1,170,25,3545,3,1309,,4.37,-4.645,14.405,-2.619,-14.628,10.116
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,False,coi,139,13,2636,35,10,315,0,34,33.427,13.1,51.073,47.165,12.647,91.796,0,9,7,944,3,129,,-1.472,-29.914,24.965,34.899,6.397,60.775
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,False,any,139,13,2636,45,13,315,0,34,38.627,14.41,63.406,49.883,11.056,101.384,0,9,8,944,3,129,,-8.62,-36.216,13.477,47.247,10.098,78.98
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,False,collab,139,13,2636,57,9,315,1,34,-5.618,-34.779,25.952,23.566,-21.023,98.869,0,9,9,944,5,129,,-25.469,-68.155,18.519,19.851,-6.397,54.718
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,False,coi,139,13,2636,35,10,315,0,34,35.561,12.294,50.683,53.786,16.833,99.72,0,9,7,944,3,129,,11.361,-17.252,39.735,24.201,0.128,48.559
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,False,any,139,13,2636,45,13,315,0,34,45.189,17.008,68.828,59.107,16.904,109.865,0,9,8,944,3,129,,12.3,-16.95,34.456,32.89,2.119,63.526
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,False,collab,139,13,2636,57,9,315,1,34,0.267,-38.359,36.563,33.241,-21.15,111.288,0,9,9,944,5,129,,2.484,-50.571,54.149,-2.217,-30.512,34.581
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,True,coi,139,13,2636,35,10,315,0,34,48.924,-9.623,213.758,49.364,8.877,105.363,0,9,7,944,3,129,,15.315,-94.184,189.812,33.609,-10.097,64.802
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,True,any,139,13,2636,45,13,315,0,34,67.288,0.189,253.703,63.057,9.104,124.259,0,9,8,944,3,129,,18.961,-76.458,205.638,48.327,12.453,92.932
+meeting,MRC,all funded,any number of authors (main),no other visible member,False,True,collab,139,13,2636,57,9,315,1,34,40.225,-111.436,533.746,66.49,5.838,150.16,0,9,9,944,5,129,,67.925,-301.402,586.755,-27.7,-96.229,39.494
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,True,coi,139,13,2636,35,10,315,0,34,23.653,-89.984,120.509,48.048,5.325,104.498,0,9,7,944,3,129,,-4.951,-163.019,122.444,28.604,-21.68,57.663
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,True,any,139,13,2636,45,13,315,0,34,46.612,-72.853,153.628,62.015,5.98,123.381,0,9,8,944,3,129,,1.983,-137.644,133.655,44.629,4.514,82.734
+meeting,MRC,all funded,any number of authors (main),no other visible member,True,True,collab,139,13,2636,57,9,315,1,34,60.207,-76.12,515.235,68.637,7.515,150.258,0,9,9,944,5,129,,82.174,-278.078,548.022,-21.968,-82.861,41.374
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,False,coi,804,53,14535,107,25,1401,0,186,18.316,9.798,27.622,15.757,5.986,26.373,1,179,28,4489,5,1438,,5.931,-4.388,21.021,12.385,-3.518,25.722
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,False,any,804,53,14535,124,30,1401,0,186,20.465,11.289,30.187,17.485,6.994,29.064,1,179,30,4489,5,1438,,4.164,-5.901,19.405,16.302,-0.527,30.197
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,False,collab,804,53,14535,152,27,1401,1,186,10.738,-0.182,22.658,10.726,-1.549,24.625,1,179,34,4489,8,1438,,-0.175,-11.459,11.687,10.914,-2.035,23.794
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,False,coi,804,53,14535,107,25,1401,0,186,14.736,5.299,24.479,16.751,6.236,27.939,1,179,28,4489,5,1438,,7.727,-2.897,21.766,7.008,-7.96,20.326
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,False,any,804,53,14535,124,30,1401,0,186,17.635,6.782,28.674,19.282,7.785,31.503,1,179,30,4489,5,1438,,7.363,-3.325,22.133,10.272,-5.48,24.303
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,False,collab,804,53,14535,152,27,1401,1,186,5.775,-4.378,17.468,11.715,0.021,26.099,1,179,34,4489,8,1438,,3.385,-6.464,14.121,2.39,-10.2,15.866
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,True,coi,804,53,14535,107,25,1401,0,186,13.117,1.812,25.91,14.351,3.565,26.595,1,179,28,4489,5,1438,,8.636,-4.298,25.466,4.481,-13.81,18.375
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,True,any,804,53,14535,124,30,1401,0,186,16.458,2.596,31.847,18.626,6.167,32.595,1,179,30,4489,5,1438,,9.308,-4.371,26.378,7.15,-12.146,22.293
+meeting,pooled,all funded,any number of authors (main),no other visible member,False,True,collab,804,53,14535,152,27,1401,1,186,3.362,-10.562,16.806,16.668,3.455,32.867,1,179,34,4489,8,1438,,11.476,-0.927,26.663,-8.114,-22.152,4.702
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,True,coi,804,53,14535,107,25,1401,0,186,11.785,-0.299,23.966,15.173,4.604,27.365,1,179,28,4489,5,1438,,7.476,-5.578,24.369,4.308,-13.974,18.137
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,True,any,804,53,14535,124,30,1401,0,186,15.599,0.413,31.176,19.381,7.122,33.428,1,179,30,4489,5,1438,,8.03,-6.377,25.832,7.57,-12.012,22.461
+meeting,pooled,all funded,any number of authors (main),no other visible member,True,True,collab,804,53,14535,152,27,1401,1,186,5.848,-7.925,19.591,16.496,3.447,32.915,1,179,34,4489,8,1438,,12.394,0.31,28.224,-6.546,-19.163,5.367

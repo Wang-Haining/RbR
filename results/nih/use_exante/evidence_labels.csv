@@ -1,0 +1,8 @@
+how,no institution,other record before the due date,own award before the due date,records after the due date only,"set in the manual review, no dated candidate"
+"language model, not reviewed by hand",997,4538,0,79,159
+"language model, reviewed by hand",15,960,0,182,67
+"own-award rule, not reviewed",0,0,6541,0,0
+"own-award rule, reviewed by hand",0,0,55,0,0
+set in the manual review,0,21,0,4,26
+unknown,253,0,0,0,0
+"unknown, reviewed by hand",66,0,0,0,0

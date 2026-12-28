@@ -1,0 +1,11 @@
+rounds 13 | committee meetings 52 | funded applications 956 | with an abstract 945
+member seats 1172 | members 477 | seats with a fit score for at least one application 1029
+ranked applications 907 | scored members per application: median 20 (listed 23)
+applications with a target and three eligible members left 907
+gaming fit loss (roster SD): n 907 | median 0.29 | p25 0.20 | p75 0.41 | p90 0.52 | mean 0.31
+members recused per gaming: n 907 | median 1.00 | p25 1.00 | p75 2.00 | p90 2.00 | mean 1.27
+panel fit above the roster median (roster SD): n 907 | median 1.40 | p25 1.15 | p75 1.64 | p90 1.86 | mean 1.40
+rule as written flags one of the three best-fitting members: 18.0% of ranked applications (163)
+rule-as-written fit loss where it does (roster SD): n 163 | median 0.20 | p25 0.09 | p75 0.33 | p90 0.46 | mean 0.23
+pairs with a shared organisation 749 | coauthored paper 155 | member is an applicant 38 of 21786
+gaming fit loss by round (median): 2018RM1 0.32, 2018RM2 0.29, 2018RM3 0.28, 2019RM1 0.32, 2019RM2 0.31, 2019RM3 0.35, 2020RM1 0.22, 2020RM2 0.25, 2020RM3 0.29, 2021RM1 0.25, 2021RM2 0.33, 2021RM3 0.29, 2022RM1 0.24

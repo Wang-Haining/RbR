@@ -1,0 +1,37 @@
+applications,n,quantity,estimate,lo,hi
+all funded applications,48670,"standing only, %",0.04008286747122556,0.026949670608926633,0.05487036402579942
+all funded applications,48670,"with temporary, %",0.03111125401994584,0.020776350656033976,0.04249992039045915
+all funded applications,48670,"change, points",-0.008971613451279717,-0.019659019805929403,0.0006304266631029619
+all funded applications,48670,"relative change, %",-22.382663759573095,-40.82663668299633,2.145197686037235
+all funded applications,48670,"standing only, fit units",5.719668295242861e-06,3.802965027417614e-06,7.860766677139524e-06
+all funded applications,48670,"with temporary, fit units",5.5491009390038736e-06,3.706144391250819e-06,7.68616640563313e-06
+all funded applications,48670,"change, fit units",-1.7056735623898666e-07,-1.736593961446954e-06,1.3885723600567265e-06
+all funded applications,48670,"relative change in the summed loss, fit units, %",-2.982119721537879,-26.151965694091974,27.559564645582704
+all funded applications,48670,"relative change in the summed fit advantage, %",24.99511704181685,23.813161712346258,26.228899400965947
+with an outside co-PI,4449,"standing only, %",0.43307908651027743,0.2974315183166675,0.5877548290681996
+with an outside co-PI,4449,"with temporary, %",0.3355746951979239,0.2290247755889014,0.46160296593703143
+with an outside co-PI,4449,"change, points",-0.09750439131235357,-0.21220066445272645,0.0057603247872852
+with an outside co-PI,4449,"relative change, %",-22.51422300209356,-41.277857252580695,1.666948217889174
+with an outside co-PI,4449,"standing only, fit units",6.257052279826255e-05,4.251671628099899e-05,8.538749110401652e-05
+with an outside co-PI,4449,"with temporary, fit units",6.070459489802619e-05,4.1009610991710954e-05,8.366905197473422e-05
+with an outside co-PI,4449,"change, fit units",-1.8659279002363533e-06,-1.8346539076434117e-05,1.436603570619957e-05
+with an outside co-PI,4449,"relative change in the summed loss, fit units, %",-2.9821197215379014,-26.722361064672985,27.211889198410628
+with an outside co-PI,4449,"relative change in the summed fit advantage, %",25.207340027168357,23.471581076282742,26.977380304138162
+a standing reviewer newly excluded,423,"standing only, %",4.313135404874352,3.0079410834828804,5.6587172349389885
+a standing reviewer newly excluded,423,"with temporary, %",2.274755522023572,1.4533098148961676,3.1411676296895314
+a standing reviewer newly excluded,423,"change, points",-2.0383798828507804,-2.805896769849608,-1.3009349786742836
+a standing reviewer newly excluded,423,"relative change, %",-47.25981661848989,-58.14424609857414,-36.19486051348441
+a standing reviewer newly excluded,423,"standing only, fit units",0.0006580998958143499,0.00045578860433097865,0.0008707096085358973
+a standing reviewer newly excluded,423,"with temporary, fit units",0.0004172374875269319,0.00026825674510379304,0.000570548679217577
+a standing reviewer newly excluded,423,"change, fit units",-0.000240862408287418,-0.0003543392876258059,-0.00013720426617400825
+a standing reviewer newly excluded,423,"relative change in the summed loss, fit units, %",-36.59967275779137,-49.21886513280751,-23.60771903347074
+a standing reviewer newly excluded,423,"relative change in the summed fit advantage, %",20.212565025770846,16.882378237038303,24.204299143490125
+a standing or temporary reviewer newly excluded,718,"standing only, %",2.620943968729694,1.8089954356396933,3.457903060132309
+a standing or temporary reviewer newly excluded,718,"with temporary, %",2.0181402553880043,1.422479368737136,2.680577113943231
+a standing or temporary reviewer newly excluded,718,"change, points",-0.6028037133416896,-1.2309673177289282,0.011042815697671042
+a standing or temporary reviewer newly excluded,718,"relative change, %",-22.999488754193152,-40.344366711176015,0.5784827233625583
+a standing or temporary reviewer newly excluded,718,"standing only, fit units",0.00038771066285441517,0.00026726795888745773,0.0005146581988967523
+a standing or temporary reviewer newly excluded,718,"with temporary, fit units",0.0003761486667149283,0.00026158470932984067,0.0005071466138740016
+a standing or temporary reviewer newly excluded,718,"change, fit units",-1.1561996139486819e-05,-0.0001059950593338264,9.209798066159423e-05
+a standing or temporary reviewer newly excluded,718,"relative change in the summed loss, fit units, %",-2.9821197215379014,-25.00824960383366,26.957786815869238
+a standing or temporary reviewer newly excluded,718,"relative change in the summed fit advantage, %",25.99641055467061,22.43351452886705,30.234829880438685

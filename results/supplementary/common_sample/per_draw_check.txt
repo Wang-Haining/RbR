@@ -1,0 +1,4 @@
+ed3: applications 5127, sections 270, draws 5000, first draw section counts sum 270
+common: applications 4911, sections 267, draws 5000, first draw section counts sum 267
+all40: applications 4449, sections 264, draws 5000, first draw section counts sum 264
+with_institution: applications 481, sections 166, draws 5000, first draw section counts sum 166

@@ -1,0 +1,68 @@
+reliability 0.347 | log variance slope 0.207 | applications 47,157 | assign 1
+Gallo S1, two reviewers of one application differ by at least: 0.5 SD in 76% of applications, 1.0 SD in 48% of applications, 1.5 SD in 25% of applications, 2.0 SD in 14% of applications
+blind | 10% funded | Gallo shift -0.14: +2.8 pp (+1.2 to +4.3)
+blind | 10% funded | Norway shift +0.15: -4.1 pp (-5.1 to -2.9)
+blind | 20% | Gallo shift -0.14: +3.2 pp (+1.6 to +4.8)
+blind | 20% | Norway shift +0.15: -4.2 pp (-5.3 to -2.9)
+blind | 30% | Gallo shift -0.14: +3.4 pp (+1.8 to +5.1)
+blind | 30% | Norway shift +0.15: -4.2 pp (-5.3 to -2.9)
+directed | 10% funded | at the line, delta 0.0: -0.6 pp (-4.1 to +2.8)
+directed | 10% funded | at the line, delta 0.5: +9.5 pp (+6.0 to +13.0)
+directed | 10% funded | at the line, delta 1.0: +17.4 pp (+13.9 to +20.9)
+directed | 10% funded | at the line, delta 1.5: +23.0 pp (+19.4 to +26.5)
+directed | 10% funded | percentile 50, delta 0.0: -0.4 pp
+directed | 10% funded | percentile 50, delta 0.5: +1.0 pp
+directed | 10% funded | percentile 50, delta 1.0: +1.8 pp
+directed | 10% funded | percentile 50, delta 1.5: +2.1 pp
+directed | 10% funded | percentile 75, delta 0.0: -0.9 pp
+directed | 10% funded | percentile 75, delta 0.5: +4.4 pp
+directed | 10% funded | percentile 75, delta 1.0: +7.7 pp
+directed | 10% funded | percentile 75, delta 1.5: +9.5 pp
+directed | 10% funded | percentile 90, delta 0.0: -0.6 pp
+directed | 10% funded | percentile 90, delta 0.5: +9.5 pp
+directed | 10% funded | percentile 90, delta 1.0: +17.4 pp
+directed | 10% funded | percentile 90, delta 1.5: +23.0 pp
+directed | 10% funded | percentile 95, delta 0.0: -0.1 pp
+directed | 10% funded | percentile 95, delta 0.5: +12.1 pp
+directed | 10% funded | percentile 95, delta 1.0: +22.8 pp
+directed | 10% funded | percentile 95, delta 1.5: +31.4 pp
+directed | 20% | at the line, delta 0.0: -0.5 pp (-4.2 to +3.2)
+directed | 20% | at the line, delta 0.5: +10.7 pp (+6.9 to +14.4)
+directed | 20% | at the line, delta 1.0: +19.9 pp (+16.0 to +23.6)
+directed | 20% | at the line, delta 1.5: +26.7 pp (+22.7 to +30.4)
+directed | 20% | percentile 50, delta 0.0: -0.8 pp
+directed | 20% | percentile 50, delta 0.5: +3.8 pp
+directed | 20% | percentile 50, delta 1.0: +6.6 pp
+directed | 20% | percentile 50, delta 1.5: +8.2 pp
+directed | 20% | percentile 75, delta 0.0: -0.7 pp
+directed | 20% | percentile 75, delta 0.5: +9.4 pp
+directed | 20% | percentile 75, delta 1.0: +17.2 pp
+directed | 20% | percentile 75, delta 1.5: +22.6 pp
+directed | 20% | percentile 90, delta 0.0: +0.2 pp
+directed | 20% | percentile 90, delta 0.5: +12.8 pp
+directed | 20% | percentile 90, delta 1.0: +24.8 pp
+directed | 20% | percentile 90, delta 1.5: +35.1 pp
+directed | 20% | percentile 95, delta 0.0: +0.7 pp
+directed | 20% | percentile 95, delta 0.5: +12.2 pp
+directed | 20% | percentile 95, delta 1.0: +24.7 pp
+directed | 20% | percentile 95, delta 1.5: +37.0 pp
+directed | 30% | at the line, delta 0.0: -0.3 pp (-4.2 to +3.4)
+directed | 30% | at the line, delta 0.5: +11.5 pp (+7.5 to +15.2)
+directed | 30% | at the line, delta 1.0: +21.5 pp (+17.4 to +25.2)
+directed | 30% | at the line, delta 1.5: +29.2 pp (+25.1 to +33.0)
+directed | 30% | percentile 50, delta 0.0: -0.8 pp
+directed | 30% | percentile 50, delta 0.5: +7.2 pp
+directed | 30% | percentile 50, delta 1.0: +12.9 pp
+directed | 30% | percentile 50, delta 1.5: +16.6 pp
+directed | 30% | percentile 75, delta 0.0: -0.0 pp
+directed | 30% | percentile 75, delta 0.5: +12.3 pp
+directed | 30% | percentile 75, delta 1.0: +23.3 pp
+directed | 30% | percentile 75, delta 1.5: +32.3 pp
+directed | 30% | percentile 90, delta 0.0: +0.8 pp
+directed | 30% | percentile 90, delta 0.5: +11.9 pp
+directed | 30% | percentile 90, delta 1.0: +24.3 pp
+directed | 30% | percentile 90, delta 1.5: +36.7 pp
+directed | 30% | percentile 95, delta 0.0: +0.9 pp
+directed | 30% | percentile 95, delta 0.5: +9.3 pp
+directed | 30% | percentile 95, delta 1.0: +20.0 pp
+directed | 30% | percentile 95, delta 1.5: +32.1 pp
